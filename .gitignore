@@ -1,52 +1,102 @@
-# Local editor files and generated ProbeJS data
-/.idea/
-/.probe/
-/.vscode/probejs.code-snippets
+### Java
+# Compiled class file
+*.class
 
-# CurseForge instance metadata and managed downloads
-/.curseclient
-/minecraftinstance.json
-/user-prefs.json
-/downloads/
-/mods/
+# Log file
+*.log
 
-# Minecraft runtime data and diagnostics
-/saves/
-/logs/
-/crash-reports/
-/screenshots/
-/local/
-/options.txt
-/command_history.txt
-/usercache.json
-/usernamecache.json
-/servers.dat
-/servers.dat_old
+# Package Files
+*.war
+*.ear
 
-# Machine-specific Sodium data
-/config/sodium-fingerprint.json
+# Virtual machine crash logs
+hs_err_pid*
+replay_pid*
 
-# Local JEI preferences, backups, and bookmarks
-/config/jei/client/*.ini
-/config/jei/**/*.bak*
-/config/jei_plus_plus-client-*.toml.bak
-/config/jei/world/
-lookupHistory.json
+### Kotlin
+# Compiled class file
+*.class
 
-# KubeJs
-/debug/
+# Log file
+*.log
 
-# Temporary spark profiler data
-/config/spark/tmp/
-/config/spark/tmp-client/
+# Package Files
+*.war
+*.ear
 
-# Generated mod diagnostics and runtime data
-/.cache/
-/.mixin.out/
-/quantified-api.log
-/config/QuantifiedAPI/cache/
-/config/ars_nouveau/search_index/
-/ftbteambases/pending_purge.json
+# Virtual machine crash logs
+hs_err_pid*
+replay_pid*
 
-/config/ftbchunks-client.snbt
-/config/bcc-*.bak
+# Gradle
+.gradle/
+build/
+
+# Maven
+target/
+
+### Node
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+
+# Runtime data
+*.pid
+*.pid.lock
+
+# Coverage
+coverage/
+*.lcov
+.nyc_output
+
+# Build output
+dist/
+build/Release
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Framework build output and caches
+.cache
+.parcel-cache
+.next
+out/
+.nuxt
+
+# dotenv environment variable files
+.env
+.env.local
+.env.*.local
+
+# npm cache directory
+.npm
+*.tgz
+
+# yarn v2
+.yarn/cache
+.yarn/unplugged
+.yarn/install-state.gz
+.pnp.*
+
+### Windows
+# Windows thumbnail cache files
+Thumbs.db
+
+# Folder config file
+[Dd]esktop.ini
+
+# Recycle Bin used on file shares
+$RECYCLE.BIN/
+
+# Windows shortcuts
+*.lnk
+minecraft/crash-reports
+minecraft/config/jei/world/local/Bring Me Cake!
+minecraft/saves/Bring Me Cake!
+minecraft/xaero/minimap/Bring Me Cake!
+minecraft/xaero/world-map/Bring Me Cake!
+minecraft/command_history.txt
+minecraft/usercache.json
+minecraft/easy_npc/backup
