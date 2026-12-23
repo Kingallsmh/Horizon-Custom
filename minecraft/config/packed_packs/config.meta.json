@@ -1,0 +1,22 @@
+{
+  "resourcepacks": {
+    "loadDefaultCondition": "NO_OPTIONS_OR_VERSION_FILE",
+    "aliases": {
+      "Whimscape": "file/Whimscape_1.20.2-1.21.11_r7.zip",
+      "Whimscape x Cobblemon": "file/Whimscape x Cobblemon v1.8.zip",
+      "Whimscape x Exploration": "file/Whimscape x Exploration v2.1.zip",
+      "Whimscape x Sophisticated": "file/Whimscape x Sophisticated_2.0.zip",
+      "SimplySwordsWhimscape": "file/SimplySwordsWhimscape_v1.1.zip",
+      "Mayview Resources": "file/Mayview Resources 1.1.5.zip",
+      "Mayview Custom Machinery": "file/Mayview Custom Machinery 1.0.0.zip",
+      "FreshAnimations": "file/FreshAnimations_v1.10.4.zip",
+      "Icon Fresh": "file/Icon Fresh 1.3.zip",
+      "Serified Font": "file/Serified Font v1.2.zip",
+      "3D Cobblenav": "file/iB - 3D Cobblenav-release-4.zip"
+    },
+    "defaultProfile": "Default"
+  },
+  "datapacks": {
+    "aliases": {}
+  }
+}

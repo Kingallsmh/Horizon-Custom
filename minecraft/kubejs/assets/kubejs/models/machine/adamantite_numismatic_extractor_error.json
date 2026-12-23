@@ -1,0 +1,6 @@
+{
+    "parent": "kubejs:machine/adamantite_numismatic_extractor",
+    "textures": {
+        "north": "kubejs:block/adamantite_numismatic_extractor_error"
+    }
+}

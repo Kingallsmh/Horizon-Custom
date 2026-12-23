@@ -1,0 +1,151 @@
+{
+	id: "072A1730BC9BF0C5"
+	loot_size: 1
+	order_index: 18
+	rewards: [
+		{
+			count: 2
+			id: "4B985C3AABD005CF"
+			item: {
+				count: 1
+				id: "cobblemon:normal_gem"
+			}
+		}
+		{
+			count: 2
+			id: "7BDBDAC61566402A"
+			item: {
+				count: 1
+				id: "cobblemon:fire_gem"
+			}
+		}
+		{
+			count: 2
+			id: "384C356B6EFEE4B0"
+			item: {
+				count: 1
+				id: "cobblemon:water_gem"
+			}
+		}
+		{
+			count: 2
+			id: "427D39DA165FE4F6"
+			item: {
+				count: 1
+				id: "cobblemon:grass_gem"
+			}
+		}
+		{
+			count: 2
+			id: "566CEDE792CF0208"
+			item: {
+				count: 1
+				id: "cobblemon:electric_gem"
+			}
+		}
+		{
+			count: 2
+			id: "623C0E0537D16B2E"
+			item: {
+				count: 1
+				id: "cobblemon:ice_gem"
+			}
+		}
+		{
+			count: 2
+			id: "5996D9027B2C15D6"
+			item: {
+				count: 1
+				id: "cobblemon:fighting_gem"
+			}
+		}
+		{
+			count: 2
+			id: "20763585BB570AF1"
+			item: {
+				count: 1
+				id: "cobblemon:poison_gem"
+			}
+		}
+		{
+			count: 2
+			id: "34EF131B01B344C9"
+			item: {
+				count: 1
+				id: "cobblemon:ground_gem"
+			}
+		}
+		{
+			count: 2
+			id: "3C846EDA6A4FFA91"
+			item: {
+				count: 1
+				id: "cobblemon:flying_gem"
+			}
+		}
+		{
+			count: 2
+			id: "014C205171F45448"
+			item: {
+				count: 1
+				id: "cobblemon:psychic_gem"
+			}
+		}
+		{
+			count: 2
+			id: "2A93C8D5252860C5"
+			item: {
+				count: 1
+				id: "cobblemon:bug_gem"
+			}
+		}
+		{
+			count: 2
+			id: "68B8302E0939D700"
+			item: {
+				count: 1
+				id: "cobblemon:rock_gem"
+			}
+		}
+		{
+			count: 2
+			id: "552C996A832472B8"
+			item: {
+				count: 1
+				id: "cobblemon:ghost_gem"
+			}
+		}
+		{
+			count: 2
+			id: "608DBDE4309EEEC4"
+			item: {
+				count: 1
+				id: "cobblemon:dragon_gem"
+			}
+		}
+		{
+			count: 2
+			id: "073B917430EE86A7"
+			item: {
+				count: 1
+				id: "cobblemon:dark_gem"
+			}
+		}
+		{
+			count: 2
+			id: "5DAC57843A83612B"
+			item: {
+				count: 1
+				id: "cobblemon:steel_gem"
+			}
+		}
+		{
+			count: 2
+			id: "7420790DE23FA824"
+			item: {
+				count: 1
+				id: "cobblemon:fairy_gem"
+			}
+		}
+	]
+}

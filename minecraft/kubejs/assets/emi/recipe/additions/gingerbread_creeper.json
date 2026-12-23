@@ -1,0 +1,9 @@
+{
+  "type": "emi:world_interaction",
+  "left": "item:festive_delight:gingerbread_dough",
+  "right": [
+    "#item:c:tools/rolling_pin",
+    "item:festive_delight:creeper_cutter"
+  ],
+  "output": "item:festive_delight:gingerbread_cookie_dough_creeper"
+}

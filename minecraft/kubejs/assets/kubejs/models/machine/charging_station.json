@@ -1,0 +1,12 @@
+{
+    "parent": "block/cube",
+    "textures": {
+        "particle": "kubejs:block/charging_station_front",
+        "down": "kubejs:block/charging_station_bottom",
+        "up": "kubejs:block/charging_station_top_running",
+        "north": "kubejs:block/charging_station_front",
+        "east": "kubejs:block/charging_station_side",
+        "south": "kubejs:block/charging_station_side",
+        "west": "kubejs:block/charging_station_side"
+    }
+}

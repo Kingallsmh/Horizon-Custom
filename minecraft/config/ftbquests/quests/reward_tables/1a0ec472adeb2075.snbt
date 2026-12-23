@@ -1,0 +1,23 @@
+{
+	id: "1A0EC472ADEB2075"
+	loot_size: 1
+	order_index: 15
+	rewards: [
+		{ id: "208543CDD1294D5B", item: { count: 1, id: "chalk:chalk" } }
+		{ id: "5C907D677778A6EB", item: { components: { "minecraft:dyed_color": { rgb: 12435390 } }, count: 1, id: "chalk:chalk" } }
+		{ id: "04DA3F4D448E6E29", item: { components: { "minecraft:dyed_color": { rgb: 8487557 } }, count: 1, id: "chalk:chalk" } }
+		{ id: "48D28C43B5CBAD3A", item: { components: { "minecraft:dyed_color": { rgb: 2895150 } }, count: 1, id: "chalk:chalk" } }
+		{ id: "3FCDAEE6A96DABE5", item: { components: { "minecraft:dyed_color": { rgb: 12548931 } }, count: 1, id: "chalk:chalk" } }
+		{ id: "400ADBCC66592762", item: { components: { "minecraft:dyed_color": { rgb: 16079433 } }, count: 1, id: "chalk:chalk" } }
+		{ id: "687DA0C7EC7CAE18", item: { components: { "minecraft:dyed_color": { rgb: 16751165 } }, count: 1, id: "chalk:chalk" } }
+		{ id: "6960B3E2ACD14F50", item: { components: { "minecraft:dyed_color": { rgb: 16767818 } }, count: 1, id: "chalk:chalk" } }
+		{ id: "2E4D808968597BCA", item: { components: { "minecraft:dyed_color": { rgb: 11202632 } }, count: 1, id: "chalk:chalk" } }
+		{ id: "58CB726D6D76A1D7", item: { components: { "minecraft:dyed_color": { rgb: 7915324 } }, count: 1, id: "chalk:chalk" } }
+		{ id: "100D55375C7A2F37", item: { components: { "minecraft:dyed_color": { rgb: 3661010 } }, count: 1, id: "chalk:chalk" } }
+		{ id: "491D06E67148CD02", item: { components: { "minecraft:dyed_color": { rgb: 9823229 } }, count: 1, id: "chalk:chalk" } }
+		{ id: "1F4C61AFBBFFB066", item: { components: { "minecraft:dyed_color": { rgb: 5604344 } }, count: 1, id: "chalk:chalk" } }
+		{ id: "15C8021BBF3A9D79", item: { components: { "minecraft:dyed_color": { rgb: 12607999 } }, count: 1, id: "chalk:chalk" } }
+		{ id: "4390E5CF54CEB178", item: { components: { "minecraft:dyed_color": { rgb: 16277188 } }, count: 1, id: "chalk:chalk" } }
+		{ id: "65E31D230D91A182", item: { components: { "minecraft:dyed_color": { rgb: 16746409 } }, count: 1, id: "chalk:chalk" } }
+	]
+}

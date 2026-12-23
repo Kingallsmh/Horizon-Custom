@@ -1,0 +1,20 @@
+# Controls the velocity applied to players and entities launched from cannons.
+# Changing this value may cause launched TNT or other entities to become lost or behave incorrectly.
+# Be careful with values above 2.0, as they may launch players into unloaded terrain or an unrecoverable void.
+# Default: 0.6
+# Range: 0.0 ~ 10.0
+launch_velocity_factor = 0.6
+# Allow players to enter and launch from cannons.
+allow_player_launching = true
+# Allow TNT to be loaded and fired.
+allow_tnt_launching = true
+# Allow anvils to be loaded and fired.
+allow_anvil_launching = true
+# Consume one gunpowder after a successful launch.
+consume_gunpowder = false
+# Consume one concrete powder after a successful launch.
+consume_concrete_powder = false
+# Allow owners to lock their cannons. Disabling ignores existing locks without deleting them.
+allow_cannon_locking = true
+# Colored smoke amount (0 disables clouds and flight trails).
+colored_smoke_multiplier = 1.0

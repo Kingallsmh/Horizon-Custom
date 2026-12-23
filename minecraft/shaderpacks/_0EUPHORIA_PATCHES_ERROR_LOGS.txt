@@ -1,0 +1,152 @@
+2026-12-22 20:00:18 [ERROR] EuphoriaPatcher: === SHADER NOT FOUND ===
+2026-12-22 20:00:18 [ERROR] EuphoriaPatcher: Required: ComplementaryShaders r5.9.3
+2026-12-22 20:00:18 [ERROR] EuphoriaPatcher: 
+2026-12-22 20:00:18 [ERROR] EuphoriaPatcher: A newer version of EuphoriaPatches is available!
+2026-12-22 20:00:18 [ERROR] EuphoriaPatcher: SOLUTION: Update to version 1.11.8 along with the compatible shader version: Complementary_r5.10.1
+2026-12-22 20:00:18 [ERROR] EuphoriaPatcher: Download from: https://euphoriapatches.com/download
+2026-12-22 20:00:49 [ERROR] EuphoriaPatcher: The download link has been copied to your clipboard. Paste it in your browser.
+
+--------------------------------------
+Restart happened
+--------------------------------------
+2026-12-22 16:37:37 [ERROR] EuphoriaPatcher: === SHADER NOT FOUND ===
+2026-12-22 16:37:37 [ERROR] EuphoriaPatcher: Required: ComplementaryShaders r5.9.3
+2026-12-22 16:37:37 [ERROR] EuphoriaPatcher: 
+2026-12-22 16:37:37 [ERROR] EuphoriaPatcher: A newer version of EuphoriaPatches is available!
+2026-12-22 16:37:37 [ERROR] EuphoriaPatcher: SOLUTION: Update to version 1.11.8 along with the compatible shader version: Complementary_r5.10.1
+2026-12-22 16:37:37 [ERROR] EuphoriaPatcher: Download from: https://euphoriapatches.com/download
+2026-12-22 16:38:08 [ERROR] EuphoriaPatcher: The download link has been copied to your clipboard. Paste it in your browser.
+
+--------------------------------------
+Restart happened
+--------------------------------------
+2026-12-22 16:55:44 [ERROR] EuphoriaPatcher: === SHADER NOT FOUND ===
+2026-12-22 16:55:44 [ERROR] EuphoriaPatcher: Required: ComplementaryShaders r5.9.3
+2026-12-22 16:55:44 [ERROR] EuphoriaPatcher: 
+2026-12-22 16:55:44 [ERROR] EuphoriaPatcher: A newer version of EuphoriaPatches is available!
+2026-12-22 16:55:44 [ERROR] EuphoriaPatcher: SOLUTION: Update to version 1.11.8 along with the compatible shader version: Complementary_r5.10.1
+2026-12-22 16:55:44 [ERROR] EuphoriaPatcher: Download from: https://euphoriapatches.com/download
+2026-12-22 16:56:19 [ERROR] EuphoriaPatcher: The download link has been copied to your clipboard. Paste it in your browser.
+
+--------------------------------------
+Restart happened
+--------------------------------------
+2026-12-22 17:04:27 [ERROR] EuphoriaPatcher: === SHADER NOT FOUND ===
+2026-12-22 17:04:27 [ERROR] EuphoriaPatcher: Required: ComplementaryShaders r5.9.3
+2026-12-22 17:04:27 [ERROR] EuphoriaPatcher: 
+2026-12-22 17:04:27 [ERROR] EuphoriaPatcher: A newer version of EuphoriaPatches is available!
+2026-12-22 17:04:27 [ERROR] EuphoriaPatcher: SOLUTION: Update to version 1.11.8 along with the compatible shader version: Complementary_r5.10.1
+2026-12-22 17:04:27 [ERROR] EuphoriaPatcher: Download from: https://euphoriapatches.com/download
+2026-12-22 17:05:03 [ERROR] EuphoriaPatcher: The download link has been copied to your clipboard. Paste it in your browser.
+
+--------------------------------------
+Restart happened
+--------------------------------------
+2026-12-23 10:59:38 [ERROR] EuphoriaPatcher: === SHADER NOT FOUND ===
+2026-12-23 10:59:38 [ERROR] EuphoriaPatcher: Required: ComplementaryShaders r5.9.3
+2026-12-23 10:59:38 [ERROR] EuphoriaPatcher: 
+2026-12-23 10:59:38 [ERROR] EuphoriaPatcher: A newer version of EuphoriaPatches is available!
+2026-12-23 10:59:38 [ERROR] EuphoriaPatcher: SOLUTION: Update to version 1.11.8 along with the compatible shader version: Complementary_r5.10.1
+2026-12-23 10:59:38 [ERROR] EuphoriaPatcher: Download from: https://euphoriapatches.com/download
+2026-12-23 11:00:16 [ERROR] EuphoriaPatcher: The download link has been copied to your clipboard. Paste it in your browser.
+
+--------------------------------------
+Restart happened
+--------------------------------------
+2026-12-23 11:26:34 [ERROR] EuphoriaPatcher: === SHADER NOT FOUND ===
+2026-12-23 11:26:34 [ERROR] EuphoriaPatcher: Required: ComplementaryShaders r5.9.3
+2026-12-23 11:26:34 [ERROR] EuphoriaPatcher: 
+2026-12-23 11:26:34 [ERROR] EuphoriaPatcher: A newer version of EuphoriaPatches is available!
+2026-12-23 11:26:34 [ERROR] EuphoriaPatcher: SOLUTION: Update to version 1.11.8 along with the compatible shader version: Complementary_r5.10.1
+2026-12-23 11:26:34 [ERROR] EuphoriaPatcher: Download from: https://euphoriapatches.com/download
+2026-12-23 11:27:09 [ERROR] EuphoriaPatcher: The download link has been copied to your clipboard. Paste it in your browser.
+
+--------------------------------------
+Restart happened
+--------------------------------------
+2026-12-23 11:37:46 [ERROR] EuphoriaPatcher: === SHADER NOT FOUND ===
+2026-12-23 11:37:46 [ERROR] EuphoriaPatcher: Required: ComplementaryShaders r5.9.3
+2026-12-23 11:37:46 [ERROR] EuphoriaPatcher: 
+2026-12-23 11:37:46 [ERROR] EuphoriaPatcher: No Complementary shader found in your shaderpacks folder.
+2026-12-23 11:37:46 [ERROR] EuphoriaPatcher: 
+2026-12-23 11:37:46 [ERROR] EuphoriaPatcher: SOLUTION:
+2026-12-23 11:37:46 [ERROR] EuphoriaPatcher: Step 1: Download ComplementaryShaders r5.9.3
+2026-12-23 11:37:46 [ERROR] EuphoriaPatcher: Download from: https://www.complementary.dev/manual-download/
+2026-12-23 11:37:46 [ERROR] EuphoriaPatcher: 
+2026-12-23 11:37:46 [ERROR] EuphoriaPatcher: Step 2: Paste the downloaded zip file into your shaderpacks folder.
+2026-12-23 11:38:22 [ERROR] EuphoriaPatcher: The download link has been copied to your clipboard. Paste it in your browser.
+
+--------------------------------------
+Restart happened
+--------------------------------------
+2026-12-23 13:51:22 [ERROR] EuphoriaPatcher: === SHADER NOT FOUND ===
+2026-12-23 13:51:22 [ERROR] EuphoriaPatcher: Required: ComplementaryShaders r5.9.3
+2026-12-23 13:51:22 [ERROR] EuphoriaPatcher: 
+2026-12-23 13:51:22 [ERROR] EuphoriaPatcher: No Complementary shader found in your shaderpacks folder.
+2026-12-23 13:51:22 [ERROR] EuphoriaPatcher: 
+2026-12-23 13:51:22 [ERROR] EuphoriaPatcher: SOLUTION:
+2026-12-23 13:51:22 [ERROR] EuphoriaPatcher: Step 1: Download ComplementaryShaders r5.9.3
+2026-12-23 13:51:22 [ERROR] EuphoriaPatcher: Download from: https://www.complementary.dev/manual-download/
+2026-12-23 13:51:22 [ERROR] EuphoriaPatcher: 
+2026-12-23 13:51:22 [ERROR] EuphoriaPatcher: Step 2: Paste the downloaded zip file into your shaderpacks folder.
+2026-12-23 13:51:59 [ERROR] EuphoriaPatcher: The download link has been copied to your clipboard. Paste it in your browser.
+
+--------------------------------------
+Restart happened
+--------------------------------------
+2026-12-23 14:54:29 [ERROR] EuphoriaPatcher: === SHADER NOT FOUND ===
+2026-12-23 14:54:29 [ERROR] EuphoriaPatcher: Required: ComplementaryShaders r5.9.3
+2026-12-23 14:54:29 [ERROR] EuphoriaPatcher: 
+2026-12-23 14:54:29 [ERROR] EuphoriaPatcher: No Complementary shader found in your shaderpacks folder.
+2026-12-23 14:54:29 [ERROR] EuphoriaPatcher: 
+2026-12-23 14:54:29 [ERROR] EuphoriaPatcher: SOLUTION:
+2026-12-23 14:54:29 [ERROR] EuphoriaPatcher: Step 1: Download ComplementaryShaders r5.9.3
+2026-12-23 14:54:29 [ERROR] EuphoriaPatcher: Download from: https://www.complementary.dev/manual-download/
+2026-12-23 14:54:29 [ERROR] EuphoriaPatcher: 
+2026-12-23 14:54:29 [ERROR] EuphoriaPatcher: Step 2: Paste the downloaded zip file into your shaderpacks folder.
+2026-12-23 14:55:08 [ERROR] EuphoriaPatcher: The download link has been copied to your clipboard. Paste it in your browser.
+
+--------------------------------------
+Restart happened
+--------------------------------------
+2026-12-23 15:05:47 [ERROR] EuphoriaPatcher: === SHADER NOT FOUND ===
+2026-12-23 15:05:47 [ERROR] EuphoriaPatcher: Required: ComplementaryShaders r5.9.3
+2026-12-23 15:05:47 [ERROR] EuphoriaPatcher: 
+2026-12-23 15:05:47 [ERROR] EuphoriaPatcher: No Complementary shader found in your shaderpacks folder.
+2026-12-23 15:05:47 [ERROR] EuphoriaPatcher: 
+2026-12-23 15:05:47 [ERROR] EuphoriaPatcher: SOLUTION:
+2026-12-23 15:05:47 [ERROR] EuphoriaPatcher: Step 1: Download ComplementaryShaders r5.9.3
+2026-12-23 15:05:47 [ERROR] EuphoriaPatcher: Download from: https://www.complementary.dev/manual-download/
+2026-12-23 15:05:47 [ERROR] EuphoriaPatcher: 
+2026-12-23 15:05:47 [ERROR] EuphoriaPatcher: Step 2: Paste the downloaded zip file into your shaderpacks folder.
+2026-12-23 15:06:24 [ERROR] EuphoriaPatcher: The download link has been copied to your clipboard. Paste it in your browser.
+
+--------------------------------------
+Restart happened
+--------------------------------------
+2026-12-23 15:32:56 [ERROR] EuphoriaPatcher: === SHADER NOT FOUND ===
+2026-12-23 15:32:56 [ERROR] EuphoriaPatcher: Required: ComplementaryShaders r5.9.3
+2026-12-23 15:32:56 [ERROR] EuphoriaPatcher: 
+2026-12-23 15:32:56 [ERROR] EuphoriaPatcher: No Complementary shader found in your shaderpacks folder.
+2026-12-23 15:32:56 [ERROR] EuphoriaPatcher: 
+2026-12-23 15:32:56 [ERROR] EuphoriaPatcher: SOLUTION:
+2026-12-23 15:32:56 [ERROR] EuphoriaPatcher: Step 1: Download ComplementaryShaders r5.9.3
+2026-12-23 15:32:56 [ERROR] EuphoriaPatcher: Download from: https://www.complementary.dev/manual-download/
+2026-12-23 15:32:56 [ERROR] EuphoriaPatcher: 
+2026-12-23 15:32:56 [ERROR] EuphoriaPatcher: Step 2: Paste the downloaded zip file into your shaderpacks folder.
+2026-12-23 15:33:35 [ERROR] EuphoriaPatcher: The download link has been copied to your clipboard. Paste it in your browser.
+
+--------------------------------------
+Restart happened
+--------------------------------------
+2026-12-23 16:07:37 [ERROR] EuphoriaPatcher: === SHADER NOT FOUND ===
+2026-12-23 16:07:37 [ERROR] EuphoriaPatcher: Required: ComplementaryShaders r5.9.3
+2026-12-23 16:07:37 [ERROR] EuphoriaPatcher: 
+2026-12-23 16:07:37 [ERROR] EuphoriaPatcher: No Complementary shader found in your shaderpacks folder.
+2026-12-23 16:07:37 [ERROR] EuphoriaPatcher: 
+2026-12-23 16:07:37 [ERROR] EuphoriaPatcher: SOLUTION:
+2026-12-23 16:07:37 [ERROR] EuphoriaPatcher: Step 1: Download ComplementaryShaders r5.9.3
+2026-12-23 16:07:37 [ERROR] EuphoriaPatcher: Download from: https://www.complementary.dev/manual-download/
+2026-12-23 16:07:37 [ERROR] EuphoriaPatcher: 
+2026-12-23 16:07:37 [ERROR] EuphoriaPatcher: Step 2: Paste the downloaded zip file into your shaderpacks folder.
+2026-12-23 16:08:16 [ERROR] EuphoriaPatcher: The download link has been copied to your clipboard. Paste it in your browser.

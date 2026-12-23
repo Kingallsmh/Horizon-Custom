@@ -1,0 +1,24 @@
+{
+    "gui.society_trading.price": "%s ¤ ",
+    "gui.society_trading.hover_price_one": "Price: %s ¤",
+    "gui.society_trading.balance": "%f§0¤",
+
+    "jei.society_trading.price": "%s ¤",
+
+    "shop.society_trading.flowers": "Flowers",
+    "shop.society_trading.flowers.description": "Smell the flowers.",
+    "shop.society_trading.plushies": "Plushies",
+    "shop.society_trading.plushies.description": "Cuddly companions!",
+    "shop.society_trading.saplings": "Saplings",
+    "shop.society_trading.saplings.description": "Plant a tree today.",
+    "shop.society_trading.mega_stones": "Mega Stones",
+    "shop.society_trading.mega_stones.description": "Stones to mega evolve your Pokémon.",
+    "shop.society_trading.seeds": "Seeds",
+    "shop.society_trading.seeds.description": "Start your farming journey here.",
+    "shop.society_trading.daily": "Daily Shop",
+    "shop.society_trading.daily.description": "Random items each day.",
+    "shop.society_trading.pokemon": "Pokémon",
+    "shop.society_trading.pokemon.description": "Pokémon related items.",
+    "shop.society_trading.wandering_trader": "Wandering Trader",
+    "shop.society_trading.wandering_trader.description": "A trader from afar has come to deliver their goods."
+}

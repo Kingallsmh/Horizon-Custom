@@ -1,0 +1,12 @@
+{
+  "syncNativeCobblemonSeason": true,
+  "seasonalSpawnConditions": true,
+  "seasonalEvolutionRequirements": true,
+  "showSeasonRequirementsInJei": true,
+  "capturedFormUpdateMode": "ON_SEND_OUT",
+  "commandSpawnsFollowSeason": true,
+  "refreshWildPokemonOnSeasonChange": false,
+  "notifyPlayersOnSeasonChange": true,
+  "seasonChangeNotificationActionBar": true,
+  "loadedFormRefreshIntervalTicks": 200
+}

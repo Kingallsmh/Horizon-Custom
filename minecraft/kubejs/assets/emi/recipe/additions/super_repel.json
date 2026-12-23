@@ -1,0 +1,9 @@
+{
+  "type": "emi:world_interaction",
+  "left": [
+    "item:maxrepel:repel",
+    "item:minecraft:brewing_stand"
+  ],
+  "right": "item:cobblemon:wiki_berry",
+  "output": "item:maxrepel:super_repel"
+}

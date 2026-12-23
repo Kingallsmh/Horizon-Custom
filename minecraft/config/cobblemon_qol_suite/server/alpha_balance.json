@@ -1,0 +1,6 @@
+{
+  "reduceWildAlphaCatchRate": true,
+  "wildAlphaCatchRateMultiplier": 0.7,
+  "boostWildAlphaBattleStats": true,
+  "wildAlphaBattleStatMultiplier": 1.2
+}

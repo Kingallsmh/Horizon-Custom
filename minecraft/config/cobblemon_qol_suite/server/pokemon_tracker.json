@@ -1,0 +1,72 @@
+{
+  "trackCaptures": true,
+  "trackKnockOuts": true,
+  "trackShinies": true,
+  "showChatMessages": true,
+  "minimumChatStreak": 2,
+  "trackFormsSeparately": true,
+  "normalizeTemporaryForms": true,
+  "boosters": {
+    "hiddenAbility": {
+      "enabled": true,
+      "koTiers": [
+        {
+          "threshold": 15,
+          "chancePercent": 2.0
+        },
+        {
+          "threshold": 30,
+          "chancePercent": 5.0
+        },
+        {
+          "threshold": 50,
+          "chancePercent": 10.0
+        },
+        {
+          "threshold": 75,
+          "chancePercent": 15.0
+        },
+        {
+          "threshold": 100,
+          "chancePercent": 20.0
+        }
+      ]
+    },
+    "ivs": {
+      "enabled": true
+    },
+    "shiny": {
+      "enabled": true,
+      "koTiers": [
+        {
+          "threshold": 25,
+          "boostMultiplier": 1.25
+        },
+        {
+          "threshold": 50,
+          "boostMultiplier": 1.5
+        },
+        {
+          "threshold": 75,
+          "boostMultiplier": 2.0
+        },
+        {
+          "threshold": 100,
+          "boostMultiplier": 3.0
+        },
+        {
+          "threshold": 150,
+          "boostMultiplier": 4.0
+        },
+        {
+          "threshold": 200,
+          "boostMultiplier": 8.0
+        },
+        {
+          "threshold": 250,
+          "boostMultiplier": 16.0
+        }
+      ]
+    }
+  }
+}

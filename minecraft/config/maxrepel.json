@@ -1,0 +1,14 @@
+{
+  "RepelRadius": 64,
+  "MatchCobblemonSpawnRadius": true,
+  "SprayerRadius": 32,
+  "RepelDuration": 1800,
+  "SuperRepelDuration": 3600,
+  "MaxRepelDuration": 7200,
+  "MaxSprayerDuration": 86400,
+  "SprayerDecrementOnRandomTick": 10,
+  "InfiniteSprayer": false,
+  "OnlyRepelLowerLvl": true,
+  "ExcludeShiny": false,
+  "ExcludedPokemon": []
+}

@@ -1,0 +1,19 @@
+#Inventory sorter blacklists
+[blacklists]
+	#Container blacklist
+	containerBlacklist = [
+		"accessories:experimental_menu",
+		"numismatics:vendor",
+		"berrypouch:berry_pouch_container",
+		"accessories:original_menu",
+	]
+	#Slot type blacklist
+	slotBlacklist = [
+		"net.p3pp3rf1y.sophisticatedcore.upgrades.FilterLogicContainer$FilterLogicSlot",
+		"net.p3pp3rf1y.sophisticatedcore.common.gui.SlotSuppliedHandler",
+		"top.theillusivec4.curios.common.inventory.CurioSlot",
+		"net.p3pp3rf1y.sophisticatedcore.common.gui.FilterSlotItemHandler",
+		"com.simibubi.create.content.logistics.redstoneRequester.RedstoneRequesterMenu$SorterProofSlot",
+		"net.p3pp3rf1y.sophisticatedcore.common.gui.StorageInventorySlot",
+		"net.p3pp3rf1y.sophisticatedcore.common.gui.StorageContainerMenuBase$StorageUpgradeSlot",
+	]

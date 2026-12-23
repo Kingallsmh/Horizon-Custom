@@ -1,0 +1,13 @@
+{
+	"parent": "amendments:block/double_cake/full_template",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"side_up": "horizondelight:block/chocolate_cake_side",
+		"top_up": "horizondelight:block/chocolate_cake_top",
+		"bottom": "horizondelight:block/chocolate_cake_bottom",
+		"top": "horizondelight:block/chocolate_cake_top",
+		"particle": "horizondelight:block/chocolate_cake_side",
+		"side": "horizondelight:block/chocolate_cake_side"
+	}
+
+}

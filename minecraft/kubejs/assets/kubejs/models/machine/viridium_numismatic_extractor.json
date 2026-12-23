@@ -1,0 +1,12 @@
+{
+    "parent": "block/cube",
+    "textures": {
+        "particle": "kubejs:block/viridium_numismatic_extractor_back",
+        "down": "kubejs:block/viridium_numismatic_extractor_bottom",
+        "up": "kubejs:block/viridium_numismatic_extractor_top",
+        "north": "kubejs:block/viridium_numismatic_extractor_front",
+        "east": "kubejs:block/viridium_numismatic_extractor_side",
+        "south": "kubejs:block/viridium_numismatic_extractor_back",
+        "west": "kubejs:block/viridium_numismatic_extractor_side"
+    }
+}

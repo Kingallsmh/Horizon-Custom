@@ -1,0 +1,111 @@
+#Which Pokémon types get each job on the interaction wheel (lower-case type names). Empty = nobody.
+[jobs]
+	#Chop: fell natural trees.
+	chop = ["fighting"]
+	#Mine: natural stone and ores (block tag pokework:mine).
+	mine = ["steel", "rock"]
+	#Dig: sand, gravel, clay, mud and the like (block tag pokework:dig).
+	dig = ["ground"]
+	#Cook: keep nearby furnaces, blast furnaces and smokers burning without fuel.
+	cook = ["fire"]
+	#Water: keep nearby farmland wet and help crops grow.
+	water = ["water"]
+	#Harvest: pick ripe crops nearby and replant them.
+	harvest = ["bug"]
+	#Plant: sow the seeds in its pack on empty farmland nearby.
+	plant = ["grass"]
+	#Haul: pick up items lying around and put them in chests nearby.
+	haul = ["normal"]
+	#Courier: carry the hauls of your Chop, Mine and Dig workers to chests nearby.
+	courier = ["flying"]
+	#Guard (by day): fight hostile mobs that threaten you, your Pokémon, villagers and animals.
+	guardDay = ["electric"]
+	#Guard (by night): the same, after dark.
+	guardNight = ["dark"]
+	#Repel: hostile mobs don't spawn nearby.
+	repel = ["ghost"]
+	#Freeze: turn still water nearby into ice (not next to farmland).
+	freeze = ["ice"]
+	#Bloom: grow flowers on grass nearby and fill beehives faster.
+	bloom = ["fairy"]
+
+#How stats shape the work: Attack/Sp. Atk (the higher) widens area jobs and raises fortune,
+#Speed makes every job faster, HP gives a bigger pack.
+[stats]
+	#Area jobs (everything but Chop, Mine, Dig and Courier): radius around the Pokémon at 0 Attack.
+	# Default: 10
+	# Range: 3 ~ 32
+	baseRadius = 10
+	#Area jobs: one more block of radius per this many points of Attack/Sp. Atk.
+	# Default: 40
+	# Range: 5 ~ 1000
+	powerPerBlock = 40
+	#Area jobs: the largest radius.
+	# Default: 24
+	# Range: 3 ~ 64
+	maxRadius = 24
+	#Multiplies how fast every job goes, on top of the Pokémon's Speed (1 + Speed/100).
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	workSpeed = 1.0
+	#The pack has one row of nine slots, plus one more row at each of these HP stats (up to six rows).
+	packRowHp = [50, 100, 150, 250, 350]
+
+[mining]
+	#Chop, Mine and Dig: how far from where the job started the Pokémon works, in blocks.
+	# Default: 16
+	# Range: 4 ~ 48
+	workRadius = 16
+	#Chop, Mine and Dig: how far up and down it looks.
+	# Default: 10
+	# Range: 2 ~ 32
+	workHeight = 10
+	#The most logs one tree can have; a Pokémon fells the whole tree at once.
+	# Default: 256
+	# Range: 1 ~ 1024
+	maxTreeLogs = 256
+	#A Pokémon that can't reach a block within this many seconds skips it.
+	# Default: 15
+	# Range: 3 ~ 120
+	giveUpSeconds = 15
+	#Pokémon levels that unlock each tool tier, like pickaxes: stone, iron, diamond, netherite.
+	#Below the first level a Pokémon mines what a wooden tool can.
+	tierLevels = [15, 30, 50, 70]
+	#Attack/Sp. Atk (the higher) needed for Fortune I, II and III on what Chop, Mine and Dig break.
+	fortunePower = [80, 150, 250]
+
+[other]
+	#Courier: how far from where it started it flies to collect from workers, in blocks.
+	#It delivers to chests within the base radius of that spot.
+	# Default: 48
+	# Range: 8 ~ 128
+	courierRange = 48
+	#Cook: each breath keeps a furnace burning this long (a lump of coal is 80).
+	# Default: 20
+	# Range: 5 ~ 600
+	cookBurnSeconds = 20
+	#Water: each spray gives this many growing crops nearby an extra growth tick.
+	# Default: 3
+	# Range: 0 ~ 64
+	waterGrowthTicks = 3
+	#Guard: damage per hit at 0 Attack/Sp. Atk; it adds 1 per 25 points.
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	guardDamage = 2.0
+	#Guard: leaves alone mobs with more max health than this (bosses).
+	# Default: 150
+	# Range: 1 ~ 100000
+	guardMaxTargetHealth = 150
+
+[protection]
+	#Never mine blocks a player placed (tracked from the moment this mod is installed).
+	skipPlacedBlocks = true
+	#Never mine blocks that are part of a generated structure (villages, dungeons, ruins...).
+	skipStructures = true
+	#Only fell trees that still have natural leaves, so log houses and walls are left alone.
+	naturalTreesOnly = true
+	#Areas where Pokémon never break or freeze blocks, such as towns built into a map.
+	#Each entry: "dimension, minX, minZ, maxX, maxZ, name", e.g. "minecraft:overworld, -100, -100, 100, 100, Spawn town".
+	#The box covers every height.
+	protectedAreas = []
+

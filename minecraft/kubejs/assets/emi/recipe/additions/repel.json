@@ -1,0 +1,9 @@
+{
+  "type": "emi:world_interaction",
+  "left": [
+    "item:cobblemon:medicinal_brew",
+    "item:minecraft:brewing_stand"
+  ],
+  "right": "item:cobblemon:cheri_berry",
+  "output": "item:maxrepel:repel"
+}

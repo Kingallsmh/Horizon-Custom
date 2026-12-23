@@ -1,0 +1,28 @@
+# Plays a sound when an item is successfully supplied.
+play_sound = true
+# Supplies items that are the same.
+# Ignores Data Components, Enchantments, and Durability.
+supply_items = true
+# Supplies items that are exact copies.
+# Checks Data Components, Enchantments, and Durability.
+supply_copies = true
+# Supplies any available food item after eating.
+# Only triggers if the player is currently hungry.
+supply_food = false
+# Supplies items to the Offhand slot.
+# Useful for Shields, Torches, or Food.
+supply_offhand = true
+# Supplies after dropping an item.
+# Disable to prevent accidental refills while clearing inventory.
+supply_on_drop = true
+# Supplies when the item type changes (e.g., tool breaks).
+supply_on_change = true
+# Supplies items in the "supply:throwables" tag (e.g., Eggs or Snowballs).
+# Disable to prevent supply on throw, while still allowing refill on manual drop.
+supply_throwables = true
+# Supplies items with the Loyalty enchantment.
+# Disable to wait for the item to return, while still allowing refill on manual drop.
+supply_loyalty = false
+# Supplies any available block item.
+# Useful for building with mixed materials.
+supply_blocks = false

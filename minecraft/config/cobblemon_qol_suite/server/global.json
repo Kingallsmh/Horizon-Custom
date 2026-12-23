@@ -1,0 +1,17 @@
+{
+  "debugCommandEnabled": false,
+  "battleSpeedMultiplier": 1.0,
+  "features": {
+    "spawnNotifications": true,
+    "pokemonTracker": true,
+    "pcOrganizer": true,
+    "jeiIntegration": true,
+    "cobblemonOptimizations": true,
+    "petYourCobblemon": true,
+    "seasonIntegration": true,
+    "ftbUltimineCompatibility": true
+  },
+  "pcOrganizer": {
+    "healCapturedPokemonWhenStoredInPC": false
+  }
+}

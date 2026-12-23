@@ -1,0 +1,6 @@
+{
+    "removed": [
+        "biome:terrablender:deferred_placeholder",
+        "biome:blueprint:original_source_marker"
+    ]
+}

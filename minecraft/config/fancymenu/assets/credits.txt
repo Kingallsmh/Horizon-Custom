@@ -1,0 +1,80 @@
+^^^
+# Credits
+^^^
+[joe](https://www.bigchadguys.com/)
+- Creator of the original BigChadGuys+ and Mayview modpacks
+
+### New Dawn Staff
+<rainb>deuli</rainb>
+- Main dev, so I get the rainbow name!!
+
+Lion
+- Initial pack setup
+- Some splash texts
+
+Stewwen27
+- UI Textures, Logo
+- Little Joys config
+- Inital selling values
+- Numismatic Extractor textures
+- Some of Horizon Cobblemon Items textures
+- Stewpid Fish
+
+EdanCheese
+- Logo
+- Cobblebox
+- Cobblemon & Cobblebox quests
+- Concept for Edan Cheese
+
+Commercial0505
+- Main menu theme
+
+imRiamo
+- Main menu tweaks
+- Minimap entity settings
+- More Economy quests
+
+### Other
+CPUPanda
+- World used for the main menu background
+- Main menu tweaks
+
+;;Optimum_;;
+- Immersive Aircraft quests
+- Concept for Gloopti Burger and Goop Burger
+
+Saeheras
+- Concept and textures for
+  - Rotten Tomatonator
+  - Bifrost Bisicle & Bifrost Unisicle
+  - Dragon Fruit Brew & Golden Dragon Fruit Brew
+  - Fruit Bowl
+  - Oasis Bubble Tea Jug, Oasis Bubble Tea, Shimmering Oasis Bubble Tea Jug & Shimmering Oasis Bubble Tea
+  - Chilan Roast
+  - Mixed Skewer
+  - Pot of Pain & Bucket of Pain
+  - Dwarf Blossom Tea
+  - Bratwurst Beer & Liquid Strength
+  - Pome Haze & Glimmersight
+  - Nomelspark
+  - Floral Beertini
+  - Shulk Stout
+- Textures for
+  - Tomatonator
+  - Pickle Pounder
+  - Saturn Burger
+  - Lily Pad Burger
+  - Brezel
+  - Francesinha
+  - Gloopti Burger
+
+;;Average_Crafter;;
+- Concept for Brezel
+- Concept and texture for Dunce™ Drumstick
+
+### Screenshots
+;;plagueheron_;; - 1
+;;Optimum_;; - 2, 3, 4 & 5
+Kimlies - 6, 7, 8 & 9
+GonzoTinkerman - 10
+;;that_octo;; - 11

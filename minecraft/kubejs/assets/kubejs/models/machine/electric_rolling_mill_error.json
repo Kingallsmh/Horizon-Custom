@@ -1,0 +1,7 @@
+{
+    "parent": "kubejs:machine/electric_rolling_mill",
+    "textures": {
+        "north": "kubejs:block/electric_rolling_mill_front_error",
+        "south": "kubejs:block/electric_rolling_mill_back_error"
+    }
+}

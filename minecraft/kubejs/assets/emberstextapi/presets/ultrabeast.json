@@ -1,0 +1,19 @@
+{
+    "format_version": 1,
+    "effects": [
+        {
+            "type": "grad",
+            "params": {
+                "colors": "#C30000,#002A52",
+                "frequency": 0.2
+            }
+        },
+        {
+            "type": "shake",
+            "params": {
+                "amplitude": 0.5,
+                "frequency": 20
+            }
+        }
+    ]
+}

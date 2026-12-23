@@ -1,0 +1,6 @@
+{
+    "parent": "kubejs:machine/numismatic_extractor",
+    "textures": {
+        "north": "kubejs:block/numismatic_extractor_running"
+    }
+}

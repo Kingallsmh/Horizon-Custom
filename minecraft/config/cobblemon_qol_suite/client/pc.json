@@ -1,0 +1,69 @@
+{
+  "organizer": {
+    "buttonOffsetX": 0,
+    "buttonOffsetY": 0,
+    "clientUiEnabled": true,
+    "autoRenamePokedexBoxes": true,
+    "sortFocusMode": true,
+    "multiSelectionEnabled": true
+  },
+  "nativeFrame": {
+    "pcBaseTextureOffsetY": 0
+  },
+  "showDexNumberInTooltip": true,
+  "tooltips": {
+    "version": 4,
+    "enabled": true,
+    "showNameOnHover": true,
+    "showDetailsWithShift": true,
+    "ivs": true,
+    "averageIv": true,
+    "ability": true,
+    "nature": true,
+    "originalTrainer": false,
+    "form": true,
+    "friendship": true,
+    "fullness": true,
+    "eggGroups": true,
+    "rideStyles": false,
+    "marks": true,
+    "eggHatchProgress": false
+  },
+  "breedingEggTooltips": {
+    "enabled": true,
+    "showIvSummary": true,
+    "showEncryptedWarning": true,
+    "showPartyOverlayProgress": true,
+    "showEggOverlayHoverSummary": true,
+    "showTypeTextureOnEggOverlay": true,
+    "eggOverlayX": 8,
+    "eggOverlayY": 8
+  },
+  "jadeTooltips": {
+    "version": 4,
+    "enabled": true,
+    "showPokedexStatus": true,
+    "showShiftHint": true,
+    "level": true,
+    "types": true,
+    "typeDisplayMode": "ICON_AND_TEXT",
+    "coloredTypes": true,
+    "form": true,
+    "size": true,
+    "ivs": true,
+    "ability": true,
+    "nature": true,
+    "heldItem": true,
+    "friendship": true,
+    "fullness": true,
+    "rideable": true,
+    "mark": true,
+    "eggGroups": true,
+    "evYield": true,
+    "revealEncounteredEggGroups": true,
+    "revealEncounteredEvYield": true,
+    "revealWildDetails": false,
+    "revealOtherPlayerDetails": false,
+    "revealTrainerDetails": false
+  }
+}

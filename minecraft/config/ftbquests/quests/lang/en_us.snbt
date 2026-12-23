@@ -1,0 +1,1797 @@
+{
+	chapter.09E14E7FAFF974F5.title: "Immersive Aircraft"
+	chapter.1923ACF1730FE47D.title: "Mail Network"
+	chapter.1ED5DFF938269744.title: "The Basics"
+	chapter.1F0D8E9EB5B30E3D.title: "Beginnings"
+	chapter.2F4FB0B6F6173A59.title: "Completionist"
+	chapter.3026AA9F94C81EBD.title: "The End"
+	chapter.37B32F08F88BA96E.title: "Fishing"
+	chapter.3B9AC3905AA816EF.title: "Applied Energistics 2"
+	chapter.45ED9EFF1D1098DD.title: "Useful Tools"
+	chapter.531CA5044B909F47.title: "Cobblebox"
+	chapter.5AC1691890B273A7.title: "Advanced Cobblemon"
+	chapter.7C054425417D5A83.title: "Economy"
+	chapter_group.4E8EA4C56EE5BCB4.title: "Cobblemon"
+	chapter_group.762132ECACFDEE8F.title: "Learn to fly 4"
+	file.0000000000000001.title: "Horizon"
+	quest.0048F33DB9D8BA07.quest_subtitle: "Found in Jungle Pyramids"
+	quest.00738331A2EC43FB.quest_subtitle: "Mega Kangaskhan!"
+	quest.00A258ADC920B1E9.quest_desc: ["The Masterball is the ultimate Pokeball, capable of capturing any pokemon without fail."]
+	quest.00A258ADC920B1E9.quest_subtitle: "Obtain a Master Ball"
+	quest.011FAAAEDB15C1D2.quest_desc: [
+		"Ever thought it was annoying that glass blocks don't have a effective tool or that they need Silk Touch to be obtained? The &6Scribe&r fixes that!"
+		""
+		"It's able to mine any crystalline blocks quickly, even Silk Touching them! What are those crystalline blocks, you ask? It's glass, panes, ice, amethyst, quartz and even obsidian!"
+	]
+	quest.0127885DC2B5B237.quest_subtitle: "Found in Nether Fortresses"
+	quest.0132FF111070733C.quest_desc: [
+		"Status Moves are moves that do not inflict direct damage in battle, and instead either grant the user an advtantage such as a stat boost or protection with moves such as Swords dance, Protect or Light Screen or impose a disadvantage on the opponent such as status conditions or field conditions with moves such as Thunder Wave, Rain Dance or Sticky Webs"
+		""
+		"Status moves are not affected by a Pokemon's stats, however their use can be influenced by abilities such as Prankster which allows the user to use a status move first in battle, or magic bounce which reflects status moves back to the user."
+	]
+	quest.0132FF111070733C.quest_subtitle: "Obtain a Status TM/TR"
+	quest.0132FF111070733C.title: "Status Moves"
+	quest.014D7143B03E4113.quest_desc: ["Discover All The Pokmemon That Originate From The Sinnoh Region"]
+	quest.014D7143B03E4113.quest_subtitle: "Complete the Sinnoh Pokedex"
+	quest.014D7143B03E4113.title: "Discover Sinnoh!"
+	quest.022D41C7628222E5.quest_subtitle: "Obtain the Cells and Cores necessary to Construct 50% Zygarde"
+	quest.022D41C7628222E5.title: "50% Zygarde"
+	quest.02714A9BA1E7A2BD.quest_subtitle: "Obtain all Mega Accessories"
+	quest.02D675C31D0ED619.quest_subtitle: "Mega Sceptile!"
+	quest.02F0A958F58F158D.quest_desc: ["To begin your journey into the world of Cobblemon, you must first pick your very first Pokemon!"]
+	quest.02F0A958F58F158D.quest_subtitle: "Pick a Starter Pokemon!"
+	quest.032970B17A7186E1.quest_desc: [
+		"&6Shulker Boxes&r have received some buffs in this pack, so they aren't completely overshadowed by backpacks."
+		""
+		"They work like bundles now, where you can click items on them to put the items into the Shulker Box. You can then scroll over the Shulker Box to select an item inside of it to extract from."
+		""
+		"Similar to backpacks, they show a + icon if items can be inserted into them. The + is yellow when no same item is in the Shulker Box and green when there is."
+	]
+	quest.0330070323804BC3.quest_desc: [
+		"Want what the trash cans do, but in one block? There's the &6Ultimate Trash Can&r. It can void items, fluid and power!"
+		""
+		"No, but seriously. Why would you ever want to void power?"
+	]
+	quest.03AF24B78E0D7475.quest_subtitle: "Combine with netherengine heh"
+	quest.03D1ABCF431D8CFE.quest_subtitle: "Mega Swampert!"
+	quest.0403366A7C868CD4.quest_desc: ["The &6Wand Capacity Template&r allows you to upgrade a &eMech Trowel&r's &9Wand&r mode to support up to 128 blocks."]
+	quest.042DA7EF2501C94E.quest_desc: [
+		"&6ME Chest&r is essentially an &eME Terminal&r and a &eME Drive&r combined! They only accept &bone storage cell at a time&r however. This is good for when you want to see what is exactly inside of a specific storage cell."
+		""
+		"You can insert storage cells by clicking the ME Chest on the side and then access the storage cell by clicking the top of the ME Chest."
+	]
+	quest.044803008376F481.quest_desc: ["Landing on a package from a great height will give you this symbol."]
+	quest.044803008376F481.title: "Package"
+	quest.051043C8757F7233.quest_subtitle: "Why use this?"
+	quest.051043C8757F7233.title: "U poor?"
+	quest.051C799CAC63FFED.quest_subtitle: "Obtain the Cells and Cores necessary to construct 10% Zygarde"
+	quest.051C799CAC63FFED.title: "10% Zygarde"
+	quest.055B5A0D6BA89E86.quest_subtitle: "Mega Mewtwo X!"
+	quest.055BBDD31B8B12BC.quest_desc: [
+		"&6Letter and Quills&r work exactly like &bBook and Quills&r, except they have only one page. Good for when you don't want to write a whole novel to send to your friend."
+		""
+		"When you finish writing, you can then click the \"Fold\" button. This works simiarly to &bBook and Quills&r' Signing, meaning that once you have folded the letter, you won't be able to edit it again!"
+	]
+	quest.055FE91B71E04E0E.quest_subtitle: "This is okay, but may as well just go straight to nether"
+	quest.055FE91B71E04E0E.title: "Definition of mid"
+	quest.06A06D32610AF104.quest_desc: [
+		"Pressing &eA&r while hovering over an item will add the item to your Favorites. You can find the list of your Favorites on the left side of your inventory."
+		""
+		"If you press &eA&r while hovering over an item inside of the output a recipe menu, it'll add the recipe to the Favorites instead, allowing you to quick access the recipe without having to shift through the different pages. This will also allow you to autofill the items into the appropriate slots if you have the correct container open."
+	]
+	quest.07D602F7E41087BF.quest_subtitle: "Mega Steelix!"
+	quest.0834434BBE2B5288.quest_subtitle: "Mega Aerodactyl!"
+	quest.088CD77FCC986860.quest_desc: ["&6Template Managers&r allows you to save any structure you copy with the &eCopy Paste Gadget&r to then reuse them later or share with others. Place the gadget inside with some paper and you'll be able to save the structure to a Blueprint."]
+	quest.08AAEE51833A0222.quest_desc: [
+		"Before you're able to go to the End, you need to collect special eyes that you will need to open the portal."
+		""
+		"Worst case, you only &9need a max of 12 of the eyes&r listed here. This all depends on how many eyes are already inside of the end portal frames that you find."
+	]
+	quest.08AAEE51833A0222.title: "Prerequisite"
+	quest.0904D1F646BFD460.quest_subtitle: "Found in Desert Pyramids"
+	quest.0924EE320FE71B8E.quest_desc: ["This works similarly to the &eCopy Paste Gadget&r, except it removes from an area to places it into another. Make sure the area you're pasting into is cleared otherwise those blocks will be voided when the structure is pasted in!"]
+	quest.096E1D8BBDE19DFE.quest_desc: ["Next up is getting &6Fluix Crystals&r. You can make Fluix Crystals by throwing &eCharged Quartz&r, &eNether Quartz&r and &eRedstone Dust&r into water. After a while, those materials will be turned into Fluix Crystals."]
+	quest.096E1D8BBDE19DFE.quest_subtitle: "Fluix Soup"
+	quest.096E1D8BBDE19DFE.title: "Getting Fluix Crystal"
+	quest.09A9D5DFB96C8C29.quest_subtitle: "U will explode, like, rico kaboom type shi"
+	quest.09A9D5DFB96C8C29.title: "Dont crash please"
+	quest.09B4E0149E0008CF.quest_desc: [
+		"You won't be able to send mail at night, as the birds will need rest and are going to be sleeping."
+		""
+		"Luckily, delivery at night is still possible thanks to &6Bats&r! &6Bats&r, however, won't do deliveries with &bseeds&r, but with &bSpider Eyes&r instead. Just place the &bSpider Eye&r in the bottom box instead and wait for a nearby bat to take your mail and deliver it."
+		""
+		"If you don't own any &6Bats&r, do not worry! If you have mail ready to be delivered and a &bSpider Eye&r ready in your mailbox, it will lure in a nearby &6Bat&r that'll then deliver your mail for you. &8You won't get to keep the bat though...&r"
+	]
+	quest.09B4E0149E0008CF.title: "Night Time Delivery"
+	quest.0A1180604548FF7F.quest_desc: ["Use your newly caught Pokemon to rough up the wildlife!"]
+	quest.0A1180604548FF7F.quest_subtitle: "Battle and Defeat a Wild Pokemon!"
+	quest.0A1180604548FF7F.title: "Defeat a Wild Pokemon"
+	quest.0A24EB9FAE677980.quest_desc: ["&6Basic Item Collectors&r instantly pick up any item in their configurable range and place them in the inventory of the block they're attached to. They don't have an inventory of their own, so they HAVE to be attached to a container."]
+	quest.0A93C88CF7C9C0FD.quest_desc: [
+		"How are you going to spend money if you can't make money? "
+		""
+		"This section is to teach you about different ways you can make some moolah on Horizon (<pulse colors=\"\">on multiplayer servers</pulse>)."
+	]
+	quest.0A93C88CF7C9C0FD.title: "Multiplayer"
+	quest.0AF1FD2345C2C694.quest_desc: [
+		"Got a structure you want to build over and over again? Then this gadget is the tool for the job!"
+		"First select a structure you want to copy by right clicking a corner and then sneak right clicking the other corner in &bCopy mode&r. Now change the gadget's mode to &bPaste mode&r and you can now paste in the structure you just copied, provided you have the blocks in your inventory."
+	]
+	quest.0B25D44D32C636C3.quest_desc: ["Dynamax is a phenomenon that allows your Pokemon to grow to extreme sizes! This grants the Pokemon access to Dynamax moves, and boosts the Pokemon's health massively. This can only be done around a \"Power Spot\" and you can only Dynamax/Gigantamax one Pokemon on your team per battle."]
+	quest.0B25D44D32C636C3.quest_subtitle: "Dynamax a Pokemon!"
+	quest.0B25D44D32C636C3.title: "Dynamax"
+	quest.0B35ED09F490237A.quest_subtitle: "Obtain a Potion"
+	quest.0B35ED09F490237A.title: "Potions"
+	quest.0B5C65B4C0EDFB95.quest_desc: [
+		"&6Crystal Resonance Generators&r generate AE for absolutely free! However, there ever can &4&l<pulse>only be one Crystal Resonance Generator per network</pulse>&r."
+		""
+		"They are enough to power a VERY SIMPLE storage network, one that is made out of only a &eTerminal&r and either a &eME Drive&r or &eStorage Bus&r."
+	]
+	quest.0BB06B2A2A28DC42.quest_desc: ["&6Bird Catcherss&r work like the &eAnimal Cages&r, except for flying animals, such as bees."]
+	quest.0BD71C3D52DB1DB4.quest_desc: [
+		"Any other block that isn't covered here might be too advanced for a player that's using AE2 for the first time or hasn't experienced a lot of advanced tech mods."
+		""
+		"Blocks that use any of the materials required on this quest indicate that they're more advanced topic."
+	]
+	quest.0BD71C3D52DB1DB4.title: "Advanced Stuff"
+	quest.0D452567B3F7CEAF.quest_desc: ["Discover all the Pokemon that originate from the Johto region"]
+	quest.0D452567B3F7CEAF.quest_subtitle: "Complete the Johto Pokedex"
+	quest.0D452567B3F7CEAF.title: "Discover Johto!"
+	quest.0DBA62B3DF059DAA.title: "<scrare>Rare</scrare>"
+	quest.0E49EB0B7BF00368.title: "Apricorns"
+	quest.0E86F0699B54BE28.quest_subtitle: "Welcome to the World of Competitive Pokemon!"
+	quest.0EADAAD6B2374733.quest_subtitle: "Even more speed?"
+	quest.0ECAE877F6701A19.quest_desc: ["Displays all of the previous equipment's information as a single item."]
+	quest.0ECEB6DB82DAA239.quest_desc: ["Scattered around the world, you might come across &6Dovecotes&r. They're simple man-made structures to house pigeons."]
+	quest.0F1AFA3F130C3206.quest_desc: [
+		"&6Animal Cages&r are able to capture any type of animal by simply right clicking on the animal. They have a near infinite capacity! If you want to release one animal, simply sneak right click on a block."
+		""
+		"They're main use is to be placed inside of &eAnimal Pens&r."
+	]
+	quest.0F34B1FABE39F438.quest_subtitle: "Found in Basion Treasure Chests"
+	quest.0FCA538AF088692D.quest_desc: [
+		"If you ever heard of veinminer, then you know what Ultimine is."
+		""
+		"Ultimine allows you to break multiple blocks at once, as if you broke every block yourself. Check your keybinds for a \"FTB Ultimine\" key. When holding that keybind while aiming at a block will outline the blocks that will be broken. If you break the block you're looking at, every block that was outlined will go with it!"
+		""
+		"You can even select different shapes by holding the keybind, Shift and then scrolling with your mouse wheel. &8(If you don't have a mouse wheel, you can also set keybinds to move between shapes.)&r There's a bunch of different shapes that will come in handy in different situations, such as the Small Square, that'll mine a 3x3 area!"
+	]
+	quest.101C742E94859998.quest_desc: ["&eFeral Flare Lanterns&r normally remove the light sources they spawn when they're broken, but that's sometimes not the case. &6Frozen Pearls&r fixes that."]
+	quest.1033B7FA51F76297.quest_desc: [
+		"Before you can start mailing, you will need to find the courier of this mod that will deliver your mail for you: a &6pigeon&r!"
+		""
+		"They can spawn in mountain areas or near villages. In case of villages, they spawn similarly to cats, meaning you should be able to find them in pre-generated villages."
+		""
+		"&6Pigeons&r cannot be tamed however! They will follow a player holding &bseeds&r and if there's any nearby unoccupied &epigeonhole&r, they might go in. They also breed with &bseeds&r."
+		""
+		"Careful, they're hunted by wild cats, ocelots and foxes!"
+	]
+	quest.10582A9E064440AB.quest_desc: [
+		"You have probably noticed the menu on the right side of your inventory. That's &#EB7BFCE&#7BFCA2M&#7BEBFCI&r!"
+		""
+		"It's a great tool for modded Minecraft, as it allows you to look up any item and recipe found in the modpack. By default, it only shows items if you type anything in the search bar or if you press the &7Show Recipes&r button."
+		""
+		"Left clicking an item in &#EB7BFCE&#7BFCA2M&#7BEBFCI&r or pressing &eR&r while hovering over an item in an inventory will show you every way you can craft said item. Right clicking or pressing &eU&r will show you what the item can be used in!"
+		"&8This assumes you have default keybinds.&r"
+		""
+		"If you're inside of a container, such as a Crafting Table, and are looking at a recipe, you can press the Fill Recipe"
+		"{image:ftbquests:textures/emi/fill_recipe.png width:16 height:16 align:center}"
+		"button and the items will be moved from your inventory to the correct slots, provided you have the items in your inventory."
+	]
+	quest.10582A9E064440AB.title: "&#EB7BFCE&#7BFCA2M&#7BEBFCI&r"
+	quest.1069F5B16D89E712.title: "Catch the Treasures of Ruin!"
+	quest.107021F79A95EA6E.quest_subtitle: "Status restores heal your Pokemon of certain status conditions!"
+	quest.107021F79A95EA6E.title: "Status Restores"
+	quest.10872A56CD50EBAE.quest_subtitle: "Obtain ALL Vivillon Variants"
+	quest.10872A56CD50EBAE.title: "Vivillon!"
+	quest.10AFB3C1293D31BF.quest_desc: [
+		"You might be wondering what &#EB7BFCE&#7BFCA2M&#7BEBFCI&r stands for. JEI stands for Just Enough Items and REI for Roughly Enough Items."
+		""
+		"So what the hell does &#EB7BFCE&#7BFCA2M&#7BEBFCI&r mean? Well, this quest will reveal it!"
+		""
+		"It stands for"
+		"&#EB7BFCEmi &#7BFCA2Memy &#7BEBFCImi&r"
+		"no wait that's not right, it stands for"
+		"&#EB7BFCExhaustively &#7BFCA2Many &#7BEBFCItems&r"
+		"no that's not correct either... it's"
+		"&#EB7BFCEven &#7BFCA2More &#7BEBFCItems&r"
+		"that's not correct either... hmm.. it's actually"
+		"&#EB7BFCEmi's &#7BFCA2Magic &#7BEBFCInventory&r"
+		"uuuh... not that one either..."
+		""
+		"&#EB7BFCI&#7BFCA2D&#7BEBFCK&r"
+	]
+	quest.1131EC987F15EAF8.quest_desc: [
+		"&6Spurs&r and &6Cogs&r are high tier forms of currency. A cog is worth 64 spurs."
+		""
+		"They can be upgraded only through a &eBank Terminal&r. Spurs can be used in the &eDaily Shop&r to buy things or in &eVendors&r to sell to and buy from players in multiplayer."
+	]
+	quest.1131EC987F15EAF8.title: "Spurs \\& Cogs"
+	quest.1158ECC5643EED01.quest_desc: ["The Tera Type of a Pokemon can be changed by right clicking the pokemon with 50 Tera Shards of the type you wish to change to in your hand"]
+	quest.1158ECC5643EED01.quest_subtitle: "Change the Tera Type of a Pokemon"
+	quest.116F4BBCDE70B6DA.quest_desc: ["Gives you a double jump when equipped that is restored upon landing."]
+	quest.11F6401403BBE236.title: "Catch The Regis!"
+	quest.120240EC8E0079E4.quest_desc: ["Some Pokemon are capable of evolving through various methods, most commonly training and levelling them up!"]
+	quest.120240EC8E0079E4.quest_subtitle: "Evolve a Pokemon!"
+	quest.120240EC8E0079E4.title: "Evolve a Pokemon!"
+	quest.126FABA7FC7EDCB7.quest_subtitle: "Easy starting aircraft for exploration and transportation. Has 2 seats!"
+	quest.126FABA7FC7EDCB7.title: "HELICOPTER HELICOPTER"
+	quest.12E1A8BBD03AC400.quest_subtitle: "Mega Charizard X!"
+	quest.13176079F85C751A.quest_desc: [
+		"Uh oh, looks like you came across a &6faulty item&r. These items are items that had their recipes stripped and replaced by another similar item. After all, what's the point of having two different tomatoes?"
+		""
+		"Luckily, you can send these items to &nHorizon Quality Assurance&r and have them replaced with a proper item."
+	]
+	quest.1379CDE35DBC8910.quest_subtitle: "Great for building"
+	quest.1379CDE35DBC8910.title: "Slow and steady"
+	quest.139FDD3BD6881F0F.quest_subtitle: "I am speed (or fuel efficiency)"
+	quest.1418C2DE3A0BD05B.quest_desc: ["Some of the trash might still be useful however, so don't throw them away immediately."]
+	quest.1418C2DE3A0BD05B.quest_subtitle: "Not all of them can be winners..."
+	quest.1418C2DE3A0BD05B.title: "<sctrash>Trash</sctrash>"
+	quest.14BE11EB87E5D2E8.quest_desc: [
+		"Since you're able to upgrade a regular &eTerminal&r into a &eCrafting Terminal&r, you should be able to do the same with a &eWireless Terminal&r, right?"
+		""
+		"Well you can! Now you're able to craft anywhere you please!!! &0&oHuh, wait you could already do that...&r&r"
+	]
+	quest.14BE11EB87E5D2E8.quest_subtitle: "Get Crafting anywhere you go! Hold up."
+	quest.14BE11EB87E5D2E8.title: "Wireless Crafting"
+	quest.14C73547918AC836.quest_subtitle: "Kill a Witch"
+	quest.150CA0E67B46F908.quest_desc: ["Dude, stop. It's already dead..."]
+	quest.150CA0E67B46F908.title: "&zDragon Extinction&r"
+	quest.15585D1D8A8BC0E6.quest_desc: [
+		"&6Cloud Depository&r is a special mail service where you can store items you are able to send through the mail system."
+		""
+		"To store an item, you will have to stamp a seal onto it using &eSeal Stamps&r. Afterwards you can add an &eAddress Tag&r addressed to &nCloud Depository&r and can then mail it off in a &eMailbox&r."
+		""
+		"Keep in mind the items are stored as is. This means if you send a &ePackage&r, the &ePackage&r itself will get stored and won't get unpacked, meaning the contents won't be stored outside of the &ePackage&r."
+		"{@pagebreak}"
+		"To interact with your cloud storage, you will have to craft special &6request service letters&r."
+		""
+		"The &6Withdrawel Request&r will allow you to get one of your items sent back to you. If you don't name it anything, it will return the last stored item. Otherwise, it'll get the item with the same name. So, it's a good idea to name your &ePackages&r something appropriate before sending them off, so that you can request a specific &ePackage&r easily."
+		""
+		"The &6Status Request&r will return a letter indicating the amount of used slots you have and an index of every named item."
+		""
+		"And the &6Expansion Request&r will increase your storage's total capacity. By default, it can hold up to 8 items. Each request will then expand it another 8 slots, up to 128 total slots!"
+	]
+	quest.15585D1D8A8BC0E6.title: "Cloud Depository"
+	quest.167E8040834D925F.quest_desc: ["Discover All The Pokmemon That Originate From The Kalos Region"]
+	quest.167E8040834D925F.quest_subtitle: "Complete the Kalos Pokedex"
+	quest.167E8040834D925F.title: "Discover Kalos!"
+	quest.17697AD359B82027.quest_desc: ["Sometimes, you might fish up a &6crate&r instead of a fish. These crates may contain (&#57C47ETide&r) fish related loot when placed down."]
+	quest.17697AD359B82027.title: "Crates"
+	quest.17B7DCACDFB594C3.quest_desc: ["Discover All The Pokmemon That Originate From The Unova Region"]
+	quest.17B7DCACDFB594C3.quest_subtitle: "Complete the Unova Pokedex"
+	quest.17B7DCACDFB594C3.title: "Discover Unova!"
+	quest.17C90B1D2FCC0AAB.quest_desc: [
+		"&6Vendors&r are efficient ways you can &abuy or sell&r items. "
+		""
+		"By sneak right clicking the &6Vendor&r, you can access its menu, where you can select the cost, the amount you want to buy/sell and what item to buy/sell."
+		""
+		"&6Vendors&r can be refilled &dautomatically&r with blocks such as hoppers and funnels. After a customer buys an item, the currency is stored within the &6Vendor&r, unless it has a &eCard&r."
+	]
+	quest.18062AFC12CC6C69.quest_subtitle: "Mega Banette!"
+	quest.181283E8D770BFD4.quest_desc: ["Allows you to quickly place down a series of blocks, either on the surface you're aiming at or placing blocks from where you're aiming at towards you."]
+	quest.1889D7C75371138D.quest_desc: [
+		"To access any of your items that are connected to your network, you will need an &6ME Terminal&r. Simply place it on top of a cable and you can then open up a menu where you can take and insert items out or into of."
+		""
+		"Keep in mind that taking and inserting items also drains power from your network! If you notice that you can't insert or take out a full stack, that might be why."
+		""
+		"<rainb>Fun Fact</rainb>"
+		"The color of the terminal is determined by the cable it is placed on!"
+	]
+	quest.18AF11596AF302E5.quest_desc: ["You can obviously fish in water, but... there are other fluids you can fish in."]
+	quest.18AF11596AF302E5.quest_subtitle: "Well, duh..."
+	quest.18AF11596AF302E5.title: "Water"
+	quest.18C37C06B8EB1F19.quest_desc: ["To get a little motivation to earn money, here's a chicken taco!"]
+	quest.195C2C15CDFF0B74.quest_subtitle: "Mega Metagross!"
+	quest.1960E2C9294C431A.quest_desc: ["Z-Moves are extremely powerful moves that can only be used once per battle, so choose when to use it wisely. These moves require the Pokemon to hold a specific Z-Crystal depending on the Pokemon or the type of move."]
+	quest.1960E2C9294C431A.quest_subtitle: "Use a Z-Move"
+	quest.1960E2C9294C431A.title: "Z-Moves"
+	quest.1987C488C9637C0B.quest_desc: [
+		"&6Baits&r affect how fast a fish bites and what type of fish bite. Some fishes even require specific baits to even be fished up in the first place!"
+		""
+		"&6Worms&r make for a good bait. You can try gathering some by &bbone mealing farmland&r."
+		""
+		"You can also use &ebuckets&r as bait. It doesn't increase any chances or anything, but puts whatever you fish up inside of the bucket, provided it has a bucket variant."
+	]
+	quest.1987C488C9637C0B.title: "Baits"
+	quest.1995B6D71E1BE566.title: "Catch The Birds!"
+	quest.19B972853A52B32A.quest_desc: ["Discover All The Pokmemon That Originate From The Hoenn Region"]
+	quest.19B972853A52B32A.quest_subtitle: "Complete the Hoenn Pokedex"
+	quest.19B972853A52B32A.title: "Discover Hoenn!"
+	quest.1A910269CD32D5E4.quest_subtitle: "Mega Lopunny!"
+	quest.1ABCEE5D22B9F9B1.quest_desc: [
+		"&6Charred Pigeons&r are hostile mobs you can find in the Nether. They sometimes may have a &elost package&r that you can retrieve from them once killed."
+		""
+		"When a &6Charred Pigeon&r makes its way to the Overworld, it will transform into a regular pigeon, albeit with a charred texture. Likewise, if a regular &epigeon&r gets into the Nether, it will turn into a &6Charred Pigeon&r."
+	]
+	quest.1ABCEE5D22B9F9B1.title: "Charred Pigeon"
+	quest.1ADC9152B4DF89BC.quest_desc: ["The &6Tournament Stand&r allows you to host fishing tournaments where you can compete with other players by trying to fish the most amount of fishes in a given duration."]
+	quest.1B0E8F0403672571.quest_desc: [
+		"Very rarely, you may fish a <scgolden>golden</scgolden> variant of a fish. These are just a golden recolor of the existing fish that you can only fish up <pulse frequency=2 colors=\"\">ONCE</pulse>."
+		""
+		"To complete this quest, send your <scgolden>golden fish</scgolden> to &1Scale-Catcher Trading&r. The first <scgolden>golden fish</scgolden> you send to &1Scale-Catcher Trading&r won't be processed into money and will instead be returned back to you."
+	]
+	quest.1B0E8F0403672571.title: "<scgolden>Golden</scgolden>"
+	quest.1B209526840B2E63.quest_desc: [
+		"But what do you do if you accidentally raise an EV by too much, or raise an EV you didn't even want to raise?"
+		"Well that's where Berries come in!"
+		""
+		"Each Berry will decrease an EV by 10 points for it's corresponding stat:"
+		"- Kelpsey Berry decreases Attack"
+		"- Qualot Berry decreases Defence"
+		"- Hondew Berry decreases Special Attack"
+		"- Grepa Berry decreases Special Defence"
+		"- Pomeg Berry decreases HP"
+		"- Tomato Berry decreases Speed"
+		""
+		"Now you know everything you need to EV train your Pokemon and make them as powerful as they can be!"
+	]
+	quest.1B209526840B2E63.quest_subtitle: "Obtain Each EV Berry"
+	quest.1B209526840B2E63.title: "EV Berries"
+	quest.1B566C48BD66EE71.quest_desc: ["Makes replacing blocks with others a breeze. Good for texturing walls or just to replace the blocks in a walls of a hole you dug in general."]
+	quest.1B81EED368063E8A.quest_desc: [
+		"&dHorizon&r has a mailing system thanks to &6Envelope&r!"
+		""
+		"With &6Envelope,&r you can find &epigeons&r that then can deliver &eletter&r and &epackages&r to other players on a server."
+		""
+		"&c&nIt should be noted that the mail network only works in the Overworld!&r&r"
+	]
+	quest.1B81EED368063E8A.title: "Envelope"
+	quest.1C0418F172DF6BDE.quest_desc: ["Now that you have all the basics down, It's time to prove that you're the very best, like no one ever was!"]
+	quest.1C0418F172DF6BDE.quest_subtitle: "Win a Pokemon Battle!"
+	quest.1C0418F172DF6BDE.title: "Fight!"
+	quest.1C493B201A7C827A.quest_desc: ["&6Nature's Compass&r allows you to search for a specific biome. Select your favorite biome and the compass will point you towards it and how far away it is. That is if it has found the biome."]
+	quest.1CB0EF8F70C3AAA5.quest_desc: [
+		"&6PokéNavs&r will tell you what Pokémon are currently able to spawn at your current location. It even allows you track a Pokémon you select, guiding you to it's position."
+		""
+		"&6Old PokéNav&r is a broken down PokéNav that you can find through looting chests and can be repaired to get a PokéNav cheaper!"
+	]
+	quest.1CB0EF8F70C3AAA5.title: "PokéNav"
+	quest.1D29C87C89D5AB37.quest_subtitle: "Mega Gallade!"
+	quest.1EFE7FE99A822468.quest_subtitle: "Mega Diancie!"
+	quest.20103EF952C7F91A.quest_desc: [
+		"The best way of obtaining a Pokemon with optimal IVs is through Breeding."
+		"Breeding for IVs involves using two parents in the same egg group that have IVs that you want, and the best way to make the most of this is using EV training items and the Destiny Knot."
+		""
+		"EV training items, when held by one of the parents, will garuntee that its IVs of its respective stat will be passed down to the child."
+		"For example if you had a parent with 31 IVs in attack, giving it the Power Bracer will garuntee that those 31 Attack IVs will be passed to the Child."
+		"You would then have the other parent hold a different EV training item to get a different stat, or you can use a Destiny knot."
+		""
+		"The Destiny Knot is a very powerful breeding tool as it passes down FIVE IVs from either parent down to the child. "
+		""
+		"NOTE: It's important to remember that the Destiny Knot does NOT necessarily pass down 5 of the IVs of the parent that holds it, rather it can take 5 IVs from BOTH PARENTS, and it is RANDOM. This means that it could pass down 3 IVs from one parent, and 2 from the other. "
+		""
+		"This method works best when you have a 5IV Parent (so a Pokemon with 5 maxed out IVs, lets say max everything other than speed) and another 5IV Pokemon that specifically has a maxed out stat that you are missing, in this example Speed. You can optimise your chances of getting a 6IV pokemon by giving the first 5IV Parent the Destiny knot, then giving the other Parent the Power Anklet. This means that you are getting a garunteed 5IVs passed down to the child, plus the maximum speed. Granted this does not garuntee you a 6IV pokemon because the stats being chosen by the Destiny knot are still RANDOM"
+	]
+	quest.20103EF952C7F91A.quest_subtitle: "Breeding to Improve IVs"
+	quest.20103EF952C7F91A.title: "Breeding"
+	quest.21958D9AFC8F8F56.quest_desc: [
+		"Every Pokemon has a unique Base Stat Total that is a total of the Pokemons other stats: HP, Attack, Defence, Speed, Special Attack and Special Defence. These stats CANNOT be changed. "
+		""
+		"The base stats of a Pokemon make up the foundation of a Pokemon's stats that can be built on through various means, the first being Natures. Natures influence the Pokemon's stats by providing a 10% increase to one stat, and a 10% decrease to another. "
+		""
+		"For example, a Pokemon with the Adamant nature will receive a 10% increase in ATTACK, with a 10% decrease in SPECIAL ATTACK. This is useful for Pokemon with a good base attack stats and access to decent physical moves, or for Pokemon that don't need their special attack stat."
+		""
+		"There are some Natures such as Docile or Serious that provide no changes whatsoever."
+	]
+	quest.221362723A264685.quest_desc: [
+		"&6Energy Trash Cans&r simply just use energy and do nothing with it."
+		""
+		"Not sure why you would ever want this, but it's here."
+	]
+	quest.2253D90ED35A96D1.quest_desc: [
+		"&#F81A45Starcatcher&r adds custom templates that allow you to customize your rod's appearance. There are two types: &6Tackle Templates&r and &6Skin Templates&r."
+		""
+		"&6Tackle Template&r change the appearance of the rod's bobber. Some of them even have custom sound effects."
+		""
+		"&6Skin Templates&r modify the appearance of the rod in your hand."
+		""
+		"These changes are purely cosmetic and don't give you any advantages, other than bragging right. They can be rarely fished up while fishing."
+	]
+	quest.2253D90ED35A96D1.title: "Templates"
+	quest.22572D0319706BB1.quest_desc: [
+		"When you cast your &dStarcatcher's Rod&r, a fish might bite after a while. Once one bites, you can reel it in. Reeling it in won't be easy tho, as you will need a minigame to be able to reel in the fish."
+		""
+		"The minigame is fairly simple, press Space (or right click) whenever the handle is above a &#ADDF81sweetspot&r. Hitting sweetspots will cause the fish to be reeled up and missing will obviously cause it to down. The reel is successful when the fish reaches the very top and, likewise, fails when it reaches the bottom, leaving you with nothing."
+		""
+		"Each fish is different and so will be the minigame. This means each fish will have different amount of &#ADDF81sweetspots&r, &#81DFC2sweetspot types&r, &9speed&r, &cpenalties&r and much more."
+	]
+	quest.22572D0319706BB1.title: "The Minigame"
+	quest.22614F8839899FC1.quest_subtitle: "Your gonna want some of these! These give you better control over your aircraft!"
+	quest.22AC4F0F8F015EFE.quest_desc: ["You are now rich! Be sure to gamble it all at &aRiamo's Casino&r to become richer!"]
+	quest.22D0F35B8FABC316.quest_desc: [
+		"The Recipe Tree is what truly sets &#EB7BFCE&#7BFCA2M&#7BEBFCI&r apart from other recipe viewer mods, such as JEI or REI. It allows you to get a tree of every step you have to take to craft a specific item."
+		""
+		"While looking at a recipe of any item, you can press the View Recipe Tree"
+		"{image:ftbquests:textures/emi/view_recipe_tree.png width:16 height:16 align:center}"
+		"button to open the item's Recipe Tree."
+		""
+		"Depending on what item you chose, you might have to expand the tree further by clicking on an item and then pressing the Set as default recipe"
+		"{image:ftbquests:textures/emi/default_recipe.png width:16 height:16 align:center}"
+		"button on the correct recipe to continue the tree."
+		""
+		"Eventually, you end up with a full Recipe Tree, showing you every step, every item you need and even items that will be leftover when you're done crafting."
+		""
+		"You can adjust the amount you want to craft by scrolling on top of the x1."
+		""
+		"Pressing the icon next to the Total Cost"
+		"{image:ftbquests:textures/emi/search.png width:16 height:16 align:center}"
+		"will toggle Crafting mode. This will add every item needed to your &eFavorites&r and automatically remove them whenever you get certain items in your inventory, until you eventually have the end result."
+	]
+	quest.22D647D9775EE4FB.quest_desc: [
+		"&oDo you find it annoying always having to go to a point to access your items? Or maybe you're tired of putting terminals all over your base? Wish you could access your network anywhere around your base?&r"
+		"If you said &aYES&r to any of these questions, then I have the answer for you: <rainb w=-1><wave a=0.25>WIRELESS</wave></rainb>"
+		""
+		"Simply craft an &6ME Wireless Access Point&r and a &6Wireless Terminal&r and you'll be able to just do that! Place the Access Point anywhere on your network and then link the Terminal inside of the Access Point's GUI in the top right slot."
+		""
+		"Make sure that you're generating enough power to sustain the Access Point and that your Terminal is charged. You can charge your Terminal just like how you'd charge &eNether Quartz&r into &eCharged Quartz&r."
+		""
+		"If you've done everything correctly, you will be able to &baccess your items by right clicking the Terminal&r! You can also open the Terminal by binding a keybind!"
+	]
+	quest.22D647D9775EE4FB.title: "Wireless Technology"
+	quest.23AABF4A143CABEB.quest_subtitle: "Mega Pidgeot!"
+	quest.24ADAB95B8D24FE2.quest_desc: ["Draw on grass or dirt with a green chalk to get this drawing."]
+	quest.24ADAB95B8D24FE2.title: "Grass"
+	quest.24D11A094A7B9277.quest_desc: ["Obtain 69 cogs."]
+	quest.24E15C266479F67E.quest_subtitle: "Mega Tyranitar!"
+	quest.257A9CF3C232A9F9.quest_desc: [
+		"A network can only have up to 8 channels. This is a very low amount even if you don't go for any advanced setups."
+		""
+		"If you want to increase the number, you will need to get an &6ME Controller&r. A single ME Controller will give you &b32 channels &9PER SIDE!&r That way you can connect more &eME Drives&r or more &eStorage Buses&r to your network."
+		""
+		"The ME Controller also allows you to see how much power your network consumes."
+		""
+		"You can connect multiple ME Controller together to get even more channel, but they have certain placement rules:"
+		"&o&l  1. You can only have one ME Controller per network&r"
+		"&o&l  2. The biggest ME Controller you can build is 7x7x7&r"
+		"&o&l  3. There can only be up to two ME Controllers connected to another ME Controller on each axis&r"
+		"If these are hard to visualize, I recommend to open the guide page by holding G on an ME Controller. &8<wave a=0.2>You can even do it on the one in this quest.</wave>&r"
+	]
+	quest.2588D8A4CADFD477.quest_subtitle: "Found in Buried Treasure"
+	quest.259A2C39A2784A74.quest_subtitle: "Mega Sharpedo!"
+	quest.25E14AB6303B2C99.title: "<scuncommon>Uncommon</scuncommon>"
+	quest.26465BE045EBD869.quest_subtitle: "Mega Altaria!"
+	quest.267B8277A2ED299F.quest_desc: ["Equipping a Z-Ring allows your Pokemon to use Z-Moves in battle."]
+	quest.267B8277A2ED299F.quest_subtitle: "Obtain a Z Ring!"
+	quest.267B8277A2ED299F.title: "Z Ring"
+	quest.271BBFEB9B1542C2.quest_desc: [
+		"&6Cables&r are a way to connect your components together to form a network. A lot of AE2 blocks are able to connect together even without cables, such as &eME Drives&r."
+		""
+		"&6Channels&r are an important aspect in AE2, which simply limits how many components you can connect together in a single network. Each machine always takes up a channel."
+		""
+		"Fluix ME Glass Cables are able to transfer 8 channels."
+		""
+		"The difference between Quartz Fiber and Fluix ME Glass Cables is that &bQuartz Fiber only transfers power across&r them, while &bFluix ME Glass Cables transfer both power and channels across&r. Thus Quartz Fiber allows you to create \"sub-networks\" inside of your networks, but that's a more advanced topic in the mod, so you can, for the most part, just use Fluix ME Glass Cables."
+	]
+	quest.271BBFEB9B1542C2.title: "Cables \\& Channels"
+	quest.273580A9FBFC27C3.quest_desc: ["The &6Piggy Bank&r allows you to store your coins in a convenient place. It also automatically converts your coins to the highest tier of coin when possible."]
+	quest.27C1FA13E930237A.quest_desc: [
+		"FTB mods are important parts of most modpacks. They provide quests, teams and other useful features."
+		""
+		"You can find most buttons for FTB mods on the top left corner of your inventory."
+	]
+	quest.288D8D1A7FE38879.quest_desc: [
+		"See this strange looking forest? Silently watched over by the &eFallen Stars&r of the End sky, grow &eVivid Nihilium&r and &ePream Trees&r. These last have yellow and blastproof wood, just like Endstone! They also yield &ePream Berries&r from their foliage, which also heal you when eaten."
+		"{@pagebreak}"
+		"Now let's look at the other side of the mirror. Below the &6Dreaming Den&r is the &eUnderisland&r, which could be considered a sub-biome. The roof is covered in &eOblivion&r, a strange void corrupted moss that can be used as a repair material for anything, and &eOblivines&r. You can latch to them not to fall, and they grow &eOblifruits&r, which have a chance not to be consumed on use!"
+		"{@pagebreak}"
+		"Lastly, scattered both above and below the biome are glowing &eCrystal Spikes&r. They are mainly useful for crafting decorative blocks, but the ones below the islands have a chance to be &eVoided&r, which can be crafted into tools that mine faster the more experience you have, acting as an upgrade to gold."
+		"{@pagebreak}"
+		"In this new place spawn two new mobs, the &eCrystie&r and the &eBehemoth&r."
+		""
+		"&eCrysties&r are little crystal fairies, with an explosive filiation with &eEnd Crystals&r. Would you dare to hit one, it would then attempt to dive straight into you to explode in a sparkly bang, or simply when it dies."
+		""
+		"&eBehemoths&r are lazy giants sleeping anywhere on the ground of the &6Dreaming Den&r. Be careful though, as getting too close will wake them up, and they're quite grumpy! They are immune to knockback and ranged attacks, but drop powerful physical enhancing meat when defeated."
+	]
+	quest.28D5533CF025F824.quest_subtitle: "Mega Medicham!"
+	quest.28FB92E97612915B.quest_desc: ["The Ender Dragon now drops meat items that you can use to make various dragon based food."]
+	quest.28FB92E97612915B.title: "Cook... the Dragon?"
+	quest.295DF9165FE26B7D.quest_desc: [
+		"Welcome to the economy of &dHorizon&r! &dHorizon&r uses Mayview coins and Create: Numismatics as its form of currency."
+		""
+		"Numismatics is a &2currency mod&r that boasts easy-to-use systems for simple shops as well as leaving room for your wildest redstone money-making dreams."
+		""
+		"[ \"Before continuing with the economy quests, you should take a look at the \", { \"text\": \"Mail Network quests\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1B81EED368063E8A\" } }, \", as earning money will require you to know how to send mail using the Envelope mod.\" ]"
+	]
+	quest.29755FE008C28594.quest_desc: ["Strange wormholes found throughout the End that can teleport you to another part of the dimension."]
+	quest.298309CB9C818953.quest_desc: [
+		"A &6Quantum Ring&r is special multiblock structure, that allows you to setup your network in another location without routing a bunch of cables all over the world. Even across dimensions!"
+		""
+		"You normally need two of them that you then link together, but in this case you only need one!"
+		"Simply build a square using the 8 &6ME Quantum Rings&r and place the &6ME Quantum Link Chamber&r in the middle anywhere on your network."
+		""
+		"If they change appearance, then you have built the Quantum Ring correctly and you may proceed to the next quest!"
+		""
+		"Make sure you increase the amount of power you're generating before you attach a Quantum Ring to your network! These things cost &c&l<turb>A LOT</turb>&r of power to run."
+	]
+	quest.298309CB9C818953.title: "Quantum Ring"
+	quest.29A82FBB4DB8D707.quest_desc: [
+		"The &6Quartz Wrench&r allows you to rotate an AE2 block with right click or disassemble it with sneak and right click."
+		""
+		"Did you know you can also use a &eCreate Wrench&r for the exact same purpose?"
+	]
+	quest.29F26D32B09DAE28.quest_desc: [
+		"&6Coins&r are a low tier form of currency. They replace Emeralds inside of Villager trades and are mainly used to trade with Villagers. Coins can also be found as loot inside of chests."
+		""
+		"They come in &#FF7E0FCopper&r, &7Iron&r, &eGold&r and &bDiamond&r variants and can be upgraded (or downgraded) to each tier at a rate of 1:8."
+		""
+		"1 &bDiamond&r = 8 &eGold&r = 64 &7Iron&r = 512 &#FF7E0FCopper&r"
+	]
+	quest.29F26D32B09DAE28.title: "Coins"
+	quest.2AA92F06E6678B59.quest_subtitle: "Mega Ampharos!"
+	quest.2ADE33210012686B.quest_desc: [
+		"The &6Fish Satchel&r is basically a fish version of a bundle. It can hold up to a stack of different fish."
+		""
+		"When right clicked, you can toggle it between opened and closed. While opened, any fish that enter your inventory will be immediately put into the &6Satchel&r."
+	]
+	quest.2B5A3BF64E037883.quest_desc: ["&6Hats&r are simple cosmetic items that can be found in shipwrecks. Some of them might have bonus for the minigame."]
+	quest.2B6D7ED85A207B54.quest_desc: [
+		"Effort Values are by far the most important stats a pokemon can have, while also being the stat that you have the most control over."
+		""
+		"A Pokemon can have a maximum of 510 EVs, split across it's 6 stats, where an individual stat can have a maximum of 255 points attributed to it."
+		"EVs will increase a Pokemons stat by 1 per 4 EVs, so 4 EVs in attack will increase the Pokemon's total attack stat by 1 point."
+		""
+		"Every Pokemon when caught will start off with 0 EVs, a blank slate for you to do whatever you wish with."
+		"EVs can be altered through a few methods:"
+		"- Increase via battling"
+		"- Increase via vitamins/feathers"
+		"- Decrease via berries."
+		""
+		"Let's explore these more."
+	]
+	quest.2B6D7ED85A207B54.quest_subtitle: "Effort Values"
+	quest.2B8DB5675D534207.quest_subtitle: "Kill an Elder Guardian"
+	quest.2C314FBF5257D001.quest_desc: ["Discover all the Pokmemon that originate from the kanto region"]
+	quest.2C314FBF5257D001.quest_subtitle: "Complete the Kanto Pokedex"
+	quest.2C314FBF5257D001.title: "Discover Kanto!"
+	quest.2C8BA75EF1C9F231.quest_desc: ["Use your newly crafted Pokeballs to catch a new team member!"]
+	quest.2C8BA75EF1C9F231.quest_subtitle: "Make a New Friend!"
+	quest.2C8BA75EF1C9F231.title: "Catch a Pokemon"
+	quest.2C967399DF90C30F.quest_subtitle: "Probably the best upgrade"
+	quest.2C98C5DDA98FD70C.quest_subtitle: "Found in Pillager Outposts"
+	quest.2CCB20A497104EA6.quest_desc: [
+		"Throughout the End, you will find some odd spices that you will be able to use to make some peculiar dishes."
+		"{@pagebreak}"
+		"Ethereal Saffron"
+		"{image:endersdelight:item/ethereal_saffron width:50 height:50 align:center}"
+		""
+		"Bizarre plant that seems to be able to regenerate when cut, resulting in two."
+		"{@pagebreak}"
+		"Amberveils"
+		"{image:endersdelight:item/amberveils width:50 height:50 align:center}"
+		""
+		"Unusual fungi that are able to \"corrupt\" other fungi into itself."
+		"{@pagebreak}"
+		"Chorusflame"
+		"{image:endersdelight:item/chorusflame width:50 height:50 align:center}"
+		""
+		"A spicy flower that can grow into more when planted on End Stone."
+		"{@pagebreak}"
+		"Voidpepper"
+		"{image:endersdelight:item/voidpepper_sprout width:50 height:50 align:center}"
+		""
+		"A bizarre fruit that can spread to other End Stone blocks when planted. It bears fruit after a while, which can then be harvested by either breaking it or shearing it."
+		"It loses the ability to spread after a while. This can be reset by breaking it and placing it back."
+	]
+	quest.2CCB20A497104EA6.title: "Strange Spices"
+	quest.2CEBC36598CC89F2.quest_subtitle: "Found in Mineshafts"
+	quest.2DFFE5EA93E566E3.quest_desc: ["By combining a regular fishing rod with a Poke Rod Upgrade Template and your choice of Pokeball in a smithing table, you get a Poke Rod! This Tool allows you to fish for Pokemon in bodies of water. You can attach different berries to the rod as bait to influence what you can find!"]
+	quest.2DFFE5EA93E566E3.quest_subtitle: "Craft a Poke Rod"
+	quest.2DFFE5EA93E566E3.title: "Let's Go Fishing!"
+	quest.2E4E0A4110EED9B1.quest_subtitle: "Who hasn't made one of these before"
+	quest.2E4E0A4110EED9B1.title: "Joe shmoe"
+	quest.2E56D7DB33D756E4.quest_subtitle: "Easy starting transportation"
+	quest.2E56D7DB33D756E4.title: "Looney tunes"
+	quest.2ECB3273DC909DEA.quest_subtitle: "Epic dogfights incoming"
+	quest.2ED92A41A84E9064.quest_desc: ["Do it. I &oDare You"]
+	quest.2ED92A41A84E9064.quest_subtitle: "Release a Shiny Pokemon"
+	quest.2ED92A41A84E9064.title: "How Shiny is it Really?"
+	quest.2F9425B2FD068546.quest_desc: [
+		"You probably noticed that the base range for wireless access is relatively small. Well, you're able to fix it by crafting &6Wireless Boosters&r! Add up to 64 of them inside of an &eAccess Point&r and you'll increase the range you can access your network with your &eTerminal&r."
+		""
+		"&cAdding Wireless Boosters will increase your networks power consumption.&r"
+	]
+	quest.30191941E0D84FCB.quest_desc: [
+		"Stats are extremely important in Pokemon. They determine how hard your Pokemon hits, how well it can take a hit and how fast it moves. "
+		""
+		"Stats are made up of four Components:"
+		"- Base Stat Total (BST)"
+		"- Nature"
+		"- Effort Values (EVs)"
+		"- Indivisual Values (IVs)"
+		""
+		"Let's Explore these in more detail."
+	]
+	quest.30191941E0D84FCB.quest_subtitle: "Learn About Pokemon Stats!"
+	quest.30D78033FCCFB36A.quest_desc: ["There are several biomes and structures that you can find in the End! Try exploring them all."]
+	quest.30D78033FCCFB36A.title: "Biomes \\& Structures"
+	quest.30FCFE3C2CB7A628.title: "Catch The Beasts"
+	quest.31466E3EF72D4C96.quest_subtitle: "So basically, takeoff"
+	quest.31B52A057D58F766.quest_desc: ["Level up a Pokemon to level 100, the highest possible level"]
+	quest.31B52A057D58F766.quest_subtitle: "Obtain a Max Level Pokemon"
+	quest.31B52A057D58F766.title: "LEVEL 9000!"
+	quest.3226BCDEBF62A18B.quest_desc: [
+		"A more unique fishing spot is the <pulse colors=\"#440077\"><shake frequency=2>VOID</shake></pulse>."
+		""
+		"You will need a &eCloud Bobber&r again to achieve this though so the bobber just doesn't fall into the void."
+		""
+		"Then you'll need to find a suitable spot to even reach the void..."
+		"Some places are easier to get to the void than others..."
+		""
+		"Maybe there's something you can fish up to help you break the bedrock in the Overworld?"
+	]
+	quest.3226BCDEBF62A18B.title: "Void"
+	quest.3227E0A55FEACC2E.quest_desc: [
+		"The &6Payback Tag&r is a variant of the &eAddress Tag&r, that you can only get by mailing the &nMail Service&r."
+		""
+		"It allows you to do transactions through the mail network. Instead of sending items to someone else and hoping that they follow through with the transaction, you can have the Mail Service act as the middleman between the transaction. "
+		"{@pagebreak}"
+		"&l&nSeller&r"
+		""
+		"Inside of the &6Payback Tag&r, you can specify the price of the transaction and how long the buyer has to complete the transaction. You can then slap the &6payback tag&r, alongside an &eaddress tag&r, on a &epackage&r and then send it with a &emailbox&r. Once the &epackage&r arrives at the Mail Service, it will be kept in storage and a &6Payback Box&r will be sent to the buyer."
+		"{@pagebreak}"
+		"&l&nBuyer&r"
+		""
+		"Once the buyer receives the &6Payback Box&r, they can preview what they are receiving from the seller on the left side of the box's GUI. The slots will also show them what the price is so that they can fill the &6box&r with the correct items. After they have filled and packed the &6box&r, they can send it back through a &emailbox&r. Fortunately, the &6box&r already comes pre-applied with the correct &eaddress tag&r."
+		"{@pagebreak}"
+		"&l&nSeller \\& Buyer&r"
+		""
+		"When the Mail Service receives the &6Payback Box&r, it will send the &epackage&r with the goods to the buyer and another &epackage&r with the payment back to the seller."
+	]
+	quest.3241EE9C54FF8B75.quest_subtitle: "Mega Camerupt!"
+	quest.3293D6A063383BCD.quest_subtitle: "Found in Igloos"
+	quest.329FE5C4FF7344C6.quest_desc: ["Want a bit of extra range when working with the &eMech Trowel&r? Combine it with an &6Extended Range Template&r to get 4 extra blocks of reach!"]
+	quest.32D5E58655B30ED6.quest_desc: ["The &6Bartering Station&r will take any gold inside of it and give them to Piglins nearby. Any items that Piglins trade are then magically teleported into the station."]
+	quest.33219C53FFC750C6.quest_desc: [
+		"&#F81A45Starcatcher&r allows you to fish in lava as well!"
+		""
+		"A flimsy rod won't do though, you will either need to replace your hook with an &eAmethyst Hook&r or upgrade your rod with netherite."
+	]
+	quest.33219C53FFC750C6.title: "Lava"
+	quest.3351ABA1907E8F11.quest_desc: ["The &6Bank Meter&r is an item you can put in your accessories slot, that will then display your current bank balance on the top left corner of yours screen."]
+	quest.33B98B6A1C3A6F3F.quest_desc: [
+		"Here's some starter gear to get you started in the modpack."
+		""
+		"Quests are currently work in progress, so stay tuned for future updates!"
+	]
+	quest.33B98B6A1C3A6F3F.title: "Welcome to Horizon!"
+	quest.33E92C3B3665EA7B.quest_desc: ["You can also heal your Pokemon using various healing items, that can be crafted using these base ingredients."]
+	quest.33E92C3B3665EA7B.quest_subtitle: "Obtain Useful Ingredients Used for Crafting Healing Items "
+	quest.33E92C3B3665EA7B.title: "Who needs Doctors?"
+	quest.34397A99252E120E.quest_desc: [
+		"&6Depositors&r allow you to set a price, and then emit 1 redstone tick pulse once a player deposits money."
+		""
+		"Players can deposit money using their Bank Card or Coins in their inventory."
+		""
+		"&6Brass Depositors&r allow you to select more specific prices, whereas &6Andesite Depositors&r only one single type."
+	]
+	quest.34703414C61627E1.quest_desc: [
+		"Once you fold your &eLetter and Quill&r, it becomes a &6Letter&r."
+		""
+		"Now it is ready to be sent as mail."
+		""
+		"Alternatively, you can also place it in the world on a wall."
+	]
+	quest.34C2FF061DBE8013.quest_subtitle: "Buy it from a master Cleric"
+	quest.34FEA75350398792.quest_desc: [
+		"Pressing the icon on the right menu"
+		"{image:ftbquests:textures/emi/search.png width:16 height:16 align:center}"
+		"will switch the menu to only show Craftables. This means, it'll show whatever you can currently craft with the items in your inventory in whatever container you have currently open."
+		""
+		"Pressing the icon"
+		"{image:ftbquests:textures/emi/craftables.png width:16 height:16 align:center}"
+		"will switch it back to Index mode, showing every item."
+	]
+	quest.35133040E45DE87C.quest_subtitle: "Mega Heracross!"
+	quest.358F86E457ECED59.quest_subtitle: "Do it"
+	quest.358F86E457ECED59.title: "The Best Fisherman!"
+	quest.35C1CCD86A2EB20C.quest_desc: [
+		"A &6sealed letter&r or &6box&r need to have their seal removed first before you can open their contents. This can be done by holding right click."
+		""
+		"But be aware that once you have removed the seal, you will no longer have an indicator of who sent the &eletter&r/&epackage&r. So, make sure you remember who the package is from."
+	]
+	quest.35C1CCD86A2EB20C.quest_subtitle: "I wonder who it's from."
+	quest.35C1CCD86A2EB20C.title: "Sealed Letter \\& Sealed Package"
+	quest.36459C1C9E06DAFC.quest_desc: ["Tier 3 Pokeballs make up some of the best available balls in the game, giving you (almost) the best chances of catching a Pokemon!"]
+	quest.36459C1C9E06DAFC.quest_subtitle: "Make a Tier 3 Pokeball!"
+	quest.36459C1C9E06DAFC.title: "Even Better Pokeballs?!"
+	quest.36826FE51D4E759B.quest_desc: ["Play a jukebox in the Meadow to get this symbol."]
+	quest.36AF82A5B80C18A7.quest_desc: [
+		"&6Tackle Boxes&r serve two purposes."
+		""
+		"First, they allow you to store all of your fishing related items, even having a specific slot for all of the fishes you catch."
+		""
+		"Second, they allow you to modify your Starcatcher's Rod's bobber, hook and bait. Changing those will make the minigame easier (or even harder in some cases). This can be helpful if you're having trouble fishing up a specific fish."
+	]
+	quest.36D4C6EC0005CB03.quest_subtitle: "Mega Abomasnow!"
+	quest.36D85DFDD8E32455.quest_subtitle: "I WILL BE PILOT"
+	quest.36EBD9F6447B4BCC.title: "<sccommon>Common</sccommon>"
+	quest.36FE2D18C3567CA8.quest_subtitle: "Mega Blaziken!"
+	quest.373BD8573DAB6F05.quest_desc: [
+		"&6ID Cards&r are used to allow other players access to Numismatics' protected blocks, such as &eVendors&r, &eDepositors&r and &eBlaze Bankers&r."
+		""
+		"These &6ID Cards&r allow you to easily &agive access&r to other players or for others to give you access."
+	]
+	quest.373BD8573DAB6F05.title: "Business Partner"
+	quest.3750550195B5E57D.quest_desc: ["Pokeballs come in all sorts of variations that can increase the chance of catching a Pokemon in different situations"]
+	quest.3750550195B5E57D.quest_subtitle: "Make a Tier 2 Pokeball!"
+	quest.3750550195B5E57D.title: "Better Pokeballs?"
+	quest.379DE51307C04D67.quest_desc: [
+		"Before you can send mail, you will need to first specify the address you want to send your mail to. This is done with an &6Address Tag&r."
+		""
+		"Right click an &6address tag&r to write the address and then hit the &2Confirm&r button. Afterwards, you can right click the &6address tag&r over a &eletter&r or &epackage&r in your inventory to add the address to the letter/box."
+		""
+		"Writing a player's name is the same as writing the address to their default &emailbox&r. Meaning that if you want to send a player mail and don't know any of their addresses, you can just write down their name and the mail network will automatically redirect it to their default &emailbox&r."
+	]
+	quest.37FDE700547F8140.quest_subtitle: "Obtain the Cells and Cores necessary to construct 100% Zygarde!"
+	quest.37FDE700547F8140.title: "100% Zygarde"
+	quest.38586F0F17734D3A.title: "Catch The Lake Guardians!"
+	quest.38C75413A2DDF85D.quest_subtitle: "Shoots arrows that do quite a bit of damage, just dont look down while shooting... (will nuke ur plane)"
+	quest.39455C6BBA6D751F.quest_desc: ["&6Advanced Item Collectors&r have a bigger range that they can be configured to. They also allow filtering so that they only pick up certain items."]
+	quest.39CDD4C0E2386618.quest_desc: [
+		"Some of these materials will be needed for AE2. Make sure to gather these before starting!"
+		""
+		"You probably won't use all of the materials listed here and will end up with excess, but it's better to have more than enough than to end up with one missing item."
+	]
+	quest.39CDD4C0E2386618.title: "Gather some materials"
+	quest.3A831A10A3B9755C.quest_desc: ["&6Smart Cables&r have a display on them that visualizes &bhow many channels are transfered&r through the cable and through &eJade&r (the tooltip that appears at the top of your screen when you're looking at something)."]
+	quest.3AA452ACB3A095EF.quest_desc: [
+		"Ever wondered how much damage you do and didn't want to kill accidentally your friends? &0(Or maybe you just don't have any friends?)&r"
+		"The &6Target Dummy&r comes to the rescue! Place it down and give it a few whacks, the dummy will display how much damage a hit did and how much DPS you're doing. "
+		""
+		"Sneak left click the dummy to remove it."
+		""
+		"Equip it with armor to give it armor values."
+		"Equip it with an undead mob head to make it undead."
+		"Equip it with a banner to make it enter Boss Mode, a mode where you have to 'kill' the dummy as quickly as possible."
+	]
+	quest.3ACFE068F465A7A5.quest_desc: ["Be careful with foxes near letters..."]
+	quest.3ACFE068F465A7A5.title: "Letter"
+	quest.3AE2C5EBB4D14DA3.quest_subtitle: "Mega Sableye!"
+	quest.3B0E634B072FFAB9.quest_desc: [
+		"Aside from Spurs and Cogs, there are 6 total forms of currency in Horizon. Like coins, they also convert at a rate of 1:8."
+		""
+		"1. &#f29062&lSpur&r"
+		"2. &#d3fcd9Bevel&r"
+		"3. &#a6a6a6Sprocket&r"
+		"4. &#f8ca67&lCog&r"
+		"5. &#faf25eCrown&r"
+		"6. &#4c4042Sun&r"
+		""
+		"1 &#4c4042Sun&r = 8 &#faf25eCrown&r = 16 &#f8ca67Cog&r = 64 &#a6a6a6Sprocket&r = 512 &#d3fcd9Bevel&r = 4096 &#f29062Spur&r"
+	]
+	quest.3B0E634B072FFAB9.title: "All Currencies"
+	quest.3C262A06CD373045.quest_subtitle: "Useful and possibly destructive upgrades for your aircrafts!"
+	quest.3C262A06CD373045.title: "Upgrades! :steamhappy:"
+	quest.3C8008863F4155D9.quest_desc: [
+		"&6Building Gadgets&r is a mod that adds various tools that help around building."
+		""
+		"Check out your key binds and look for a \"Settings Menu\" key. This is the most important key you will need to know when using the building gadgets as it allows you to configure your gadgets."
+		""
+		"All of these devices require power."
+		""
+		"The provided guide book, \"Gadgets for Derps\", will go into more detail about these gadgets."
+	]
+	quest.3C8008863F4155D9.title: "Building Gadgets"
+	quest.3CD115070F7669D0.title: "Catch The Guardian Deities!"
+	quest.3CD7822A3F293D84.quest_desc: [
+		"&6Bobbers&r mainly modifies the sweetspots in a minigame."
+		""
+		"[ \"They don't change the appearance of the bobber however. You need \", { \"text\": \"Tackle Templates\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2253D90ED35A96D1\" } }, \" for that.\" ]"
+		""
+		"Don't be afraid to use them to make fishing easier. It's even recommended to use them as some fishes might be impossible to even reel in without them..."
+	]
+	quest.3CD7822A3F293D84.title: "Bobbers"
+	quest.3CE548B5CB0162B0.quest_desc: ["A Pokemon's Nature can be changed through the use of Mints. Mints are cratfed using Mint Leaves which can be found growing around the world. To craft a mint, you simply take three of the mint colour that represents the stat you want to increase (for example red for attack) with one of the colour representing the stat you want to decrease (for example Cyan for Special Attack) and this will craft a singular mint that you can feed to your Pokemon"]
+	quest.3CE548B5CB0162B0.quest_subtitle: "Obtain All the Mint Leaves!"
+	quest.3CE548B5CB0162B0.title: "Mint Leaves"
+	quest.3CF997C14548F03B.quest_subtitle: "Mega Alakazam!"
+	quest.3D016A926E0EB70E.quest_desc: [
+		"After you have collected the eyes, you will now need to find a Stronghold. Then you'll be ready to enter the End."
+		""
+		"Make sure you're well prepared for the End. You most importantly will need some form of traversal option, as not only are the islands bigger, but can also be above each other. Consider getting some Relics like the &bWarp Drive&r or &bPhantom Boots&r, &ba plane&r from Immersive Aircraft, &ba grappling hook&r or even &ba Pokémon capable of flight&r."
+	]
+	quest.3D016A926E0EB70E.title: "Find a Stronghold"
+	quest.3D13C9D094E63030.quest_desc: ["You're now able to live in the End thanks to the &6End Respawn Anchor&r. It works like the Nether version, where you can charge it with either &bEnder Pearls&r or &bEyes of Ender&r and everytime you die, you instead respawn next to the Anchor, using one charge."]
+	quest.3D534A15F591B2A4.quest_desc: [
+		"Currently, whenever you fold a &eletter&r or pack a &ecardboard box&r, there will be no indication on who the &eletter&r or &ebox&r is from. That's where the &6Seal Stamp&r comes in!"
+		""
+		"You can stamp a &eletter&r or &ebox&r, by hovering a &6stamp&r over one in you inventory and then pressing right click &8(similar to interacting with a bundle)&r. Once stamped, the &eletter&r or &ebox&r will have your name on it and a stamp with the first character of your username!"
+	]
+	quest.3D534A15F591B2A4.title: "Seal Stamp"
+	quest.3DBB8084AA753753.quest_desc: [
+		"The TM Machine allows you to use Blank TMs to craft them into Technical Machines that can teach a Pokémon a move in their moveset. The items used depends on the move being crafted, often requiring type gems of the move's respective type, sometimes they even use type gems of a different type and other items that fit the move's theme."
+		""
+		"The resulting Technical Machine can only be used once!"
+		""
+		"You can't craft every TM move from the start however. You first have to unlock them by obtaining Pokémon that know the respective move or by right clicking a Data Monitor with a Technical Machine."
+	]
+	quest.3DBB8084AA753753.title: "TM Machine \\& Blank TMs"
+	quest.3DFE204F74CCE7F2.quest_desc: [
+		"If you want to use your &echests&r or &eitem vaults&r as part of your storage network, you can craft a &6ME Storage Bus&r. Just attach it to whatever container you want to use and connect the bus to your network and your network will have access to those items!"
+		""
+		"Here's a simple physical storage setup using a &eCrystal Resonance Generator&r and Create's &eItem Vaults&r."
+		"{image:ftbquests:textures/storage/physical.png width:100 height:100 align:center}"
+	]
+	quest.3DFE204F74CCE7F2.title: "Physical Storage"
+	quest.3EAAD1829E6E57E0.quest_desc: ["The &6Void Barrens&r is a desolated mountainous biome, full of &bBlackstone&r, &bObsidian&r and &bSmooth Basalt&r, where everything is either dead or not born yet."]
+	quest.3EDDFFC0CE864EC4.quest_desc: [
+		"Every wild Pokemon When defeated will give a number of EVs, usually ranging from 1 to 3, for a specific stat. The number of EVs given typically changes based on the evolutionary stage of a Pokemon. For example a Wooper will give 1 HP EV, while a Quagsire will give 2 HP EVs. "
+		""
+		"There are hundreds of resources online detailing what EVs each Pokemon provides when defeated, so if you plan to use this method research which Pokemon you need to defeat!"
+		""
+		"This process can be made much easier however with the use of EV Training Items. These are Held items that provide extra EVs for each wild Pokemon you defeat, in addition to the EVs already provided by the wild Pokemon."
+		"- Power Anklet will give 4 Speed EVs"
+		"- Power Lens will give 4 Special Attack EVs"
+		"- Power Bracer will give 4 Attack EVs"
+		"- Power Weight will give 4 HP EVs"
+		"- Power Belt will give 4 Defence EVs"
+		"- Power Band will give 4 Special Defence EVs"
+		""
+		"This means that if your Pokemon is holding a Power Bracer, and defeats a wild Wooper, your Pokemon will gain 1 HP EV, and 4 Attack EVs"
+	]
+	quest.3EDDFFC0CE864EC4.quest_subtitle: "Obtain Each of the EV Training Items"
+	quest.3EDDFFC0CE864EC4.title: "EV Training"
+	quest.3EEDF89A1784E0C0.quest_desc: [
+		"&dEnvelope&r comes with &6Mail Recipes&r, which are basically virtual address you can send mail to and potentially receive items back."
+		""
+		"Two known services are"
+		"- &nMail Service&r: Anything related to mail items can be received from them. You can receive &ePayback Tags&r, customized &estamps&r and even do a letter broadcast!"
+		"- &nAutomated Supply Service&r: They offer some neat recipes for materials that are usually not craftable."
+		""
+		"Make sure when you're sending items to them, that &cthe items are each in a seperate slot&r. So for example, the &nAutomated Supply Service&r offers a way to convert 6 &brotten flesh&r into 1 &bleather&r. To do so, simply place the one rotten flesh in each slot of a package, pack the box, slap an address tag with their address. You don't have to do this one by one, you can do multiple requests of the same order. So if you want to do 4 &bleather&r, place 4 &brotten flesh&r in each slot, so a total of 24 &brotten flesh&r."
+	]
+	quest.3EEDF89A1784E0C0.title: "Mail Recipes"
+	quest.3FEC404D6D073128.quest_desc: [
+		"Physical Attacks are moves used by Pokemon that typically make some sort of contact with the opposing Pokemon. This includes moves such as Earthquake, Fire Fang or Aerial Ace."
+		""
+		"Physical Attacks utilise the users Attack stat and work against the opponents Defence stat."
+	]
+	quest.3FEC404D6D073128.quest_subtitle: "Obtain a Physical TM/TR"
+	quest.3FEC404D6D073128.title: "Physical Attacks"
+	quest.40809A14D402451D.quest_desc: [
+		"&6Fluix ME Covered Cables&r are not really much different between the regular &eFluix ME Glass Cables&r, other than asthetics."
+		""
+		"&6Fluix ME Dense Covered Cable&r, however, are able to carry &b32 channels&r instead of only 8 of their smaller counterpart!"
+	]
+	quest.40809A14D402451D.title: "Covered Cables"
+	quest.41D1366551168847.quest_desc: ["Slay the dragon and free the End dimension from its grasps!"]
+	quest.41D1366551168847.title: "Kill the Dragon"
+	quest.42AA595716E186E1.quest_subtitle: "Mage Latios!"
+	quest.433D2B2BC3EA49C7.quest_subtitle: "Mega Scizor!"
+	quest.433E63073948E6C3.quest_desc: [
+		"&eShulker Box&r can now be enchanted with some pretty neat &eenchantments&r!"
+		"{@pagebreak}"
+		"&6&lVacuum&r"
+		"Comes in two levels. Whenever the player picks up an item, it tries to insert the item into the shulker box, as long as the slot has space for it."
+		""
+		"The first level ignores empty slots and won't let the item in, even when there's empty space. The second level adds items to the shulker box, while allowing them to enter empty spaces."
+		"{@pagebreak}"
+		"&6&lVoid&r"
+		"Like the first level of Vacuum, but items are voided if they exceed the stack limit."
+		"{@pagebreak}"
+		"&6&lRefill&r"
+		"When the block you're placing runs out in your inventory, the shulker box will try to refill, if it has the same block."
+	]
+	quest.433E63073948E6C3.title: "Shulker Enchantments"
+	quest.4342F4E3C85029E1.quest_desc: ["&6Hooks&r mainly modify where you can fish, the things you're able to reel in and the handle inside of the minigame."]
+	quest.4342F4E3C85029E1.title: "Hooks"
+	quest.43F37CCB2BD76D6E.quest_desc: [
+		"On the top left of your inventory, you will find the Claim Manager. Clicking on it will open a small map of your current area. You can now click through different chunks to claim them. Right clicking will unclaim them."
+		""
+		"When a chunk is claimed, it'll protect from most destructive events, such as creeper explosions. In multiplayer, claims will prevent other players from being able to destroy any blocks and even interacting with certain blocks, such as chests."
+		""
+		"If you want to give certain players to interact inside of your claims, you will have to either ally them or invite them to your team. Check the Teams quest for more information."
+	]
+	quest.440BF4BD7E53ADCA.quest_desc: [
+		"The &6Selling Bin&r is a simple block that is able to sell certain items into coins."
+		""
+		"It can be configured inside of its menu, allowing you to specify which coin to extract, if it makes sound when an item is sold or enable auto-selling."
+	]
+	quest.440BF4BD7E53ADCA.quest_subtitle: "A different selling bin"
+	quest.44623DDD83BC0DCA.quest_desc: [
+		"Wished you could dye your &eShulker Boxes&r like the &ebackpacks&r? Thanks to the &6Shulker Dyeing Station&r that's now possible!"
+		""
+		"Inside of the station you can mix and match dyes to get a color, similar to how you'd dye leather armor or backpacks."
+		""
+		"Not only that, but you can give the top and the bottom halves different colors!"
+	]
+	quest.44C07815767ED43A.quest_desc: ["Equipping a Tera Orb allows your Pokemon to activate it's Tera Type in battle. "]
+	quest.44C07815767ED43A.quest_subtitle: "Obtain a Tera Orb!"
+	quest.45375AE6AA0A34AC.quest_desc: ["The remains of what used to be a dragon. Now only good for plant fertilizer"]
+	quest.457A78F92BCB72A1.quest_desc: [
+		"Worried about creepers blowing up your shulker boxes? No more!"
+		""
+		"Applying a &6Hardened Shulker Template&r and &eObsidian&r to a &eShulker Box&r in a &eSmithing Table&r will harden it, making it completely resistant to explosion, even in item form!"
+		""
+		"These upgrades can be found in ancient cities and end cities."
+		""
+		"&8<turb a=0.2>Did you know that nether stars are immune to explosions?</turb>&r"
+	]
+	quest.458B622F12812BF2.quest_desc: [
+		"If you have multiple colors of a &echalk&r, you can store them inside of a &6Chalk Box&r to save on inventory space. "
+		""
+		"Right clicking in the air will open a menu where you can insert the chalk. You can also insert chalk into the box similar to how you insert items into bundles."
+		""
+		"Right clicking a block will then draw with whatever chalk you have currently selected. Sneaking at the same time will bring the same menu where you can select a drawing."
+		""
+		"Sneak right clicking in the air will cycle between the chalk inside of the box."
+		""
+		"The box also allows you to use &bGlow Ink Sacs&r or &bGlowstone Dust&r more efficiently. Inserting one of them will fill up a bar that gradually gets used up whenever you draw. "
+	]
+	quest.46191333D6C9AFA9.title: "<scepic>Epic</scepic>"
+	quest.4655B1359AD0AEA7.quest_desc: ["&6Portable Bank Terminals&r, as the name implies, are an item version of &eBank Terminals&r, basically allowing you to access your bank without a block placed nearby."]
+	quest.46DCF3A45AC8AE12.quest_desc: [
+		"Numismatic Extractors are <rainb><turb a=1>the new thing</turb></rainb>!"
+		""
+		"The Numismatic Extractor takes one input at a time and converts them into either &eCoins&r or &eSpurs&r. Automatable things, such as crops, will be turned into Coins, while items that require more manual labor will turn into Spurs."
+		""
+		"However, they are relatively slow. It's better to make a few of them and leave them running in the background while working on something else."
+		""
+		"While items cannot be inserted into them automatically, the outputs can be extracted."
+		""
+		"The Extractors also accept redstone input to pause their process, if you ever need to pause it for whatever reason."
+		""
+		"You can get a list of items that can be sold by typing &#54FC54#sellables&r into the EMI search bar."
+	]
+	quest.46DCF3A45AC8AE12.quest_subtitle: "Selling Bins are <wave a=0.5 w=-1>SOOOOOO 2023...</wave>"
+	quest.46DCF3A45AC8AE12.title: "Numismatic Extractor"
+	quest.47196875B4D3FA38.quest_desc: [
+		"Special Attacks are moves used by Pokemon that inflict special damage. These moves do not involve making physical contact with the opponent. This includes moves such as Thunderbolt, Ice Beam and Shadow Ball."
+		""
+		"Special Attacks utilise the users Special Attack stat against the opponents Special Defence stat"
+	]
+	quest.47196875B4D3FA38.quest_subtitle: "Obtain a Special TM/TR"
+	quest.47196875B4D3FA38.title: "Special Attacks"
+	quest.4738D378459007A4.quest_desc: ["Want to be able to also craft at the same time you're viewing your items? Upgrade your &eME Terminal&r into a &6ME Crafting Terminal&r, that contains a crafting table!"]
+	quest.4759BDDEADFF2E42.quest_desc: ["The &6Crystal Peaks&r biome is a gloomy, mountainous biome full of &bBlackstone&r, &bSmooth Basalt&r, &bObsidian&r and &bCrying Obsidian&r with blobs of &bAmethyst&r blocks. Despite being prominent in the biome, Amethyst blocks drop only one eighth of the time. "]
+	quest.47866433EE16985D.quest_desc: [
+		"To earn money, you will need to ship certain items to specific &6companies&r that are willing to buy your wares."
+		""
+		"This quest lists some of the &6companies&r willing to trade in the next pages."
+		""
+		"Once you have made a successful trade with one of the &6companies&r, the spurs earned will be automatically transfered to your bank account, which can be access through &eBank Terminals&r."
+		"{@pagebreak}"
+		"&bD.D.H. Dwarves&r is a &6company&r made mostly out of dwarves residing in a mountain. They buy most ores for a flat price."
+		"{@pagebreak}"
+		"{\"text\":\"\",\"extra\":[{\"text\":\"Scale-Catchers Trading\",\"color\":\"dark_blue\"},\" is a fishing association that accepts any \", { \"text\": \"Starcaught\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7BC2D59B27F34BC8\" } }, \" fish. The money paid by them is based on how rare the fish you caught are and their size and weight.\"]}"
+	]
+	quest.47866433EE16985D.title: "Companies"
+	quest.4818F435EBEEEFE0.quest_desc: [
+		"You did the impossible..."
+		""
+		"Not only did you catch every <sccommon>common</sccommon>, <scuncommon>uncommon</scuncommon>, <scrare>rare</scrare>, <scepic>epic</scepic> and <sclegendary>legendary</sclegendary> fish, but you also caught every fish in their <scgolden>golden</scgolden> variant."
+	]
+	quest.4818F435EBEEEFE0.title: "Trophy Of The Older Angler"
+	quest.4824CEED68DCDA37.quest_desc: ["To get this symbol, you have to free a pigeon from certain mobs using TNT."]
+	quest.4824CEED68DCDA37.title: "Bird"
+	quest.48575FBE3463668F.quest_desc: [
+		"If you catch a certain amount of fishes, you might get rewarded with a &6trophy&r on your next reel! These &6trophies&r scale in difficulty the rarer the material is."
+		""
+		"Next page contains information on how to get every trophy in the mod."
+		"{@pagebreak}"
+		"The &#FF7C29Copper Trophy&r is reeled in after <obfuscate mode=\"REVEAL\" interval=200 direction=\"RANDOM\">catching 25 common fishes</obfuscate>."
+		""
+		"The &#C3C3C3Iron Trophy&r is reeled in after <obfuscate mode=\"REVEAL\" interval=200 direction=\"RANDOM\">catching 35 unique fishes</obfuscate>."
+		""
+		"The &#FFB633Gold Trophy&r is reeled in after <obfuscate mode=\"REVEAL\" interval=200 direction=\"RANDOM\">catching 100 fishes, 2 unique <sclegendary>legendary</sclegendary> fishes and 2 unique <scgolden>golden</scgolden> fishes</obfuscate>."
+		""
+		"The &#82FF4CEmerald Trophy&r is reeled in after <obfuscate mode=\"REVEAL\" interval=200 direction=\"RANDOM\">catching 200 fishes and 10 unique <sclegendary>legendary</sclegendary> fishes</obfuscate>."
+		""
+		"The &#69EBFFDiamond Trophy&r is reeled in after <obfuscate mode=\"REVEAL\" interval=200 direction=\"RANDOM\">catching 500 total fishes and catching every fish in the pack</obfuscate>."
+	]
+	quest.48575FBE3463668F.title: "Trophies"
+	quest.494DBD7A03244EB1.quest_desc: [
+		"Individual Values (IVs) are essentially the Pokemon's Genes and as such cannot be changed. IVs are values that range from 0-31 for each individual stat, where the higher the value, the better the stat. "
+		""
+		"In most cases you ideally want 31 in each stat, however there are a few exceptions to this, such as Pokemon that benefit from being as slow as possible (Gyro ball users, Trick Room teams) or Special attackers who benefit from having a low as possible attack stat to take minimal damage from moves such as Foul Play. "
+		""
+		"The only way to get better IVs on a Pokemon is to either catch a Pokemon that already has good IVs, or through breeding."
+	]
+	quest.494DBD7A03244EB1.quest_subtitle: "Individual Values"
+	quest.49DC18432F6C5529.quest_subtitle: "Mega Mawile!"
+	quest.4A1B621AA82791C6.quest_desc: ["Get iron tools to unlock this drawing."]
+	quest.4A1B621AA82791C6.title: "Pickaxe"
+	quest.4A6B75EE39D44279.quest_desc: ["You're welcome, Optimum."]
+	quest.4A6B75EE39D44279.title: "&zFacebook Marketplace&r"
+	quest.4AC31490A94B6B22.quest_desc: [
+		"Normally, AE2 blocks don't accept any energy from other mods, one of these exceptions being the &6Charger&r."
+		""
+		"This is where the &6Energy Acceptor&r comes in. It converts any energy pushed into it into AE, that then can be used by AE2 blocks."
+		""
+		"&8&oYes, the energy in Applied Energistics 2 is called AE.&r&r"
+	]
+	quest.4AC31490A94B6B22.quest_subtitle: "AE2 uses AE"
+	quest.4AC31490A94B6B22.title: "Energy Acceptor"
+	quest.4AEF06EDCF77DE37.quest_desc: ["Draw with a black chalk on a dark block in darkness to get this symbol."]
+	quest.4AEF06EDCF77DE37.title: "Moon"
+	quest.4B1E8E7E067BD2A0.quest_desc: [
+		"To create &6Singularities&r, you will need to condense A LOT of matter. To do so, you will need a &6Matter Condenser&r."
+		""
+		"You will also need a &6256k ME Storage Components&r so that the Matter Condenser is even able to store the amount of matter to condense into a Singularity. To confirm your suspicion, yes, you will &bneed 256000 of any item or liquid to compress into a Singularity&r. So you better have a lot of trash lying around or a really good Cobblestone generator. An infinite water source also works!"
+		""
+		"The good thing is that the Matter Condenser doesn't need power, so you only need to worry about the mass amount of things you want to void!"
+	]
+	quest.4B1E8E7E067BD2A0.title: "Creating singularities"
+	quest.4B5EA11C81F5D99A.title: "Heh... litewally hull"
+	quest.4BDEED1E52ECCF17.quest_subtitle: "So basically be faster"
+	quest.4BDEED1E52ECCF17.title: "Fuel is temporary, speed is eternal"
+	quest.4C3ED55BD0ABCCCB.quest_desc: ["Fossils can be found in suspicious sand and gravel found in various structures around the world. When placed in the Fossil Analyser that you crafted before, along with a Resoration Tank full of biological matter, it will begin the revival process."]
+	quest.4C3ED55BD0ABCCCB.quest_subtitle: "Revive a Fossil Pokemon!"
+	quest.4C3ED55BD0ABCCCB.title: "Jurassic Park"
+	quest.4CB0D20B3208F143.quest_desc: ["Have a pigeon and a bat deliver from one of your mailboxes to get this symbol."]
+	quest.4CB0D20B3208F143.title: "Bat"
+	quest.4DA7084009C86515.quest_subtitle: "Become tanky??"
+	quest.5057F515A406781E.quest_desc: [
+		"By now, you should have the &eQuantum Bridge Card&r, two &eEntangled Singularities&r and a &eQuantum Ring&r built on your network."
+		""
+		"Make sure you have also increased the amount of power you're generating! &c<shake>Quantum Rings are power-hungry!!!</shake>"
+		""
+		"Now all that's left to do is to &binsert one of the Entangled Singularities into the Quantum Ring&r. Afterwards, &bopen your Wireless &lCRAFTING&r&b Terminal and insert the Quantum Bridge Card&r at the top right, &bfollowed by the other Entangled Singularity&r."
+		""
+		"And you're done! If you've done everything right, you should have wireless access anywhere in any dimension. Be sure that you still have a &eWireless Access Point&r somewhere in your network, that your &eTerminal&r is linked to. You can remove the &eWireless Boosters&r if you want though."
+	]
+	quest.5057F515A406781E.title: "Putting it all together"
+	quest.50771B7DE492484B.quest_desc: [
+		"One account is never enough! &6Banking Guides&r are used to create &cBlaze Bankers&r for your shop."
+		""
+		"&cBlaze Bankers&r function as \"business accounts\", basically giving you access to a brand new bank account, separate from your main account. With ID cards, you can select which players can access your separate business bank, essentially allowing you to create a shared bank account."
+		""
+		"To create a &cBlaze Banker&r, &9right click&r on a &eBlaze Burner&r with a Banking Guide."
+	]
+	quest.50771B7DE492484B.quest_subtitle: "Tax Evasion..?"
+	quest.509548D88CCCF6F8.quest_desc: ["BLARG"]
+	quest.509548D88CCCF6F8.quest_subtitle: "No we're talking, this mofo has a gunner seat with a crossbow already attached, as well as having a load of storage space. Fully upgrade this thing and it matches the speed of the planes"
+	quest.509548D88CCCF6F8.title: "Big daddy loon"
+	quest.50B6F00E4C2230FE.quest_desc: ["Draw with a white chalk on a light block in the brightness to get this symbol."]
+	quest.5134E36022DACA6B.quest_subtitle: "Mega Venusaur!"
+	quest.5144BDADF125B298.quest_desc: ["Sniping a skeleton from 50 blocks away will unlock this drawing."]
+	quest.5144BDADF125B298.title: "Skull"
+	quest.517647D70EEA8897.quest_desc: [
+		"The Teams button can be found on the top left of your inventory. Clicking it will open a new menu, where you can create a brand new team."
+		""
+		"Teams essentially allow you to trust players and/or even share quest progress."
+		""
+		"After creating a team, you will be able to ally players by clicking the &oManage Allies&r button."
+		"{image:ftblibrary:icons/friends width:16 height:16 align:center}"
+		"You can then add a player to the list, provided their are online. Allied players will now be able to interact with anything inside of your claims."
+		""
+		"You also will be able to directly invite players to your team by pressing the &oInvite Player(s)&r button."
+		"{image:ftblibrary:icons/add width:16 height:16 align:center}"
+		"Clicking a player will invite them to your team. Unlike the ally system, players will need to accept the invite first. A player can only be in one team at a time. Players in a team will share quest progress and claims with each other."
+	]
+	quest.528D1A2D00FBCF72.quest_desc: ["&6Aquariums&r work like the regular &eAnimal Pens&r, just for water animals."]
+	quest.53B51FE889D154A0.quest_subtitle: "Mega Garchomp!"
+	quest.5409A707A11CC2CC.quest_subtitle: "Mega Glalie!"
+	quest.542EF4A73652D97D.quest_desc: ["Discover All The Pokmemon That Originate From The Galar Region"]
+	quest.542EF4A73652D97D.quest_subtitle: "Complete the Galar Pokedex"
+	quest.542EF4A73652D97D.title: "Discover Galar!"
+	quest.543F46FD8417388E.quest_desc: [
+		"&6Congratulations&r! You've learned the basics of the economy! "
+		""
+		"Please Continue to learn more about the mod and &aget rich&r!"
+	]
+	quest.543F46FD8417388E.title: "Investment Banker"
+	quest.548C0252A4207246.quest_desc: [
+		"&6Animal Pens&r basically condense giant in-world pens to just a single block, reducing lag."
+		""
+		"The pens retain most animals' functionalities, such as shearing sheep, collecting eggs (which needs a bucket) and even breeding. If you sneak while looking at a pen, you will see their cooldowns and what item to use on the animal."
+		""
+		"You can kill one animal at a time by left clicking a weapon on the pen."
+	]
+	quest.548C0252A4207246.title: "Animal Pens"
+	quest.5520DC54331ED216.quest_subtitle: "Mega Slowbro!"
+	quest.5526490394E45345.quest_subtitle: "Mega Mewtwo Y!"
+	quest.554DCAB20E2F6B63.quest_desc: ["Displays when the next rain or thunderstorm is to nearby players when placed down."]
+	quest.554E72A38A234CEE.quest_subtitle: "Drop TNT that only explodes, but doesn't destroy"
+	quest.5551433207866F92.quest_desc: [
+		"One of the main materials is &6Charged Quartz&r. You can get it by, well, &bcharging Nether Quartz&r."
+		""
+		"You can do this with a &6Charger&r. You can power the Charger by either using &eany of the AE2 generators&r, &eany other generators from other mods&r or ,if you're really poor, with a &6Wooden Crank&r. Just slap it on the Charger and right click to crank it!"
+		""
+		"&8<wiggle a=0.3>The crank is really fragile though and might break after a while...</wiggle>&r"
+	]
+	quest.5551433207866F92.quest_subtitle: "POOOWEEER!!!!"
+	quest.5551433207866F92.title: "Getting Charged Quartz"
+	quest.55619B47364C80AD.quest_desc: [
+		"\"Gimmicks\" are techniques used in Pokemon battles to give your Pokemon some type of advtantage, through the use of special items and abilities. "
+		""
+		"The four Gimmicks currently in Pokemon include: Dynamax, Mega Evolution, Terastalisation and Z-Moves"
+	]
+	quest.55619B47364C80AD.quest_subtitle: "Learn about battle \"Gimmicks\""
+	quest.5565D14DFE1CD409.quest_desc: ["The reassembly unit is used to combine Zygarde cells and cores stored inside a Zygarde Cube, into a Zygarde"]
+	quest.5565D14DFE1CD409.quest_subtitle: "Obtain a Reassemly Unit"
+	quest.5583264C9DAA7DD7.quest_subtitle: "Minecraft minigun that runs off gunpowder"
+	quest.55DF97D30D8E14E7.quest_desc: ["Brew a potion to get this drawing."]
+	quest.563952EE112F496D.quest_desc: ["Shoots out a special type of arrow that isn't affected by gravity."]
+	quest.573E922C84844A52.quest_desc: [
+		"&6Item Trash Cans&r void any items inserted inside of them. Great for factories that produce unwanted byproducts, like Flint."
+		""
+		"They can also be filtered so you're sure nothing of value gets accidentally voided."
+	]
+	quest.57673244C1DC1FFA.quest_subtitle: "Crafted using an Undead Soul"
+	quest.5789BE76B6DB04F5.quest_desc: ["Discover All The Pokmemon That Originate From The Paldea Region"]
+	quest.5789BE76B6DB04F5.quest_subtitle: "Complete the Paldea Pokedex"
+	quest.5789BE76B6DB04F5.title: "Discover Paldea"
+	quest.578A7AFE0AD8097F.quest_desc: ["Obtain 9 stacks of Suns. Lock in."]
+	quest.579A062E193ED1E4.quest_subtitle: "Ethers and Elixers restore the PP (power points) of your Pokemon's moves!"
+	quest.579A062E193ED1E4.title: "Elixirs"
+	quest.57AD878022EEBA60.quest_desc: [
+		"Oh, hey! A <shiny>shiny</shiny> one!"
+		""
+		"..."
+		""
+		"&7<shake amplitude=0.2 frequency=0.5>What a shame...</shake>&r"
+	]
+	quest.57AD878022EEBA60.title: "<shiny>Shiny</shiny> Pokémon"
+	quest.57B55E48CEB175B0.quest_desc: [
+		"The &6Mech Trowel&r allows you to place blocks randomly. It got three modes: &9Quick&r, &9Pallete&r and &9Wand&r."
+		""
+		"Quick will simply uses the blocks from your hotbar."
+		""
+		"Palette will use the blocks configured inside of its menu. These blocks can even be configured, allowing you to give each block a percentage on how likely they should be placed. You can even save up to 25 palette, each with 28 blocks!"
+		""
+		"The Mech Trowel has more up its sleeve:"
+		"- Replace Mode that replaces blocks instead"
+		"- Gradients that allow you to smoothly transition from one palette to another between points"
+		"- Can even place Copycats (even those from Copycats+) and Framed Blocks with blocks already filled in (Left click on the Copycat/Framed Block inside of the palette GUI to configure)"
+		"- Extracts blocks inside of Shulker Boxes and Backpacks"
+	]
+	quest.57FFF05E58358F88.quest_desc: ["&6Mega Torches&r prevent any monster in a big radius around itself from spawning. Just place one in a dark area and you won't have to worry about lighting it up."]
+	quest.5805248A3C7194DD.quest_desc: ["You did it! (I think)"]
+	quest.5805248A3C7194DD.title: "Adventure Capitalist"
+	quest.580B63D793639AC0.quest_desc: [
+		"You can dye the cables any of the vanilla dye colors, even the &eDense&r and &eSmart cables&r!"
+		""
+		"Not only will they allow you to identify cables better if you're running multiple, but they also won't connect with each other unless they're the undyed regular &eFluix Cables&r."
+		""
+		"Make sure you don't confuse the undyed cables with the purple ones though, <shake a=0.3>they look very alike...</shake>"
+		""
+		""
+		"{image:ftbquests:textures/storage/cables.png width:100 height:100 align:center}"
+	]
+	quest.580B63D793639AC0.quest_subtitle: "<rainb>TASTE THE RAINBOW!</rainb>"
+	quest.5866822F5B56A0DB.quest_subtitle: "Just the airship with more storage"
+	quest.5866822F5B56A0DB.title: "Badder loon"
+	quest.5909105DACB265C7.quest_desc: ["&6PokéFinder&r places a minimap at the bottom right corner of your screen, displaying the location of each Pokémon around you. It's different from Xaero's Minimap as it can be configured to only display certain Pokémon, like Shiny or even a specific regional form."]
+	quest.5909105DACB265C7.title: "PokéFinder"
+	quest.5918E38131653086.quest_desc: [
+		"&6Explorer's Compass&r allows you to search for a specific structure. Simply select the structure you're searching for and the compass will point you towards it and how far away it is. Provided it has found the structure."
+		""
+		"Eyes of Ender are a thing of the past!"
+	]
+	quest.598680CDD9DB0E52.quest_desc: [
+		"&6Chalks&r allow you to draw on a surface. They're great for when you're caving and want to point towards the exit! Sneak right clicking with the chalk will allow you to even choose a symbol to draw, other than arrows."
+		""
+		"They can be dyed to any <rainbow frequency=0.1 phase=0 saturation=1 brightness=1>color</rainbow>, similar to leather armor."
+		""
+		"Using &bGlow Ink Sacs&r or &bGlowstone Dust&r on a chalk drawing will make it glow."
+		""
+		"You can unlock more chalk drawing through certain advancements. Try getting them all!"
+	]
+	quest.598680CDD9DB0E52.title: "Chalks"
+	quest.59BFC8ED9EB4A2E8.quest_subtitle: "Obtain a Zygarde which is 50% forme or higher"
+	quest.59D57174B4A1E0EC.title: "Catch the Eon Duo!"
+	quest.59D7F279BB93F97E.quest_desc: [
+		"&6Aquariums&r are fun way to display the fish you have caught, without having the need to worry about your fish swimming off or dying."
+		""
+		"First, get a live fish in a &ebucket&r by &busing a bucket as bait&r. Then you can just right click the aquarium with the bucket containing the fish to put the fish into the aquarium. If you want to get the fish out at some point, simply right click the aquarium with an &eempty bucket&r."
+		""
+		"You can further decorate the aquarium by replacing the ground with &eSand&r, &eRed Sand&r, &eStone&r or &eGravel&r. You can even form a sand castle by using a &eshovel&r on the sand blocks or a small caverns by using a &epickaxe&r on stone. &eSeagrass&r, &eKelp&r, &eClams&r and &eConches&r can also be added to an &6aquarium&r."
+	]
+	quest.5A43F7FC6E4542AC.quest_desc: ["&6Fluid Trash Cans&r void any fluid pumped inside of them. They can also be filtered."]
+	quest.5A6FE5CB450BC0FD.quest_desc: [
+		"The &6Network Tool&r is a slightly more advanced &eQuartz Wrench&r."
+		""
+		"Right clicking on your network will open up a window that shows you information, such as how much power is being generated and consumed."
+		""
+		"It also allows you to store upgrade cards."
+	]
+	quest.5ACC567C4C96DFC5.quest_subtitle: "This pretty much just boosts speed"
+	quest.5AD72525A0B28903.quest_desc: [
+		"Pokemon Moves are Abilties able to be used by a Pokemon in Battle. Each Pokemon has a wide variety of Moves it can learn, however it is limited to only knowing four at a time. Pokemon Learn moves in 3 ways: Level up, Egg Moves and TR/TMs"
+		""
+		"Pokemon Moves come in 3 types: "
+		"- Physical"
+		"- Special"
+		"- Status"
+		""
+		"Let's learn some more about these."
+	]
+	quest.5AD72525A0B28903.quest_subtitle: "Learn a Little about Pokemon Moves"
+	quest.5AEB947F1B69C2D3.quest_desc: ["&6Water Animal Containers&r work just like &eAnimal Cages&r, just for water animals, like squids."]
+	quest.5AF6D83D13000C23.quest_desc: [
+		"Congratulations! You managed to complete a &zHidden Quest&r!"
+		""
+		"&zHidden Quests&r are quests that aren't visible until you complete them. They're easter eggs found within the pack, that can range between silly jokes to difficult challenges. They are indicated by their &zrainbow names&r."
+	]
+	quest.5AF6D83D13000C23.title: "&zHidden Quests&r"
+	quest.5B071FD112B06A60.title: "Choppa choppa"
+	quest.5B12795B38EBB0C8.quest_desc: ["The classic End biome. Full of &bChorus&r and sometimes &eEnd Cities&r."]
+	quest.5B3209A05A23883D.quest_subtitle: "Kill a Skeleton Horse"
+	quest.5BAD9FC2D88DE051.quest_desc: ["Additonally to Vitamins, there are also Feathers, which provide 1 EV each for their respective stat"]
+	quest.5BAD9FC2D88DE051.quest_subtitle: "Obtain Each Feather"
+	quest.5BAD9FC2D88DE051.title: "EV Feathers"
+	quest.5BF1F5AE37C54730.quest_subtitle: "Flies slower than the biplane just fyi"
+	quest.5BF1F5AE37C54730.title: "Don't know why you'd want this"
+	quest.5C5E7C278D38B14A.quest_desc: ["The sky's the limit on where you can fish, literally! You are able to fish in the sky thanks to the &6Cloud Bobber&r, which removes gravity from your bobber, allowing you to fish in the sky."]
+	quest.5C5E7C278D38B14A.title: "Sky"
+	quest.5CFDE37DACC8D41C.quest_desc: [
+		"By now you might be wishing that you could access your storage ANYWHERE, including in other dimensions."
+		""
+		"It's possible, BUT requires a bit more setup to get it started."
+		"You will need to"
+		"  1. Get a &ewireless card&r"
+		"  2. Split a &esingularity&r into two &eentangled singularities&r"
+		"  3. Setup a &equantum ring&r on your network"
+		""
+		"Probably sounds complicated, but do not worry! The next quests will explain how you can get to that point."
+	]
+	quest.5CFDE37DACC8D41C.title: "The road to TRUE wireless"
+	quest.5D31574C5CB49C97.quest_subtitle: "We have zoom, but if you want more!"
+	quest.5D7F302B95DD3F6B.quest_subtitle: "Mega Gyarados!"
+	quest.5D846812F395F507.quest_desc: [
+		"Vitamins are a far easier way of increasing a Pokemons EVs. Each Vitamin provides 10 EVs for the stat it represents:"
+		"- Protein for Attack"
+		"- Calcium for Special Attack"
+		"- Iron for Defence"
+		"- Zinc for Special Defence"
+		"- HP Up for HP"
+		"- Carbos for Speed"
+	]
+	quest.5D846812F395F507.quest_subtitle: "Obtain Each Vitamin"
+	quest.5D846812F395F507.title: "EV Vitamins"
+	quest.5D97815D1D5DA1CF.quest_desc: ["Fish to get this drawing."]
+	quest.5D97815D1D5DA1CF.title: "Hook"
+	quest.5DD8A869827AA109.quest_desc: ["The Omni ring is a Z Ring, Dynamx Band, Mega Bracelet and Tera Orb all in one..."]
+	quest.5DD8A869827AA109.quest_subtitle: "Obtain the Omni Ring!"
+	quest.5DEABFB7624DD781.quest_desc: ["An &6End Ship&r from an &eEnd Castle&r. Even though it's small, it still contains some good loot in it."]
+	quest.5E424B3E63691E12.quest_desc: [
+		"&6Pigeonholes&r are homes for &epigeons&r. They work similarly to &bbeehives&r, in that pigeons can enter them and will try to stay near their &6hole&r. Good for keeping them where you want since you can't tame &epigeons&r and force them in place. Keep that in mind when you're building your mail boxes."
+		""
+		"Every now and then, the &epigeons&r will leave <sctrash>\"byproducts\"</sctrash> in their hole... You can clean the hole using a shovel."
+	]
+	quest.5E424B3E63691E12.title: "Pigeonhole"
+	quest.5E4B0D0A4CE4AE15.quest_desc: [""]
+	quest.5E81E78CFA243AD3.quest_desc: [
+		"Man, I hate having all of my blocks in the inventory so I can use them with the Mech Trowel..."
+		""
+		"Not anymore! Thanks to the &6AE2 Integration Template&r, you can now link your &eMech Trowel&r to your AE2 system and have the trowel pull from the system!"
+	]
+	quest.5E8868FDEE2CBF68.quest_subtitle: "Mega Audino!"
+	quest.5F25899CC9A88570.title: "Who's gonna carry the boats"
+	quest.5F3A92BD64532345.quest_desc: ["Rare Cobbleboxes contain rarer Pokemon, such as Starter!"]
+	quest.5F3A92BD64532345.quest_subtitle: "Obtain a Rare Cobblebox!"
+	quest.5F905B7F45EED0B5.quest_desc: [
+		"The third mode, &9Wand&r, requires it to be unlocked first. You can unlock it with a &6Wand Template&r."
+		""
+		"Wand mode makes the Mech Trowel act like a &3Building Wand&r, allowing you to place up to 64 blocks at once. It even supports an undo function to fix your 3 last mistakes."
+	]
+	quest.5F9E9D246EFCAA9F.quest_desc: ["&6Feral Flare Lanterns&r automatically place invisible light sources around itself in dark spots."]
+	quest.5FF78CC8F0E2478A.quest_desc: [
+		"&6Mailboxes&r are the way to receive and send mail."
+		""
+		"Before you can send or receive mail, you first have to setup a &6mailbox&r and enter the mail network. To do that, you will need &23 experience levels&r! When you have the levels, you can then place a &6mailbox&r and name it whatever you want."
+		"{@pagebreak}"
+		"&l&nReceiving Mail&r"
+		""
+		"Any mail you receive will be stored in a list on the left side of the &6mailbox&r's GUI. The list contains information on each mail you received, such as from where it came from, the destination and even a preview of the contents in case of a &epackage.&r"
+		""
+		"You can extract your mail by simply clicking on them."
+		"{@pagebreak}"
+		"&l&nSending Mail&r"
+		""
+		"{\"text\":\"\",\"extra\":[\"To send mail, simply place a \",{\"text\":\"letter\",\"color\":\"yellow\"},\" or \",{\"text\":\"package\",\"color\":\"yellow\"},\" with an address in the letter slot and \",{\"text\":\"seeds\",\"color\":\"aqua\"},\" in the seed slot. Then wait for a nearby \",{\"text\":\"pigeon\",\"color\":\"yellow\"},\" to pick up the mail and then deliver it. To add an address to your mail, see the \",{ \"text\": \"Address Tag\", \"color\":\"yellow\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"379DE51307C04D67\" } },\".\"]}"
+		""
+		"This will take some time however, as the &epigeon&r will need to travel to its destination! It's good to have multiple pigeons on hand to be able to handle multiple deliveries at once. The further the distance, the longer it will take. &8(Luckily it caps out at a certain range.)&r"
+		""
+		"When the &epigeon&r returns, it will be tired and search for a nearby &epigeonhole&r to rest."
+		"{@pagebreak}"
+		"&l&nDefault Address&r"
+		""
+		"At the top of the &6mailbox&r GUI, you will find an icon that will allow you to set the &6mailbox&r you currently in as your default &6mailbox.&r This will allow other players to type in your player name instead of a &6mailbox&r's address to get the mail delivered to you."
+		""
+		"{image:envelope:textures/gui/sprites/mailbox/address_button.png width:20 height:20 align:center}"
+		"The icon for when a &6mailbox&r is not the default address."
+		""
+		"{image:envelope:textures/gui/sprites/mailbox/address_default_button.png width:20 height:20 align:center}"
+		"The icon for when a &6mailbox&r is set as your default address."
+		"{@pagebreak}"
+		"&l&nAutomation&r"
+		""
+		"You are able to automate &6mailboxes&r using &bhoppers&r. &eLetters&r and &epackages&r can be put in from the top, while seeds from the side."
+		""
+		"You can even extract your mail from the bottom."
+		""
+		"&6Mailboxes&r will also give out a &ecomparator&r output if they have mail, meaning you can build an indicator for whenever you receive mail."
+	]
+	quest.600C3DF9E022CD07.quest_desc: ["Coin Pouches simply give 2 to 7 &#FF7E0FCopper Coins&r when right clicked."]
+	quest.60BD1FEEF411CDB2.quest_desc: [
+		"Now that you have a &eSingularity&r, you will need to split it into two &6Quantum Entangled Singularities&r. How do you manage such a feat? It's quite simple honestly; &bblowing up a Singularity and en Ender Pearl&r."
+		""
+		"A &eTNT&r explosion will do just fine! Hell, even a &etiny TNT&r explosion is enough."
+		"&oNot a Creeper explosion though... Don't try to cheap your way out of this!&r"
+	]
+	quest.60BD1FEEF411CDB2.title: "Splitting singularities"
+	quest.60DD78F2CF59797F.quest_desc: ["Welcome to the End of Minecraft! Now defeat the Ender Dragon &8or just dip and go straight to the outer islands&r."]
+	quest.60DD78F2CF59797F.title: "Enter the End"
+	quest.60E1ED1E150E6CA5.quest_desc: [
+		"The &6Personal Shrinking Device&r is a gadget that allows you change size at will!"
+		""
+		"Right click to open a menu to configure what size you want to change to and then sneak right click the Shrinking Device to change to your desired size. "
+		""
+		"Although it's called a \"Shrinking\" Device, it also allows you to become bigger as well!"
+		""
+		"The device requires power to function."
+	]
+	quest.6169C7BE3F2522D9.title: "Catch The Forces of Nature!"
+	quest.61D90109586C3056.quest_subtitle: "Mega Manectric!"
+	quest.6234B792075167B7.quest_desc: [
+		"Legends have it that centuries ago, when more Dragons ruled over the End, one of them went mad and ravaged the starry landscapes below, destroying all life and letting islands scarred with acid waste and cracks."
+		""
+		"That is, of course, only legends and nightmares. Or is it? Dreams have proven to come true."
+		"{@pagebreak}"
+		"Although, the environment adapted, growing plants made of obsidian and pulling nutrients from the everlasting acid. Rocks formed from melted endstone, bringing and concentrating all kinds of minerals from within the islands. Formed a biome reminiscent of both the deepest oceanic floors and the lushiest jungles: Meet the &6Acidburnt Abysses&r."
+		"{@pagebreak}"
+		"Below thrives a rather peculiar lifeform, here in the &6Choral Riff&r."
+		""
+		"Choral learnt to live off the void's echoes and whispers, gaining all sorts of musical properties. It can be used to craft &eSubwoofers&r to push entities when powered, and &eChoral Arrows&r to unleash the power of music right in your foe's face!"
+	]
+	quest.626F75EFC4377E16.quest_desc: [
+		"Abilities are special attributes given to Pokemon that can give them unique skills in battle, such as providing immunities, giving stat boosts or changing the Pokemon's form. Each Pokemon can only have 1 ability at a time, but most have a small range of Abilities/Hidden Abilities that they can choose between, though changing a Pokemon's ability requires the use of an Ability Capsule (which will cycle through a {Pokemon's regular Abilities), or an Abilitiy Patch (which will change a Pokemon's Ability to it's Hidden Ability) "
+		""
+		"Hidden Abilities are rarer, typically more powerful Abilities that most Pokemon have access to. Typically each Pokemon will have one hidden ability, and most hidden abilities are different for each Pokemon. Once a Pokemon's ability has been changed to its Hidden Ability using an ability patch, it cannot be changed back."
+	]
+	quest.626F75EFC4377E16.quest_subtitle: "Obtain Ability Changing Items"
+	quest.626F75EFC4377E16.title: "Abilities"
+	quest.62AA0AD78E3DEF2D.quest_desc: ["Basic Pokeballs can be crafted using apricorns and copper ingots. These will enable you to catch more Pokemon!"]
+	quest.62AA0AD78E3DEF2D.quest_subtitle: "Craft Your First Pokeball!"
+	quest.62AA0AD78E3DEF2D.title: "Pokeballs"
+	quest.6305685471ED7B5E.quest_subtitle: "Basically just a faster version of the biplane plus 4x the size"
+	quest.6305685471ED7B5E.title: "Big daddy biplane"
+	quest.63450C3E4316EA6C.quest_desc: ["As you battle and collect more Pokemon, you'll find that you want to use different pokemon, or that your team members get injured. This is where the Healing Machine and PC come in! The Healing Machine will allow you to heal your party, and the PC will allow you to move your Pokemon around!"]
+	quest.63450C3E4316EA6C.quest_subtitle: "Craft a Healing Machine and a PC"
+	quest.63450C3E4316EA6C.title: "Machines!"
+	quest.635277AB45341F75.quest_desc: [
+		"&6Bank Terminals&r are blocks, where you can store all of your Spurs \\& Cogs. &6Terminals&r &aautomatically convert&r your currency, making it easy for players to exchange them."
+		""
+		"The &6terminals&r allow you to access your own bank account, or an account you are trusted with."
+	]
+	quest.635277AB45341F75.title: "Bank of Horizon"
+	quest.63F2CE07027CADBF.quest_desc: ["Ultra Rare Cobbleboxes contain Ultra Rare Pokemon, such as psuedos, Mythicals and Legendaries!"]
+	quest.63F2CE07027CADBF.quest_subtitle: "Obtain an Ultra Rare Cobblebox!"
+	quest.655403EBBAA0898A.quest_subtitle: "Mega Gengar!"
+	quest.6561732C927949EC.quest_desc: [
+		"&6Cardboard Boxes&r are a way to store items and send those items per mail."
+		""
+		"They have 6 slots and once you place an item inside, you can pack the &6box&r into a &epackage&r."
+		""
+		"These &6boxes&r can also be placed down with sneak right click! Once one is placed, you can right click the box to add more and after enough &6boxes&r, it'll turn into a big one that takes up the full block."
+	]
+	quest.661AB1BF59414382.quest_desc: [
+		"Terastalisation changes the Pokemon's typing for the duration of the battle, giving it extra STAB (Same Type Attack Bonus) damage on that type, along with the original type(s) of the Pokemon. You can only Terastalise one Pokemon on your team per battle."
+		""
+		"Make sure to heal after each use, as Terastalisation uses charges on the Tera Orb, which can be recharged using a Healing Machine"
+	]
+	quest.661AB1BF59414382.quest_subtitle: "Terastalise Any Pokemon!"
+	quest.661AB1BF59414382.title: "Terastalisation"
+	quest.662D43BA7208BEEB.quest_subtitle: "Kill a Wither"
+	quest.6637856A90729B94.quest_desc: [
+		"&eNumismatic Extractors&r are quite fond of any apples. Consider giving some as a treat every now and them."
+		""
+		"Although, they might leave &5Leftovers&r behind..."
+	]
+	quest.6637856A90729B94.title: "&zHungry for apples?&r"
+	quest.6640C7E29137C1D0.quest_desc: [
+		"Applied Energistics 2 also comes bundles with a guide book that you can access at any time!"
+		""
+		"You can either get yourself an &6Guide&r or you can just press &6G&r &8(default keybind)&r on any AE2 item to get its page, similar to &eCreate's Ponder system&r."
+	]
+	quest.6640C7E29137C1D0.quest_subtitle: "Like Create but not"
+	quest.6640C7E29137C1D0.title: "Guide Book"
+	quest.66D65C2036D25AC5.title: "Catch The Loyal Three!"
+	quest.6747251CA862F7ED.quest_desc: [
+		"A powerful &6watch&r that is able to freeze mobs in time, basically rendering them almost like as if they have no AI."
+		""
+		"Right click a frozen mob again to unfreeze them."
+	]
+	quest.676FD6E3678954FA.quest_desc: [
+		"Pressing the trash can icon at the top left of your inventory will open a new menu."
+		"Any item moved inside of the container will be deleted when closed."
+		""
+		"&4<fade f=2>Be careful what you put in there, as there's no way to recover the items!</fade>&r"
+	]
+	quest.677B8E00B6DC2A55.quest_desc: [
+		"Applied Energistics 2 allows you to store items digitally! You need an &6ME Drive&r where you can store your &6storage cells&r. You can move the storage cells, even when they already have items inside of them."
+		""
+		"Be warned though that the only way to interact with the items inside of a storage cell is either through &eME Terminals&r or an &eME Chests&r! &cIf you have no way to power any of those, then you won't be able to access any of your items.&r"
+		""
+		"Here's a simple digital storage setup using a &eCrystal Resonance Generator&r."
+		"{image:ftbquests:textures/storage/digital.png width:100 height:100 align:center}"
+		""
+		"Storage cells come in &b1k&r, &b4k&r, &b16k&r, &b64k&r and &b256k&r variants. Although they increase how many items they can hold, they do NOT increase the amount of item types they can hold."
+		""
+		"&6Item types&r are simply how many unique items are inside of the cell. You can &bimagine them similar to how a slot works in a chest&r. You can add items into a chest if you have free slots available or if any other slot already has the exact same item stored inside of them. "
+		""
+		"This is why it's a &cbad idea to hook your AE2 network to a farm without any filtering&r, because those mobs may drop equipment, which all have different durability, and, therefore, will each take a different item type."
+	]
+	quest.677B8E00B6DC2A55.quest_subtitle: "(and item types)"
+	quest.677B8E00B6DC2A55.title: "Digital Storage"
+	quest.6836306E4B4A3313.quest_subtitle: "Kill an Evoker"
+	quest.68576F4686BDC0CD.quest_subtitle: "Complete Every Pokedex"
+	quest.685A43C9C91EB6C7.quest_desc: ["PP up and PP max are used to increase the amount of PP that a Pokemon's move has, thus increasing the amount of times that it can be used in battle"]
+	quest.685A43C9C91EB6C7.quest_subtitle: "hehe PP"
+	quest.686DC1A54331B658.quest_desc: ["&6Energy Cells&r are basically just batteries. It's good to have a few in your network to make sure that when your power generation shuts off or you're doing an expensive task on your system, your network will still be able to run for a while, so you aren't locked off from accessing your items."]
+	quest.686E38356C0C95C1.quest_desc: ["Summon an iron golem to unlock this drawing."]
+	quest.68D9E7932F6FF350.quest_desc: ["When these three machines are placed together, they become capable of reviving fossil Pokemon!"]
+	quest.68D9E7932F6FF350.quest_subtitle: "Obtain the Machines Needed to Revive Fossils"
+	quest.68D9E7932F6FF350.title: "More Machines!"
+	quest.694B64947D81D46C.quest_subtitle: "WOOOOWW GRAAPEE"
+	quest.696F4F5ED720AF29.quest_desc: [
+		"The &6Fish Display&r and the &6Starcatcher's Display&r can be used to display your most prized fish. Keep in mind though that the &6Fish Display&r is only able to display fishes from &#57C47ETide 2&r and the &6Starcatcher's Display&r only those from &#F81A45Starcatcher&r."
+		""
+		"&6Starcatcher's Display&r is also able to display the &eStarcatcher's Guide&r."
+	]
+	quest.696F4F5ED720AF29.title: "Display"
+	quest.698EEC6AC7E52E01.quest_desc: ["The &6Stock Bridge&r is an useful block to connect your AE2 storage network with your Create storage network."]
+	quest.6AAE5D9954E1EF9B.quest_subtitle: "Crafted using aquatic items"
+	quest.6AFD70E123AA3413.quest_subtitle: "Now is Your Time to Become a Completionist!"
+	quest.6B2E752C5AFDF0A1.quest_desc: ["Catching lots of Pokemon can take up precious space in your PC, so its always handy to release the ones you don't want! Releasing a Pokemon also has a chance of dropping a Type Gem of the same type of the Pokemon that you released!"]
+	quest.6B2E752C5AFDF0A1.quest_subtitle: "Release a Pokemon!"
+	quest.6B2E752C5AFDF0A1.title: "No Thank You."
+	quest.6B4A2EDF044DF951.quest_subtitle: "Mega Salamence!"
+	quest.6B716018F00CDAE2.quest_desc: [
+		"Scared of accidentally throwing your shulker box into lava, while trashing items? Then get a &6Plated Shulker Upgrade&r!"
+		""
+		"Applying it with an &eNetherite Ingot&r in a &eSmithing Table&r will make the Shulker Box completely resistant to fire and lava, like netherite!"
+		""
+		"These can be found in treasure bastions."
+	]
+	quest.6BD38D2C7D3B2E20.quest_desc: ["Having a full party greatly increases your chances of winning any battle!"]
+	quest.6BD38D2C7D3B2E20.quest_subtitle: "Obtain a Full Party of 6 Pokemon!"
+	quest.6BD38D2C7D3B2E20.title: "A Full Party!"
+	quest.6C7F3CB35BBEDB9F.quest_subtitle: "Mega Blastoise!"
+	quest.6D16CED447624A25.quest_desc: ["Shiny Cobbleboxes contain every Pokemon in the game, but shiny!"]
+	quest.6D16CED447624A25.quest_subtitle: "Obtain a Shiny Cobblebox!"
+	quest.6D886AAEA5519E75.quest_desc: ["This card doesn't do anything on its own..."]
+	quest.6DD7C24A3310F912.quest_subtitle: "Revives bring your Pokemon back from fainting!"
+	quest.6DD7C24A3310F912.title: "Revives"
+	quest.6E20F9A0F543F66B.quest_desc: ["Obtain 420 Spurs."]
+	quest.6F43C19FAEA40F69.quest_desc: ["A &6Vibration Chamber&r is a simple generator that takes any fuel item and burns them into AE."]
+	quest.700681B41AC68176.quest_desc: [
+		"Oh, hey. You just fished up a Pokémon!"
+		""
+		"..."
+		""
+		"&7<shake amplitude=0.2 frequency=0.5>Is it alive...?</shake>&r"
+	]
+	quest.7028ED27CD5FB648.quest_desc: ["Discover All The Pokmemon That Originate From The Alola Region"]
+	quest.7028ED27CD5FB648.quest_subtitle: "Complete the Alola Pokedex"
+	quest.7028ED27CD5FB648.title: "Discover Alola!"
+	quest.70A838F4A55AB8BE.quest_desc: ["The Pokedex is used to keep record of all the Pokemon you see and requires apricorns to craft. There are over 1000 Pokemon to date, how many can you catch?"]
+	quest.70A838F4A55AB8BE.quest_subtitle: "Craft a Pokedex!"
+	quest.70A838F4A55AB8BE.title: "Gotta Catch 'em all!"
+	quest.7107B3ED5ECCD3C5.quest_subtitle: "Crafted using a Witch Pupil"
+	quest.714F989FEA8AE9B8.quest_desc: ["The classic vanilla &6End City&r. Containing a bunch of &bShulkers&r and sometimes even the famous &bElytra&r."]
+	quest.7192D967F4AA847A.quest_subtitle: "Mega Houndoom!"
+	quest.71AD29F765F5D60C.quest_desc: ["&6Trading Posts&r scan the area around itself for villagers and list all of their trades in its menu."]
+	quest.71C253AB785966A1.quest_desc: [
+		"Sometimes, you might come across a broken down &6Mail Hub&r of the Mail Services, floating above the clouds."
+		""
+		"They're usually way higher in the air, but when they don't survive the test of time, they lose altitude, making them accessible to players."
+	]
+	quest.71C253AB785966A1.title: "Collapsed Mail Hub"
+	quest.72122E04B9E267BC.title: "<sclegendary>Legendary</sclegendary>"
+	quest.72A6B56EDD6A117F.quest_subtitle: "Mega Charizard Y!"
+	quest.72BBE9A926BBBFF4.quest_desc: ["The &6Shadowlands&r is a dark and barren biome made out of &bDead Coral&r. To add to this, the barren wasteland is full of dragon bones, ribs, limbs, and sometimes, entire &eDragon Skeletons&r can be found floating around. "]
+	quest.73240119BE6A727B.quest_desc: [
+		"Welcome to Cobblebox! This mod adds mystery boxes that drop item forms of all the Pokemon in the game! These items act as collectibles that you can trade with other players or display in item frames, pedestals and backpacks!"
+		""
+		"Cobbleboxes can be crafted, or fished up using regular fishing rods!"
+		""
+		"*Note: The models are not currently placable, and are purely decorative!"
+	]
+	quest.73240119BE6A727B.quest_subtitle: "Obtain a Common Cobblebox"
+	quest.73240119BE6A727B.title: "Welcome to Cobblebox"
+	quest.73F6786400559270.quest_desc: ["Equipping a Mega Bracelet will allow your Pokemon to Mega Evolve in battle."]
+	quest.73F6786400559270.quest_subtitle: "Obtain A Mega Bracelet!"
+	quest.73F6786400559270.title: "Mega Bracelet"
+	quest.7420E6C97BD0E012.quest_desc: [
+		"<wave>Knowledge!</wave>"
+		""
+		"The &6Eccentric Tome&r is able to consolidate a bunch of guide books into a single item. Simply put it with a guide book in a crafting grid and the tome will absorb the book into itself."
+		""
+		"Now you can right click to transform the tome into a guide book it has absorbed. If you want to turn the tome back into itself, just left click in the air. This will allow you to transform the tome into another guide book again."
+		""
+		"If you want to get the guide books back from the tome, simply sneak and press Q to eject all of the guide books inside of the tome. "
+	]
+	quest.7420E6C97BD0E012.quest_subtitle: "You know what else I like more than materialistic things?"
+	quest.7463622B563E9B8B.quest_desc: ["&6Aviaries&r work like the regular &eAnimal Pens&r, except for flying animals."]
+	quest.750E47DE74FBB24D.quest_desc: ["Draw with chalk in a labyrinth like structure, like mineshafts, strongholds, trial chambers or nether fortresses, to get this symbol."]
+	quest.75AA9D930B394904.quest_desc: ["Equipping a Dynamax Band allows your Pokemon to Dynamax in battle."]
+	quest.75AA9D930B394904.quest_subtitle: "Obtain a Dynamax Band!"
+	quest.75BD977E17F6FEFB.quest_subtitle: "Cool variation of the biplane, can land and takeoff off water and has 3 seats."
+	quest.75BD977E17F6FEFB.title: "Plane 2x"
+	quest.7621511A0AD2A36A.quest_desc: ["Sleep in the same bed three times to unlock this drawing."]
+	quest.7621511A0AD2A36A.title: "House"
+	quest.7658FF17537C7F35.quest_desc: [
+		"If you ever want to run your cables through your floor or walls, or you just want to hide them in general, you can do that with &6Cable Facades&r!"
+		""
+		"You can make Facades pretty much out of any block, using the block and &6Cable Anchors&r. You then can attach the Facades on any side of a cable or even &eTerminal&r!"
+		""
+		"Cable Anchors are made using a &6Cutting Knife&r and a metal ingot. They too can be placed on cables, which stops the cable from connecting to any other cable on that side!"
+	]
+	quest.7658FF17537C7F35.title: "Anchors and Cable Facades"
+	quest.77191572E31107F9.quest_subtitle: "Mega Gardevoir!"
+	quest.7837C80AD5C4D7DF.quest_desc: ["A GIANT structure, resembling and &eEnd City&r floating in the air. It is filled with loot that are guarded by &bTrial Spawners&r."]
+	quest.797E07C6D1488B44.quest_desc: ["Sometimes you'll obtain a Pokemon that you dont want, that another person does! Trading can also cause certain Pokemon to evolve, however using a Link Cable also has the same effect."]
+	quest.797E07C6D1488B44.quest_subtitle: "Trade a Pokemon With Another Player, or Obtain a Link Cable"
+	quest.797E07C6D1488B44.title: "I Will Remember You..."
+	quest.7AD365D9339DBD90.quest_desc: [
+		"The &6Starcatcher's Guide&r is the guide book for the entire mod. It contains information on how to play the mod, as well as every fish you have encountered and can encounter. It's worth taking a look inside!"
+		""
+		"Flipping the book all the way to the left will allow you to &esign it&r, remembering whatever progress you currently have so you can show your friends the master fisher that you are! Keep in mind that this process is irrevesible, meaning you will need to craft a new &6Guide&r, if you want it to track progress again. Also keep in mind that you don't need to always have the &6Guide&r on you to track progress in the first place."
+		"{@pagebreak}"
+		"The &6Fishing Journal&r is &#57C47ETide 2&r's book. It contains a list of every fish in &#57C47ETide 2&r."
+		""
+		"Normally, you are only able to fill in the &6Journal&r by fishing up the respective fish using one of &#57C47ETide&r's fishing rod, but those have been disabled. Instead, you can record a valid fish by holding in your off-hand and then right clicking with the &6Journal&r in your main hand."
+	]
+	quest.7AD365D9339DBD90.quest_subtitle: "Fishing 4 Dummies"
+	quest.7AF1055789B1BB86.quest_desc: ["The &6Fish Radar&r is a simple tool that shows the fish you are able to catch around you."]
+	quest.7B36099F3D5ED754.quest_desc: ["Tame a pet to unlock this icon."]
+	quest.7B36099F3D5ED754.title: "Heart"
+	quest.7B76175335DBA6F6.quest_desc: [
+		"The search bar searches for items that have whatever you input in its name or tooltip. There's also some useful prefixes you can use that'll make the search bar even more powerful."
+		""
+		"Appending an &#5454FC@&r will make it search by mod names instead. So, &#5454FC@cobblemon&r will show you everything added by Cobblemon (and any other mod that has Cobblemon in its name)."
+		""
+		"Putting &#54FC54\\#&r in front will search it by tags instead. Searching &#54FC54\\#poke_balls&r, for example, will show you every item inside of the poke_balls tag!"
+		""
+		"Using &#FC5454-&r will instead hide whatever you're \"searching\" for. &#FC5454-&rred will hide everything that has \"red\" in its name or tooltip. This can be combined with other prefixes. &#FC5454-&#5454FC@create&r will hide everything related to the Create mod."
+		""
+		"If you don't want to always search for whatever is in tooltips, you can disable it in &#EB7BFCE&#7BFCA2M&#7BEBFCI&r's settings and then use &#FCFC54$&r to search for tooltips instead."
+		""
+		"Searches are normally ANDs, so searching \"red blue\" will search for items that have both \"red\" and \"blue\" in their name (or tooltip). You can use &5|&r to make it an OR search instead. This means searching \"red | blue\" will search for items that either have \"red\" or \"blue\" in their name."
+		""
+		"You can, of course, combine everything above to make your ultimate specific search. For example, \"&#5454FC@minecraft&r &#54FC54\\#logs&r | ingot &#FC5454-&rtemplate\" will search for items that are Minecraft and in the logs tag or for any item that has ingot in its name or tooltip ignoring Smithing Templates."
+	]
+	quest.7B8DB91A1C2761EB.quest_desc: [
+		"A big hole requires a big tool and the &6Destruction Gadget&r is just the correct tool. Select the size you want to destroy and let the gadget rip."
+		""
+		"&4All of the blocks it destroys are voided, so don't use this one for mining.&r"
+	]
+	quest.7BC2D59B27F34BC8.quest_desc: [
+		"&#F81A45Starcatcher&r is a mod that completely revamps fishing! It adds a brand new fishing minigame, a whole lot of new fishes that come with different lengths and weights and even trophies. Thanks to &#57C47ETide 2&r, there are even more fishes to be caught."
+		""
+		"To get started, you first need to craft a &dStarcatcher's Rod&r as the vanilla fishing rod has stayed untouched."
+	]
+	quest.7BF0A6C8DB4D4DCD.quest_desc: [
+		"Once packaged, you can only remove the items again by ripping open the &6package&r. To do so, sneak right click. Right clicking without sneaking will allow you to peek into what's inside the &6package&r instead."
+		""
+		"You can also place down the &6package&r by sneak right clicking on a block. Unlike &ecardboard boxes&r however, only one can be placed in a block space. To pick them back up, simple just break them. Sneaking while breaking a &6package&r will instead open up the &6package&r."
+		""
+		"Ripping open a &6package&r doesn't always return a &ecardboard box&r!"
+	]
+	quest.7C0D20E6DEC211E4.title: "BROM BROM"
+	quest.7C6E2BBC38B703C4.quest_desc: ["Mega Evolution is a temporary form of evolution that unlocks new power in certain Pokemon, making them more powerful than they were before! You can only Mega Evolve one Pokemon on your team per battle."]
+	quest.7C6E2BBC38B703C4.quest_subtitle: "Mega Evolve any Pokemon!"
+	quest.7C6E2BBC38B703C4.title: "Mega Evolution"
+	quest.7D0C401B0AD3ED6F.quest_desc: ["&6FishingNavs&r are &ePokéNavs&r, but for fishing. They show what Pokémon you're currently able to fish up."]
+	quest.7D1871C9C8A2447A.quest_desc: ["Gigantamax is a form of Dynamax unique to a few Pokemon. While also making them big, it gives them a new form and access to unique Max Moves"]
+	quest.7D1871C9C8A2447A.quest_subtitle: "Gigantamax a Pokemon!"
+	quest.7D1871C9C8A2447A.title: "Gigantamax"
+	quest.7D42C314C1844CF2.quest_desc: ["Make chalk glow to get this icon."]
+	quest.7D42C314C1844CF2.title: "Star"
+	quest.7D51EF2A5997E302.quest_subtitle: "Catch a Shiny Pokemon!"
+	quest.7D51EF2A5997E302.title: "Ooo Shiny!"
+	quest.7E76A01A545F401A.quest_desc: [
+		"&6Bank Cards&r can be used in place of &eCogs \\& Spurs&r. Using them on a &eVendor&r or &eDepositor&r &bextracts funds&r from the Bank Account the &6Card&r is linked to, instead of taking currency from your inventory."
+		""
+		"&6Bank Cards&r can also be placed in a &eDepositor&r or &eVendor&r to have funds go directly into the associated account."
+		""
+		"You are also able to use &6Bank Cards&r on Table Cloths that are accepting the Numismatic coins, by simply holding it in your off-hand when you're about to pay on a Stock Keeper."
+		""
+		"&6Bank Cards&r also allow you to specify which bank account a &eBank Meter&r displays and what bank account the &ePortable Bank Terminal&r opens, by simply placing one in the &9Card slot&r."
+	]
+	quest.7E76A01A545F401A.quest_subtitle: "<wave a=0.5 w=-1>Coins No More!</wave>"
+	quest.7E76A01A545F401A.title: "Credit Karma"
+	quest.7EA1E08B1759AC30.quest_desc: ["Dread Lamps stop ambient animals from spawning in a big radius around itself, most notable those <shake>pesky BATS</shake>."]
+	quest.7F7BCF6174B5EA64.quest_subtitle: "Mega Pinsir!"
+	quest.7FABB6BF34901DFF.quest_desc: [
+		"Huh, strange. Seems like the method of obtaining this eye has been magically hidden."
+		"Maybe it has something to do with experience based on its looks?"
+	]
+	quest.7FABB6BF34901DFF.quest_subtitle: "&kThe description of the eye is the link to Never Gonna Give You Up."
+	quest.7FF215B35ECD8147.quest_desc: [
+		"Applied Energistics 2 has received several recipe changes in this pack to make the items of the mod easier to obtain for players who haven't really touched AE2."
+		""
+		"It's meant to be a &ereplacement for Tom's Simple Storage&r, as that mod can be quite laggy, especially on servers. Therefore, the recipes have been simplified to somewhat match the recipes from TSS."
+		""
+		"These quests will try to attempt to guide a novice player in setting up an AE2 system that they can use for storage. &bAny feedback on these quests is welcome!&r"
+		""
+		"Blocks and items that aren't meant for storage, &esuch as autocrafting&r, are still available, but haven't received any simplified recipes. This is to indicate inexperienced players that those components &emight be too advanced for them&r. Those won't also be covered in these quests and it is recommended for players to look up tutorials instead, if they want to learn advanced AE2 applications that isn't just storage."
+		""
+		"&c&l&nFor advanced players&r&r&r"
+		"Meteors have been disabled and do not spawn. Presses and several other materials aren't needed to progress through AE2. The materials have been simplified to mostly just Charged Quartz and Fluix Crystals. Inscribers have also been disabled and the components made using them are made with Create machines instead."
+	]
+	quest.7FF215B35ECD8147.quest_subtitle: "Applied Energistics 2 has received some big changes in this pack!"
+	quest.7FF215B35ECD8147.title: "Before we begin"
+	reward.012E41098E78CCE0.title: "Add &6Rusted Shield&r to the &ePokémon&r shop"
+	reward.02BFEF935F1DC4C0.title: "Shovel"
+	reward.02E4E2702BD09E12.title: "Skull"
+	reward.06BD1093EB9E7D7F.title: "Add &6Masks&r to the &ePokémon&r shop"
+	reward.09502021D86C97A6.title: "Moon"
+	reward.09D20A8C7AC6D134.title: "Axe"
+	reward.0DDA8A21A13D8CD3.title: "Add &6Gracidea Flower&r to the &ePokémon&r shop"
+	reward.0F86A2ADDE5918A6.title: "Bat"
+	reward.0FCFFD9623B314BA.title: "Add &6Memories&r to the &ePokémon&r shop"
+	reward.1015256E16E75B97.title: "Unlock the &6Mega Stones&r shop"
+	reward.10585AE5D0E63A01.title: "Block of Knowledge"
+	reward.12691304D6ED6C21.title: "Add &6DNA Splicer&r to the &ePokémon&r shop"
+	reward.19EEC27C52156CD6.title: "Letter"
+	reward.1A3F303A78C95181.title: "Package"
+	reward.1F812EB5FFE28249.title: "Bird"
+	reward.2BD256198E2F8267.title: "Add &6N Lunarizer&r to the &ePokémon&r shop"
+	reward.2E20FABB793C5371.title: "Bottle"
+	reward.2F0351FE0F70D7C7.title: "Sword"
+	reward.2F26A0EC2E2AF3CF.title: "Add &6Adamant Crystal&r to the &ePokémon&r shop"
+	reward.3006A575D6ED8ECC.title: "Hoe"
+	reward.36DBD18020241599.title: "A bee"
+	reward.3AA4E284D96ABA2E.title: "A pig"
+	reward.3FBFD6927512CD9B.title: "Add &6Red Orb&r to the &ePokémon&r shop"
+	reward.41BD4203316AD87C.title: "Add &6Drives&r to the &ePokémon&r shop"
+	reward.433E7FD50FA34B00.title: "Face"
+	reward.4727FD11D39B751F.title: "Pickaxe"
+	reward.486B9128B738EF0F.title: "Grass"
+	reward.4A8E97870B6297CD.title: "Sun"
+	reward.4B4C31DF7497B6D3.title: "Add &6N Solarizer&r to the &ePokémon&r shop"
+	reward.4CCCAC1E8C4C14CB.title: "Add &6Reveal Glass&r to the &ePokémon&r shop"
+	reward.4D34E5893795A725.title: "House"
+	reward.54161D6D21F310D6.title: "Star"
+	reward.549982045B28AFE6.title: "Add &6Blue Orb&r to the &ePokémon&r shop"
+	reward.57281B2866AC90DB.title: "Add &6Plates&r to the &ePokémon&r shop"
+	reward.576DD7FD6CAB2A93.title: "A cow"
+	reward.587E7574B8A4318D.title: "Heart"
+	reward.5A33EC0AE83EB1AC.title: "Add &6Prison Bottle&r to the &ePokémon&r shop"
+	reward.5B5B419467D0E9F9.title: "A squid"
+	reward.5E3710620D096600.title: "Add &6Griseous Core&r to the &ePokémon&r shop"
+	reward.5FA192DE0F5BC998.title: "Back"
+	reward.615DE66CE5F2C66B.title: "A sheep"
+	reward.642436EE4B9622DC.title: "Note"
+	reward.67ADF669A26D837E.title: "A chicken"
+	reward.6D9543B76563C215.title: "Hook"
+	reward.73094BCA7C9946B9.title: "World"
+	reward.741EFEDCC20316ED.title: "Add &6Rusted Sword&r to the &ePokémon&r shop"
+	reward.7B10206DC546EFC5.title: "Add &6Lustrous Orb&r to the &ePokémon&r shop"
+	reward.7C9B57D650D97310.title: "A pigeon cage is mailed to your default address"
+	reward_table.00089234A4A03394.title: "Drives"
+	reward_table.029DA5AA149CB72C.title: "Fossil"
+	reward_table.072A1730BC9BF0C5.title: "Type Gems"
+	reward_table.15D931FE7AD51CC4.title: "Legend"
+	reward_table.1945C282FE1F6FF7.title: "EXP1"
+	reward_table.1A0EC472ADEB2075.title: "Chalks"
+	reward_table.1A599FC8233E3990.title: "Balls"
+	reward_table.25F57F6A54D86B6B.title: "Plates"
+	reward_table.278B9581000090CD.title: "Animal Pen"
+	reward_table.2A72E1C5642C102E.title: "Cobblebox"
+	reward_table.2FC4FCC5AB221719.title: "MONFR"
+	reward_table.33EA5F5789B1CEEE.title: "EVO"
+	reward_table.345B58C1D6C3A306.title: "Tera"
+	reward_table.36724C05138C2F5A.title: "Aircraft"
+	reward_table.3728E16DF36B9A87.title: "Dyes"
+	reward_table.37EB93F7252378AC.title: "EXP2"
+	reward_table.42A9C438D68B5AF2.title: "Berries"
+	reward_table.6F4FBAC7D85E981C.title: "Animal"
+	reward_table.702569960B1DA05D.title: "EXP0"
+	reward_table.7842CAC919A45A16.title: "Mints"
+	reward_table.7D88A9FEA004C104.title: "Plants"
+	task.0118D4A38D850E6E.title: "Upgrades :steamhappy_"
+	task.01A50D1A6237AB17.title: "Any PokéFinder"
+	task.02ECD0781D336D93.title: "BST and Natures"
+	task.02EEDD2DE02708B6.title: "Observe a Courier Bat"
+	task.032540C1360ECF17.title: "Unknown Fish"
+	task.03E5BDC6B53A8CED.title: "EMI"
+	task.0601A6F4D885FFFC.title: "I understand"
+	task.060B4E03962EE051.title: "Cable Facade"
+	task.06220481E5A894A6.title: "Bottle"
+	task.0A1C2E8FB6D04939.title: "FTB"
+	task.0B00F870CD8D4E98.title: "Level up a Pokemon to Level 100"
+	task.0B7F9BBF4A74AD19.title: "The National Dex"
+	task.0DC590BC0E6ABE76.title: "Smart Cable"
+	task.0E85ACE1DA276238.title: "Any #cobblemon:revives"
+	task.107A27E1A97AE35B.title: "Covered Cable"
+	task.128C3705857C50DD.title: "Shiny Pokémon"
+	task.134CB02E4D15BCB2.title: "Any ID Card"
+	task.141C86AAF821177C.title: "Any #cobblemon:potions"
+	task.16771464F08B2A38.title: "What does EMI stand for?"
+	task.18A47A3263A18298.title: "Any Numismatic Extractor"
+	task.199A6F1BF69309A1.title: "Any #cobblemon:tier_1_poke_balls"
+	task.19DD01963FAFB286.title: "Any #mega_showdown:z_ring"
+	task.1AF539074DC9726F.title: "Draw using chalk"
+	task.1BEC2493CC826BCA.title: "The End"
+	task.1F363EF4E3F7F990.title: "Weaponry"
+	task.1F95DB34CDBF92D4.title: "Skin Template"
+	task.2038ADD6415D130F.title: "Gotta Catch 'em all"
+	task.20FA4FE2B5020042.title: "End Ship"
+	task.210B75371A281529.title: "Bobber"
+	task.2163410D21E933B3.title: "Pigeonhole"
+	task.2278C429F1A0A1AA.title: "I want complete wireless access!"
+	task.22D2E33402B8B047.title: "Tackle Template"
+	task.23414548209E3ED1.title: "Cutting Knife"
+	task.23A817E1070FADF4.title: "Special Attacks"
+	task.244F8B6AA4196AD1.title: "Stats"
+	task.24CCE26CE0B88E2F.title: "Quartz Wrench"
+	task.262C8407596EEAAD.title: "Trash"
+	task.263C947328CC04DF.title: "Pigeon"
+	task.2772D6091A2E2EF5.title: "Face"
+	task.29862D9640BB6375.title: "Any #cobblemon:poke_rods"
+	task.2A24F9E0AC1BEEC9.title: "Any #mega_showdown:mega_bracelet"
+	task.2AD6F6DFA820E93F.title: "IVs"
+	task.2DD349B71463D2DD.title: "Hook"
+	task.2F0B262152292E4A.title: "Ultimine"
+	task.307EEC910591AE40.title: "Crystal Peaks"
+	task.33AD2E6AC5B87D3D.title: "Grass"
+	task.33E58779ED551862.title: "Any #cobblemon:tier_3_poke_balls"
+	task.35464C5A37108D65.title: "Competitive Pokemon"
+	task.354F2417290A6B35.title: "Netherite items"
+	task.3AFD2F0B65D314B1.title: "Send a <scgolden>Golden Fish</scgolden> to &1Scale-Catcher Trading&r"
+	task.3B4D9AED59BF2485.title: "Now we Here"
+	task.3CD572483F1A6D59.title: "Collapsed Mail Hub"
+	task.3CDDEB3F931068C2.title: "Any Shulker Box"
+	task.3F39B2E334CDC87D.title: "Search"
+	task.3F442919B233E646.title: "End City"
+	task.3FAFFC2A0DA20F68.title: "Any aviary"
+	task.402601C4BCD08E34.title: "Control"
+	task.4040BA29611EE46C.title: "Mega Stones"
+	task.429E6D13606070A2.title: "Energy Cell"
+	task.448A666F854032B5.title: "Void Barrens"
+	task.449BF731AE5D7CB5.title: "Star"
+	task.44C5893C24D63F27.title: "Back"
+	task.45CADCAAD56F2491.title: "Any PokéNav"
+	task.4634D17CD9F6AED4.title: "Feed a Numismatic Extractor an apple"
+	task.473FAB2CBCB86850.title: "Favorites"
+	task.47D57BB8EFF4016F.title: "Faulty Item"
+	task.47E2F8313C86E15B.title: "Any #cobblemon:tier_2_poke_balls"
+	task.48747CD62E6920BB.title: "Stronghold"
+	task.489DF1072DB4CF37.title: "Any dye"
+	task.48A88BAF71D0813B.title: "Z Stones"
+	task.4B4E28273440F5ED.title: "Welcome to the skies"
+	task.4C9C9D3CA7044F47.title: "Kill a Charred Pigeon"
+	task.4CC9E2B5347111D6.title: "Note"
+	task.4D23B7B39FB5ADB3.title: "EVs"
+	task.4D4CB9A044222B58.title: "Moves"
+	task.4D8CB3E897C430EF.title: "Got it"
+	task.4E0DC8EF207D42D4.title: "Status Moves"
+	task.4E653F93056AB0AF.title: "Dovecote"
+	task.511741D6DD55BAEC.title: "Complete a Hidden Quest"
+	task.5139FC4968108823.title: "Gimmicks"
+	task.56228DB2D5A81156.title: "Any #cobblemon:restores"
+	task.59B8BB32063B5F84.title: "Bait"
+	task.59D94C3F7F1FE232.title: "Sun"
+	task.5A3A1F63E2453311.title: "Welcome to Numismatics!"
+	task.5A5B0A1A9C4255DE.title: "Send a package to the Cloud Depository"
+	task.5AE465B8FF8CF8D0.title: "Teams"
+	task.5DD21CCB9E66008F.title: "Any #cobblemon:ethers"
+	task.5E0AA191F6ACA5C6.title: "Recipe Tree"
+	task.5F137E0BE59A5A6A.title: "Any #cobblemon:pokedex"
+	task.60736BA82749A917.title: "Shadowlands"
+	task.615A81A26CBEA6A1.title: "Dreaming Den"
+	task.618BE9E3750BFBD2.title: "Acidburnt Abysses"
+	task.61A7FD860668B820.title: "Physical Attacks"
+	task.6398C40178B16B98.title: "POWAHHH"
+	task.64474FEF9F20D753.title: "Rift"
+	task.65024F66760B6A2D.title: "Any Card"
+	task.67CA6018A5924979.title: "End Highlands"
+	task.6CEA7CFD846C7F40.title: "Pokémon"
+	task.6DC7A9BE1F978D32.title: "Energy Acceptor"
+	task.7153AB65EE5306C2.title: "Dragon Skeleton"
+	task.73BCE12C283261BC.title: "Any #cobblemon:apricorns"
+	task.73DB7A0C43059F09.title: "Any #envelope:regular_seal_stamps"
+	task.76A157F5BFA5616D.title: "Cookie Clicker"
+	task.76E5BD909494420B.title: "Craftables"
+	task.78BF8186E9C2B828.title: "End Castle"
+	task.796224A19ACE9FD2.title: "Welcome To Cobblemon!"
+	task.7C1B1FEF1D0B1F38.title: "Any Animal Pen"
+	task.7DC0BBC2B3584AFE.title: "Chunks"
+}

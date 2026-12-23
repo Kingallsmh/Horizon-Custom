@@ -1,0 +1,6 @@
+{
+    "parent": "kubejs:machine/viridium_numismatic_extractor",
+    "textures": {
+        "north": "kubejs:block/viridium_numismatic_extractor_error"
+    }
+}

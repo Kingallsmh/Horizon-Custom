@@ -1,0 +1,6 @@
+{
+    "parent": "kubejs:machine/charging_station",
+    "textures": {
+        "up": "kubejs:block/charging_station_top_running"
+    }
+}

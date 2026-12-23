@@ -1,0 +1,9 @@
+{
+    "parent": "kubejs:machine/electric_rolling_mill",
+    "textures": {
+        "north": "kubejs:block/electric_rolling_mill_front_running",
+        "east": "kubejs:block/electric_rolling_mill_side_running",
+        "south": "kubejs:block/electric_rolling_mill_back_running",
+        "west": "kubejs:block/electric_rolling_mill_side_running"
+    }
+}

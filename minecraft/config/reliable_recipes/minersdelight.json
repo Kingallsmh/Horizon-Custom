@@ -1,0 +1,17 @@
+[
+    {
+        "action": "replace_input",
+        "target": "culturaldelights:squid",
+        "replacement": "minersdelight:squid"
+    },
+    {
+        "action": "replace_input",
+        "target": "culturaldelights:glow_squid",
+        "replacement": "minersdelight:glow_squid"
+    },
+    {
+        "action": "replace_input",
+        "target": "oceansdelight:tentacles",
+        "replacement": "minersdelight:tentacles"
+    }
+]

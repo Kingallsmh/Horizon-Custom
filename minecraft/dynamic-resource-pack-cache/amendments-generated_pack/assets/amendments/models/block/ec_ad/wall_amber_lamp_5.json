@@ -1,0 +1,9 @@
+{
+	"loader": "amendments:wall_lantern",
+	"support": {
+		"parent": "amendments:block/ec_ad/wall_amber_lamp_5_template",
+		"textures": {
+			"1": "amendments:block/wall_lanterns/ec_ad/amber_lamp"
+		}
+	}
+}

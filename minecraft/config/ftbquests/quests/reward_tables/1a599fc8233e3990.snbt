@@ -1,0 +1,63 @@
+{
+	id: "1A599FC8233E3990"
+	loot_size: 1
+	order_index: 20
+	rewards: [
+		{
+			count: 10
+			id: "1E25DBC534D4FEC1"
+			item: {
+				count: 1
+				id: "cobblemon:poke_ball"
+			}
+		}
+		{
+			count: 10
+			id: "5F6B28B3A252E115"
+			item: {
+				count: 1
+				id: "cobblemon:citrine_ball"
+			}
+		}
+		{
+			count: 10
+			id: "0D38474753D3C3CD"
+			item: {
+				count: 1
+				id: "cobblemon:verdant_ball"
+			}
+		}
+		{
+			count: 10
+			id: "4C0562DC91A99702"
+			item: {
+				count: 1
+				id: "cobblemon:azure_ball"
+			}
+		}
+		{
+			count: 10
+			id: "508913D1FBA0F7E8"
+			item: {
+				count: 1
+				id: "cobblemon:roseate_ball"
+			}
+		}
+		{
+			count: 10
+			id: "22EF4597BD3346EB"
+			item: {
+				count: 1
+				id: "cobblemon:slate_ball"
+			}
+		}
+		{
+			count: 10
+			id: "796A376AD59D66E7"
+			item: {
+				count: 1
+				id: "cobblemon:premier_ball"
+			}
+		}
+	]
+}

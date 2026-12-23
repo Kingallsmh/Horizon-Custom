@@ -1,0 +1,9 @@
+{
+    "enchantment.shulkerstuff.vacuum.desc": "Insert matching picked up items into the shulker box. Level two allows empty slots to be filled.",
+    "enchantment.shulkerstuff.void.desc": "Insert matching picked up items into the shulker box and voids excess.",
+    "enchantment.shulkerstuff.refill.desc": "§cYou aren't meant to have this...§r",
+    "enchantment.enchantableshulkerbox.refill.desc": "Refills placed blocks from shulker boxes.",
+    "enchantment.nova_structures.boss_behaviour.desc": "§cYou aren't meant to have this...§r",
+    "enchantment.nova_structures.shulker_boss.desc": "§cYou aren't meant to have this...§r",
+    "enchantment.nova_structures.shulker_miniboss.desc": "§cYou aren't meant to have this...§r"
+}

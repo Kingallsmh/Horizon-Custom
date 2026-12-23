@@ -1,0 +1,33 @@
+{
+  "enabled": true,
+  "allowOtherPlayersToPet": false,
+  "directEmptyHandPetting": true,
+  "friendshipGain": 1,
+  "friendshipCooldownSeconds": 600,
+  "heartParticleCount": 6,
+  "rotatePokemonTowardPlayer": true,
+  "swingPlayerArm": true,
+  "playReactionSound": true,
+  "reactionSoundTypes": [
+    "cry",
+    "ambient",
+    "battle_cry"
+  ],
+  "soundChance": 0.35,
+  "soundVolume": 0.45,
+  "soundPitch": 1.0,
+  "playCompatibleAnimation": true,
+  "animationCandidates": [
+    "happy",
+    "cry",
+    "physical",
+    "special"
+  ],
+  "sendMilestoneMessages": true,
+  "milestones": [
+    10,
+    50,
+    100,
+    250
+  ]
+}

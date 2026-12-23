@@ -1,0 +1,12 @@
+{
+    "parent": "block/cube",
+    "textures": {
+        "particle": "kubejs:block/numismatic_extractor_back",
+        "down": "kubejs:block/numismatic_extractor_bottom",
+        "up": "kubejs:block/numismatic_extractor_top",
+        "north": "kubejs:block/numismatic_extractor_front",
+        "east": "kubejs:block/numismatic_extractor_side",
+        "south": "kubejs:block/numismatic_extractor_back",
+        "west": "kubejs:block/numismatic_extractor_side"
+    }
+}

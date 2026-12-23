@@ -1,0 +1,92 @@
+[milestones]
+	#Number of hearts you start out with.
+	# Default: 10
+	# Range: 0 ~ 1000
+	baseHearts = 10
+	#Number of hearts you gain for reaching a new milestone.
+	# Default: 2
+	# Range: 0 ~ 1000
+	heartsPerMilestone = 2
+	#A list of numbers of unique foods you need to eat to unlock each milestone, in ascending order. Naturally, adding more milestones lets you earn more hearts.
+	milestones = [
+		20, 40, 60, 80, 100,
+		120, 140, 160, 180, 200,
+		220, 240, 260, 280, 300,
+		320, 340, 360, 380, 400,
+		420, 440, 460, 480, 500,
+		520, 540, 560, 580, 600,
+		620, 640, 660, 680, 700,
+		720, 740, 760, 780, 800,
+		820, 840, 860, 880, 900,
+		920, 940, 960, 980, 1000
+	]
+
+[filtering]
+	#Foods in this list won't affect the player's health nor show up in the food book.
+	blacklist = [
+		"cobblemon:medicinal_leak",
+		"cobblemon:energy_root",
+		"rusticdelight:calamari",
+		"rusticdelight:cooked_calamari",
+		"rusticdelight:calamari_slice",
+		"rusticdelight:cooked_calamari_slice",
+		"rusticdelight:calamari_roll",
+		"rusticdelight:syrup_cookie",
+		"farm_and_charm:corn",
+		"farm_and_charm:onion",
+		"farm_and_charm:tomato",
+		"farm_and_charm:rotten_tomato",
+		"farm_and_charm:dough",
+		"farm_and_charm:raw_pasta",
+		"farm_and_charm:minced_beef",
+		"farm_and_charm:chicken_parts",
+		"farm_and_charm:bacon",
+		"farm_and_charm:strawberry",
+		"doggytalents:rice_bowl",
+		"doggytalents:onigiri",
+		"doggytalents:salmon_sushi",
+		"doggytalents:edamame_unpodded",
+		"doggytalents:soy_milk",
+		"doggytalents:tofu",
+		"doggytalents:aburaage",
+		"doggytalents:natto",
+		"doggytalents:onsen_tamago",
+		"doggytalents:miso_soup",
+		"doggytalents:natto_rice",
+		"doggytalents:gyudon",
+		"doggytalents:oyakodon",
+		"doggytalents:egg_sandwich",
+		"doggytalents:golden_a_five_wagyu",
+		"doggytalents:sausage",
+		"doggytalents:easter_egg_candy",
+		"adorablehamsterpets:cucumber",
+		"adorablehamsterpets:sliced_cucumber",
+		"tide:apple_fishing_bobber",
+		"tide:golden_apple_fishing_bobber",
+		"tide:enchanted_golden_apple_fishing_bobber",
+   		"ratatouille_fried_delights:sunflower_seeds",
+		"autumnity:syrup_bottle",
+		"culturaldelights:squid",
+		"culturaldelights:glow_squid",
+		"culturaldelights:cooked_squid",
+		"oceansdelight:tentacles",
+		"oceansdelight:tentacle_on_a_stick",
+		"oceansdelight:baked_tentacle_on_a_stick",
+    	"create_wrapped:gingerbread",
+    	"mcwholidays:candy_cane",
+		"artifacts:eternal_steak",
+		"artifacts:everlasting_beef",
+		"brewery:potato_salad"
+	]
+	#When this list contains anything, the blacklist is ignored and instead only foods from here count.
+	whitelist = []
+	#The minimum hunger value foods need to provide in order to count for milestones, in half drumsticks.
+	# Default: 1
+	# Range: 0 ~ 1000
+	minimumFoodValue = 1
+
+[miscellaneous]
+	#Whether or not to reset the food list on death, effectively losing all bonus hearts.
+	resetOnDeath = true
+	#If true, eating foods outside of survival mode (e.g. creative/adventure) is not tracked and thus does not contribute towards progression.
+	limitProgressionToSurvival = false

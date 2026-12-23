@@ -1,0 +1,9 @@
+{
+  "type": "emi:world_interaction",
+  "left": "item:minecraft:cauldron",
+  "right": [
+    "item:minecraft:milk_bucket",
+    "item:minecraft:brown_mushroom"
+  ],
+  "output": "item:natures_spirit:cheese_bucket"
+}

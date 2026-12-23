@@ -1,0 +1,6 @@
+{
+    "parent": "kubejs:machine/facebook_marketplace",
+    "textures": {
+        "north": "kubejs:block/facebook_marketplace_running"
+    }
+}

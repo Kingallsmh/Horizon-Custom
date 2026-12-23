@@ -1,0 +1,7 @@
+type = last_world
+
+last_world {
+  is_server = false
+  world = C:/Users/kinga/AppData/Roaming/PolyMC/instances/Horizon-1.5.1/minecraft/saves/Lets Do Shopping!
+}
+

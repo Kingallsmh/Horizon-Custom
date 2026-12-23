@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "suppsquared:block/item_shelves/phantasm/pream"
+    },
+    "facing=east": {
+      "model": "suppsquared:block/item_shelves/phantasm/pream",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "suppsquared:block/item_shelves/phantasm/pream",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "suppsquared:block/item_shelves/phantasm/pream",
+      "y": 270
+    }
+  }
+}

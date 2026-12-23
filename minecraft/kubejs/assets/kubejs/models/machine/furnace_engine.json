@@ -1,0 +1,12 @@
+{
+    "parent": "block/cube",
+    "textures": {
+        "particle": "kubejs:block/furnace_engine_side",
+        "down": "kubejs:block/furnace_engine_top",
+        "up": "kubejs:block/furnace_engine_top",
+        "north": "kubejs:block/furnace_engine_front",
+        "east": "kubejs:block/furnace_engine_side",
+        "south": "kubejs:block/furnace_engine_side",
+        "west": "kubejs:block/furnace_engine_side"
+    }
+}

@@ -1,0 +1,125 @@
+{
+  "enabled": true,
+  "categories": {
+    "shiny": true,
+    "alpha": true,
+    "legendary": true,
+    "mythical": true,
+    "ultraBeast": true,
+    "paradox": true,
+    "starter": false
+  },
+  "speciesFilters": {
+    "whitelist": [],
+    "blacklist": []
+  },
+  "display": {
+    "showNearestPlayer": true,
+    "nearestPlayerSearchRadiusBlocks": 256,
+    "showCoordinates": false,
+    "showDimension": true,
+    "hoverPokemonName": true,
+    "hoverShowIvs": true,
+    "hoverShowNature": true,
+    "hoverShowAbility": true,
+    "revealWildDetails": false,
+    "showShinySymbol": true,
+    "shinySymbol": "✨"
+  },
+  "delivery": {
+    "chatEnabled": true,
+    "sendForShiny": true,
+    "sendForAlpha": true,
+    "sendForLegendary": true,
+    "sendForMythical": true,
+    "sendForUltraBeast": true,
+    "sendForParadox": true,
+    "sendForStarter": true,
+    "sendForWhitelist": true,
+    "broadcastRadiusBlocks": 0,
+    "crossDimensionBroadcast": false,
+    "minimumReceiverPermissionLevel": 0
+  },
+  "cooldowns": {
+    "duplicateCooldownSeconds": 30
+  },
+  "style": {
+    "messageColors": {
+      "text": "white",
+      "pokemonName": "yellow",
+      "nearestPlayerName": "aqua",
+      "dimensionName": "green",
+      "coordinates": "gray",
+      "waypointLink": "aqua",
+      "pokemonLevel": "yellow"
+    },
+    "rarityColors": {
+      "special": "gold",
+      "shiny": "#36E7FF",
+      "alpha": "#E85D3F",
+      "legendary": "#FFB000",
+      "mythical": "light_purple",
+      "ultraBeast": "dark_purple",
+      "paradox": "aqua",
+      "starter": "green"
+    }
+  },
+  "journeyMap": {
+    "enabled": true,
+    "autoCreateWaypoints": false,
+    "removeResolvedWaypoints": true,
+    "waypointColors": {
+      "special": "gold",
+      "shiny": "#36E7FF",
+      "alpha": "#E85D3F",
+      "legendary": "#FFB000",
+      "mythical": "light_purple",
+      "ultraBeast": "dark_purple",
+      "paradox": "aqua",
+      "starter": "green"
+    }
+  },
+  "lifecycle": {
+    "notifyCaptured": true,
+    "notifyKilled": false,
+    "notifyDespawned": false
+  },
+  "discord": {
+    "enabled": false,
+    "webhookUrl": "",
+    "username": "Cobblemon QoL Suite",
+    "avatarUrl": "",
+    "sendEmbeds": true,
+    "showPokemonImage": true,
+    "sendForShiny": true,
+    "sendForAlpha": true,
+    "sendForLegendary": true,
+    "sendForMythical": true,
+    "sendForUltraBeast": true,
+    "sendForParadox": true,
+    "sendForStarter": true,
+    "sendForWhitelist": true,
+    "showNearestPlayer": true,
+    "showDimension": true,
+    "showCoordinates": true,
+    "pokemonImageUrlTemplate": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/{nationalDex}.png",
+    "shinyPokemonImageUrlTemplate": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/{nationalDex}.png",
+    "titleTemplate": "{emoji} A {category} {pokemon} has appeared!",
+    "descriptionTemplate": "A wild {pokemon} has appeared{nearPlayerClause}.",
+    "captureTitleTemplate": "{emoji} {capturer} caught a {category} {pokemon}!",
+    "captureDescriptionTemplate": "{capturer} caught {pokemon}{dimensionClause}{coordinatesClause}.",
+    "footerText": "Ingame Spawn Alert",
+    "cooldownSeconds": 30,
+    "sameSpeciesCooldownSeconds": 300,
+    "queueCapacity": 128,
+    "requestTimeoutSeconds": 10,
+    "colorShiny": 16766720,
+    "colorAlpha": 15228223,
+    "colorLegendary": 16753920,
+    "colorMythical": 11141375,
+    "colorUltraBeast": 11184810,
+    "colorParadox": 65450,
+    "colorStarter": 5763719,
+    "colorDefault": 5814783
+  }
+}

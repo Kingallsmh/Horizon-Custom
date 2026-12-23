@@ -1,0 +1,33 @@
+{
+  "music_disc.horizon": {
+    "sounds": [
+      "kubejs:records/horizon"
+    ]
+  },
+  "block.numismatic_extractor.extract": {
+    "sounds": [
+      "kubejs:numismatic_extract1",
+      "kubejs:numismatic_extract2",
+      "kubejs:numismatic_extract3",
+      "kubejs:numismatic_extract4",
+      "kubejs:numismatic_extract5"
+    ],
+    "subtitle": "subtitles.block.numismatic_extractor.extract"
+  },
+  "block.numismatic_extractor.extract.full": {
+    "sounds": [
+      "kubejs:numismatic_extract_full"
+    ],
+    "stream": true
+  },
+  "block.furnace_engine.fire_crackle": {
+    "sounds": [
+      "minecraft:block/furnace/fire_crackle1",
+      "minecraft:block/furnace/fire_crackle2",
+      "minecraft:block/furnace/fire_crackle3",
+      "minecraft:block/furnace/fire_crackle4",
+      "minecraft:block/furnace/fire_crackle5"
+    ],
+    "subtitle": "subtitles.block.furnace_engine.fire_crackle"
+  }
+}

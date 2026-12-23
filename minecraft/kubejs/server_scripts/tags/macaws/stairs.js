@@ -1,0 +1,34 @@
+ServerEvents.tags('item', event => {    
+    event.add(
+        "mcwstairs:terrace_stairs", 
+        Ingredient.of(/^mcwstairs:.*_terrace_stairs$/)
+    .getItemIds())
+    event.add(
+        "mcwstairs:skyline_stairs", 
+        Ingredient.of(/^mcwstairs:.*_skyline_stairs$/)
+    .getItemIds())
+    event.add(
+        "mcwstairs:compact_stairs", 
+        Ingredient.of(/^mcwstairs:.*_compact_stairs$/)
+    .getItemIds())
+    event.add(
+        "mcwstairs:bulk_stairs", 
+        Ingredient.of(/^mcwstairs:.*_bulk_stairs$/)
+    .getItemIds())
+    event.add(
+        "mcwstairs:loft_stairs", 
+        Ingredient.of(/^mcwstairs:.*_loft_stairs$/)
+    .getItemIds())
+    event.add(
+        "mcwstairs:railings", 
+        Ingredient.of(/^mcwstairs:.*_railing$/)
+    .getItemIds())
+    event.add(
+        "mcwstairs:balconies", 
+        Ingredient.of(/^mcwstairs:.*_balcony$/)
+    .getItemIds())
+    event.add(
+        "mcwstairs:platforms", 
+        Ingredient.of(/^mcwstairs:.*_platform$/)
+    .getItemIds())
+})

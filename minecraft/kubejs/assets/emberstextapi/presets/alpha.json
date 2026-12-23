@@ -1,0 +1,17 @@
+{
+    "format_version": 1,
+    "effects": [
+        {
+            "type": "pulse",
+            "params": {
+                "colors": "#FF0000,#770000"
+            }
+        },
+        {
+            "type": "neon",
+            "params": {
+                "intensity": 0.5
+            }
+        }
+    ]
+}

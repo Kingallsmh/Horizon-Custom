@@ -1,0 +1,32 @@
+[
+    {
+        "action": "replace_input",
+        "target": "ratatouille_fried_delights:ice_cubes",
+        "replacement": "neapolitan:ice_cubes"
+    },
+    {
+        "action": "replace_output",
+        "target": "ratatouille_fried_delights:ice_cubes",
+        "replacement": "neapolitan:ice_cubes"
+    },
+    {
+        "action": "replace_input",
+        "target": "ratatouille_fried_delights:sunflower_seeds",
+        "replacement": "adorablehamsterpets:sunflower_seeds"
+    },
+    {
+        "action": "replace_output",
+        "target": "ratatouille_fried_delights:sunflower_seeds",
+        "replacement": "adorablehamsterpets:sunflower_seeds"
+    },
+    {
+        "action": "replace_input",
+        "target": "createaddition:cake_base_baked",
+        "replacement": "ratatouille:cake_base"
+    },
+    {
+        "action": "replace_output",
+        "target": "createaddition:cake_base_baked",
+        "replacement": "ratatouille:cake_base"
+    }
+]

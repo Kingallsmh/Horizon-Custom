@@ -1,0 +1,8 @@
+{
+	"credit": "Made with Blockbench",
+	"parent": "amendments:block/signs/sign_0",
+	"textures": {
+		"1": "amendments:block/signs/the_sift/sign_overgrown_willow",
+		"particle": "amendments:block/signs/the_sift/sign_overgrown_willow"
+	}
+}

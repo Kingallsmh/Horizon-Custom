@@ -1,0 +1,1 @@
+{"enabled":true,"maxConcurrentExports":2,"maxPokemon":10000,"maxScannedSlots":100000,"rowsPerBatch":8,"workBudgetMicros":1500,"timeoutSeconds":120,"cooldownSeconds":5}

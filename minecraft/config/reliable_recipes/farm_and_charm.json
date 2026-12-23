@@ -1,0 +1,147 @@
+[
+    {
+        "action": "replace_input",
+        "target": "farm_and_charm:corn",
+        "replacement": "culturaldelights:corn_cob"
+    },
+    {
+        "action": "replace_output",
+        "target": "farm_and_charm:corn",
+        "replacement": "culturaldelights:corn_cob"
+    },
+    {
+        "action": "replace_input",
+        "target": "farm_and_charm:dough",
+        "replacement": "create:dough"
+    },
+    {
+        "action": "replace_output",
+        "target": "farm_and_charm:dough",
+        "replacement": "create:dough"
+    },
+    {
+        "action": "replace_input",
+        "target": "#farm_and_charm:pasta",
+        "replacement": "farmersdelight:raw_pasta"
+    },
+    {
+        "action": "replace_output",
+        "target": "farm_and_charm:raw_pasta",
+        "replacement": "farmersdelight:raw_pasta"
+    },
+    {
+        "action": "replace_input",
+        "target": "farm_and_charm:flour",
+        "replacement": "create:wheat_flour"
+    },
+    {
+        "action": "replace_output",
+        "target": "farm_and_charm:flour",
+        "replacement": "create:wheat_flour"
+    },
+    {
+        "action": "replace_input",
+        "target": "farm_and_charm:strawberry",
+        "replacement": "neapolitan:strawberries"
+    },
+    {
+        "action": "replace_output",
+        "target": "farm_and_charm:strawberry",
+        "replacement": "neapolitan:strawberries"
+    },
+    {
+        "action": "replace_input",
+        "target": "farm_and_charm:tomato",
+        "replacement": "farmersdelight:tomato"
+    },
+    {
+        "action": "replace_output",
+        "target": "farm_and_charm:tomato",
+        "replacement": "farmersdelight:tomato"
+    },
+    {
+        "action": "replace_input",
+        "target": "farm_and_charm:kernels",
+        "replacement": "culturaldelights:corn_kernels"
+    },
+    {
+        "action": "replace_output",
+        "target": "farm_and_charm:kernels",
+        "replacement": "culturaldelights:corn_kernels"
+    },
+    {
+        "action": "replace_input",
+        "target": "farm_and_charm:onion",
+        "replacement": "farmersdelight:onion"
+    },
+    {
+        "action": "replace_output",
+        "target": "farm_and_charm:onion",
+        "replacement": "farmersdelight:onion"
+    },
+    {
+        "action": "replace_input",
+        "target": "farm_and_charm:tomato_seeds",
+        "replacement": "farmersdelight:tomato_seeds"
+    },
+    {
+        "action": "replace_output",
+        "target": "farm_and_charm:tomato_seeds",
+        "replacement": "farmersdelight:tomato_seeds"
+    },
+    {
+        "action": "replace_input",
+        "target": "farm_and_charm:rotten_tomato",
+        "replacement": "farmersdelight:rotten_tomato"
+    },
+    {
+        "action": "replace_output",
+        "target": "farm_and_charm:rotten_tomato",
+        "replacement": "farmersdelight:rotten_tomato"
+    },
+    {
+        "action": "replace_input",
+        "target": "farm_and_charm:minced_beef",
+        "replacement": "farmersdelight:minced_beef"
+    },
+    {
+        "action": "replace_output",
+        "target": "farm_and_charm:minced_beef",
+        "replacement": "farmersdelight:minced_beef"
+    },
+    {
+        "action": "replace_input",
+        "target": "farm_and_charm:chicken_parts",
+        "replacement": "farmersdelight:chicken_cuts"
+    },
+    {
+        "action": "replace_output",
+        "target": "farm_and_charm:chicken_parts",
+        "replacement": "farmersdelight:chicken_cuts"
+    },
+    {
+        "action": "replace_input",
+        "target": "farm_and_charm:bacon",
+        "replacement": "farmersdelight:bacon"
+    },
+    {
+        "action": "replace_output",
+        "target": "farm_and_charm:bacon",
+        "replacement": "farmersdelight:bacon"
+    },
+    {
+        "action": "replace_input",
+        "target": "farm_and_charm:strawberry_seeds",
+        "replacement": "neapolitan:strawberry_pips"
+    },
+    {
+        "action": "replace_output",
+        "target": "farm_and_charm:strawberry_seeds",
+        "replacement": "neapolitan:strawberry_pips"
+    },
+    {
+        "action": "replace_input",
+        "target": "farm_and_charm:butter",
+        "replacement": "culturaldelights:butter"
+    }
+]

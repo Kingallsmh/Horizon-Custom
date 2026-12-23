@@ -1,0 +1,163 @@
+[
+    {
+        "action": "replace_input",
+        "target": "rusticdelight:calamari_roll",
+        "replacement": "culturaldelights:calamari_roll"
+    },
+    {
+        "action": "replace_input",
+        "target": "create:dough",
+        "replacement": "#c:foods/dough"
+    },
+    {
+        "action": "replace_input",
+        "target": "farmersdelight:wheat_dough",
+        "replacement": "create:dough"
+    },
+    {
+        "action": "replace_input",
+        "target": "doggytalents:rice_bowl",
+        "replacement": "farmersdelight:cooked_rice"
+    },
+    {
+        "action": "replace_input",
+        "target": "doggytalents:koji",
+        "replacement": "farmersdelight:rice"
+    },
+    {
+        "action": "replace_input",
+        "target": "doggytalents:sake",
+        "replacement": "minecraft:fire_charge"
+    },
+    {
+        "action": "replace_input",
+        "target": "adorablehamsterpets:sliced_cucumber",
+        "replacement": "culturaldelights:cut_cucumber"
+    },
+    {
+        "action": "replace_input",
+        "target": "createaddition:electrum_ingot",
+        "replacement": "oreganized:electrum_ingot"
+    },
+    {
+        "action": "replace_input",
+        "target": "autumnity:syrup_bottle",
+        "replacement": "rusticdelight:syrup"
+    },
+    {
+        "action": "replace_output",
+        "target": "autumnity:syrup_bottle",
+        "replacement": "rusticdelight:syrup"
+    },
+    {
+        "action": "replace_input",
+        "target": "#c:foods/milk",
+        "replacement": "#c:drinks/milk"
+    },
+    {
+        "action": "replace_input",
+        "target": "mcwholidays:candy_cane",
+        "replacement": "festive_delight:sugar_cane"
+    },
+    {
+        "action": "replace_input",
+        "target": "festive_delight:cinnamon_sticks",
+        "replacement": "expandeddelight:cinnamon_stick"
+    },
+    {
+        "action": "replace_input",
+        "target": "festive_delight:cinnamon_powder",
+        "replacement": "expandeddelight:cinnamon"
+    },
+    {
+        "action": "replace_input",
+        "target": "expandeddelight:salt",
+        "replacement": "culturaldelights:salt"
+    },
+    {
+        "action": "replace_input",
+        "target": "#c:dusts/salt",
+        "replacement": "culturaldelights:salt"
+    },
+    {
+        "action": "replace_input",
+        "target": "minecraft:copper_ingot",
+        "replacement": "ores:viridium_ingot",
+        "mod": "bettercampfirepot"
+    },
+    {
+        "action": "replace_input",
+        "target": "adorablehamsterpets:green_beans",
+        "replacement": "culturaldelights:bean_pod"
+    },
+    {
+        "action": "replace_output",
+        "target": "adorablehamsterpets:green_beans",
+        "replacement": "culturaldelights:bean_pod"
+    },
+    {
+        "action": "replace_input",
+        "target": "adorablehamsterpets:green_beans",
+        "replacement": "culturaldelights:bean_pod"
+    },
+    {
+        "action": "replace_output",
+        "target": "adorablehamsterpets:green_bean_seeds",
+        "replacement": "culturaldelights:beans"
+    },
+    {
+        "action": "replace_input",
+        "target": "ratatouille_fried_delights:butter",
+        "replacement": "culturaldelights:butter"
+    },
+    {
+        "action": "replace_output",
+        "target": "ratatouille_fried_delights:butter",
+        "replacement": "culturaldelights:butter"
+    },
+    {
+        "action": "replace_input",
+        "target": "culturaldelights:cinnamon",
+        "replacement": "expandeddelight:cinnamon_stick"
+    },
+    {
+        "action": "replace_output",
+        "target": "expandeddelight:salt_rock",
+        "replacement": "culturaldelights:salt"
+    },
+    {
+        "action": "replace_input",
+        "target": "ratatouille:salt",
+        "replacement": "culturaldelights:salt"
+    },
+    {
+        "action": "replace_output",
+        "target": "ratatouille:salt",
+        "replacement": "culturaldelights:salt"
+    },
+    {
+        "action": "replace_input",
+        "target": "culturaldelights:cooking_oil",
+        "replacement": "rusticdelight:cooking_oil"
+    },
+    {
+        "action": "replace_output",
+        "target": "culturaldelights:cooking_oil",
+        "replacement": "rusticdelight:cooking_oil"
+    },
+    {
+        "action": "replace_input",
+        "target": "culturaldelights:fried_potato",
+        "replacement": "ratatouille_fried_delights:french_fries"
+    },
+    {
+        "action": "replace_output",
+        "target": "culturaldelights:fried_potato",
+        "replacement": "ratatouille_fried_delights:french_fries"
+    },
+    {
+        "action": "replace_input",
+        "target": "#c:salts",
+        "replacement": "culturaldelights:salt"
+    }
+]

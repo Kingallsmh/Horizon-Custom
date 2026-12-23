@@ -1,0 +1,6 @@
+{
+    "parent": "kubejs:machine/cobalt_numismatic_extractor",
+    "textures": {
+        "north": "kubejs:block/cobalt_numismatic_extractor_error"
+    }
+}

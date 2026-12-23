@@ -1,0 +1,22 @@
+{
+  "newWorlds": {
+    "villageStreets": true,
+    "bridges": true,
+    "roadReach": 2000,
+    "roadVariety": true,
+    "signposts": true,
+    "waysideCamps": true,
+    "roadsideProps": 100,
+    "wheatFields": 100,
+    "revision": 7
+  },
+  "roadsInOldChunks": true,
+  "surveyorsStake": true,
+  "housePaths": true,
+  "backgroundThreads": 0,
+  "playerSpeed": 20,
+  "mountSpeed": 30,
+  "noMonstersOnRoads": true,
+  "roadsOnMaps": true,
+  "mcaVillageNames": true
+}

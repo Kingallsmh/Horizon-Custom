@@ -1,0 +1,14 @@
+{
+    "spawn_notification.labels.legendary": "<legendarypkmn>Legendary</legendarypkmn>",
+    "spawn_notification.labels.mythical": "<mythical>Mythical</mythical>",
+    "spawn_notification.labels.ultra_beast": "<ultrabeast>Ultra Beast</ultrabeast>",
+    "spawn_notification.labels.paradox": "<paradox>Paradox</paradox>",
+    "spawn_notification.shiny": "<shiny>Shiny</shiny>",
+    "spawn_notification.alpha": "<alpha>Alpha</alpha>",
+    "spawn_notification.labels.legendary.formatless": "Legendary",
+    "spawn_notification.labels.mythical.formatless": "Mythical",
+    "spawn_notification.labels.ultra_beast.formatless": "Ultra Beast",
+    "spawn_notification.labels.paradox.formatless": "Paradox",
+    "spawn_notification.shiny.formatless": "Shiny",
+    "spawn_notification.alpha.formatless": "Alpha"
+}

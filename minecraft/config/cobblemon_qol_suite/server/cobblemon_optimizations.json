@@ -1,0 +1,71 @@
+{
+  "enabled": true,
+  "tpsMonitor": {
+    "sampleWindow": 100
+  },
+  "tickThrottle": {
+    "enabled": false,
+    "tpsThreshold": 18.0,
+    "nearPlayerRadius": 32,
+    "farPlayerRadius": 64,
+    "midSkipInterval": 2,
+    "farSkipInterval": 3
+  },
+  "aiFreeze": {
+    "enabled": false,
+    "tpsThreshold": 18.0,
+    "freezeRadius": 32,
+    "cleanupIntervalTicks": 200
+  },
+  "adaptiveSpawn": {
+    "enabled": false,
+    "healthyTps": 19.5,
+    "criticalTps": 15.0,
+    "maxLocalDensity": 15,
+    "densityCheckRadius": 48,
+    "nearPlayerSpawnProtectRadius": 16
+  },
+  "batchDespawn": {
+    "enabled": false,
+    "tpsThreshold": 18.0,
+    "checkIntervalTicks": 200,
+    "maxPokemonPerWorld": 80,
+    "targetPokemonPerWorld": 50,
+    "maxDespawnPerCycle": 50,
+    "minDespawnRadius": 32,
+    "maxEntityAgeTicks": 36000,
+    "spawnGracePeriodTicks": 600,
+    "protectShiny": true,
+    "protectAlpha": true,
+    "protectLegendary": true,
+    "protectMythical": true,
+    "protectUltraBeast": true,
+    "protectParadox": true,
+    "speciesBlacklist": []
+  },
+  "rareDespawnProtection": {
+    "enabled": true,
+    "protectionDurationTicks": 6000,
+    "protectShiny": true,
+    "protectAlpha": true,
+    "alwaysProtectAlpha": true,
+    "protectLegendary": true,
+    "alwaysProtectLegendary": true,
+    "protectMythical": true,
+    "protectUltraBeast": true,
+    "protectParadox": true,
+    "protectUltraRareBuckets": true,
+    "protectedLabels": [
+      "legendary",
+      "mythical",
+      "ultra_beast",
+      "ultrabeast",
+      "ultra-beast",
+      "paradox"
+    ],
+    "protectedBucketNames": [
+      "ultra-rare"
+    ],
+    "speciesWhitelist": []
+  }
+}

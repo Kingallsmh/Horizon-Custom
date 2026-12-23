@@ -1,0 +1,12 @@
+{
+    "parent": "block/cube",
+    "textures": {
+        "particle": "kubejs:block/facebook_marketplace_back",
+        "down": "kubejs:block/facebook_marketplace_bottom",
+        "up": "kubejs:block/facebook_marketplace_top",
+        "north": "kubejs:block/facebook_marketplace_front",
+        "east": "kubejs:block/facebook_marketplace_side",
+        "south": "kubejs:block/facebook_marketplace_back",
+        "west": "kubejs:block/facebook_marketplace_side"
+    }
+}

@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "showPokeballMarkers": true,
+  "showTurnCounter": true,
+  "showPokemonInfoOnHover": true,
+  "showSwitchSummaries": true,
+  "showMoveTooltips": true,
+  "showNameplates": true,
+  "battleSpeedEnabled": true,
+  "battleAnimationSpeedIndex": 0
+}

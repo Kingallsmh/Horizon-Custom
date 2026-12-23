@@ -1,0 +1,12 @@
+{
+    "shiny": {
+        "sounds": [
+            "spawn_notification:shiny"
+        ]
+    },
+    "dawn": {
+        "sounds": [
+            "spawn_notification:dawn"
+        ]
+    }
+}

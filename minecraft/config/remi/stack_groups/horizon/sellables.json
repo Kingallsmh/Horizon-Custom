@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "horizon:sellables",
+  "tag": "horizon:sellables",
+  "registry": "minecraft:item",
+  "enabled": false
+}

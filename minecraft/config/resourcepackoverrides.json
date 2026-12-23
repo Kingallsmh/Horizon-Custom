@@ -1,0 +1,41 @@
+{
+  "schema_version": 2,
+  "failed_reloads_per_session": 5,
+  "default_packs": [
+    "vanilla",
+    "fabric",
+    "mod_resources",
+    "moonlight:merged_pack",
+    "cobblemon_secret_base_trainer:music_config",
+    "scholar:colored_books",
+    "scholar:chiseled_bookshelf_colored_books",
+    "file/Whimscape_1.20.2-1.21.11_r7.zip",
+    "file/Whimscape x Cobblemon v1.8.zip",
+    "file/Whimscape x Exploration v2.1.zip",
+    "file/Whimscape x Sophisticated_2.0.zip",
+    "file/SimplySwordsWhimscape_v1.1.zip",
+    "file/Mayview Resources 1.1.5.zip",
+    "file/Mayview Custom Machinery 1.0.0.zip",
+    "file/Horizon UI.zip",
+    "file/Horizon EMI Groups.zip",
+    "file/FreshAnimations_v1.11.2_1.20.zip",
+    "vanillabackport:freshly_animated",
+    "file/End Remastered Remastered 1.21.1.zip",
+    "file/iB - 3D Cobblenav-release-4.zip",
+    "file/E19 Cobblemon Minimap Icons.zip",
+    "file/Icon Fresh 1.3.zip",
+    "file/Serified Font v1.2.zip"
+  ],
+  "pack_overrides": {
+    "file/iB - 3D Cobblenav-release-4.zip": {
+      "force_compatible": true
+    },
+    "file/Mayview Datapack 1.0.0.zip": {
+      "description": "\"§cThis is a data pack and should §lNOT§c be activated.§r\"",
+      "hidden": true
+    },
+    "cobblemon_secret_base_trainer:music_config": {
+      "hidden": true
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "favorites": [],
+  "lookup_history": [
+    {
+      "type": "item",
+      "id": "environmental:plum_planks",
+      "amount": 4
+    },
+    "item:environmental:plum_log",
+    "item:ores:raw_celestium",
+    {
+      "type": "item",
+      "id": "ores:celestium_ore",
+      "amount": 3
+    },
+    "item:ores:deepslate_celestium_ore",
+    "item:cobblemon:shiny_stone_block",
+    "item:cobblemon:shiny_stone",
+    "item:cobblemon:deepslate_shiny_stone_ore",
+    "item:cobblemon_secret_base_trainer:battle_clone",
+    "item:ores:mythril_ingot",
+    "item:ores:raw_mythril",
+    "item:ores:mythril_ore",
+    "item:ores:magnite_ingot",
+    "item:ores:raw_magnite",
+    "item:ores:magnite_ore",
+    "item:blasttravel:cannon"
+  ],
+  "craft_history": [
+    "environmental:plum_planks"
+  ],
+  "recipe_defaults": {
+    "added": [],
+    "tags": {},
+    "resolutions": {},
+    "disabled": []
+  },
+  "hidden_stacks": []
+}

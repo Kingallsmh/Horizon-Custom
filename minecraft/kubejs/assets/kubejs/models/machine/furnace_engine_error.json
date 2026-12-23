@@ -1,0 +1,8 @@
+{
+    "parent": "kubejs:machine/furnace_engine",
+    "textures": {
+        "east": "kubejs:block/furnace_engine_side_error",
+        "south": "kubejs:block/furnace_engine_side_error",
+        "west": "kubejs:block/furnace_engine_side_error"
+    }
+}

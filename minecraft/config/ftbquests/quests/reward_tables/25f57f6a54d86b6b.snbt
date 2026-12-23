@@ -1,0 +1,24 @@
+{
+	id: "25F57F6A54D86B6B"
+	loot_size: 1
+	order_index: 19
+	rewards: [
+		{ id: "1B0075131D5F4E97", item: { count: 1, id: "mega_showdown:flame_plate" } }
+		{ id: "2C33879B08CBE05E", item: { count: 1, id: "mega_showdown:splash_plate" } }
+		{ id: "49415806DA51DD7C", item: { count: 1, id: "mega_showdown:zap_plate" } }
+		{ id: "74D338261D74C5FD", item: { count: 1, id: "mega_showdown:meadow_plate" } }
+		{ id: "18FEB230D1A007BA", item: { count: 1, id: "mega_showdown:icicle_plate" } }
+		{ id: "6E5E4CA4544496A2", item: { count: 1, id: "mega_showdown:fist_plate" } }
+		{ id: "7EDD26FC2D61F316", item: { count: 1, id: "mega_showdown:toxic_plate" } }
+		{ id: "34A3EB5A9A6BF0F3", item: { count: 1, id: "mega_showdown:earth_plate" } }
+		{ id: "5728F1DD665DB8A3", item: { count: 1, id: "mega_showdown:sky_plate" } }
+		{ id: "0BA5C97E50BD8603", item: { count: 1, id: "mega_showdown:mind_plate" } }
+		{ id: "5071441FD8C8AE75", item: { count: 1, id: "mega_showdown:insect_plate" } }
+		{ id: "34D1109F8765156D", item: { count: 1, id: "mega_showdown:stone_plate" } }
+		{ id: "30FA671C894EB60C", item: { count: 1, id: "mega_showdown:spooky_plate" } }
+		{ id: "3C8D3849E3E555B0", item: { count: 1, id: "mega_showdown:draco_plate" } }
+		{ id: "5387F5941495A174", item: { count: 1, id: "mega_showdown:dread_plate" } }
+		{ id: "6CE3097D906A5890", item: { count: 1, id: "mega_showdown:iron_plate" } }
+		{ id: "510230916CE857F8", item: { count: 1, id: "mega_showdown:pixie_plate" } }
+	]
+}

@@ -1,0 +1,16 @@
+{
+    "format_version": 1,
+    "effects": [
+        {
+            "type": "grad",
+            "params": {
+                "colors": "#E28349,#72D2E5",
+                "frequency": 0.2
+            }
+        },
+        {
+            "type": "glitch",
+            "params": {}
+        }
+    ]
+}
