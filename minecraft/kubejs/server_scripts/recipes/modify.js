@@ -319,10 +319,4 @@ ServerEvents.recipes(event => {
             "minecraft:bowl"
         ).id(`starcatcher_delight:farmers_delight/fish_and_chips_${fishRarity}`)
     )
-
-    event.replaceInput(
-        { input: "createdeco:netherite_nugget" },
-        "createdeco:netherite_nugget",
-        "oreganized:netherite_nugget"
-    )
 })

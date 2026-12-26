@@ -109,7 +109,6 @@ const obliterateItems = [
     "oceansdelight:tentacles",
     "oceansdelight:tentacle_on_a_stick",
     "oceansdelight:baked_tentacle_on_a_stick",
-    "create_wrapped:gingerbread",
     "mcwholidays:candy_cane",
     "festive_delight:rolling_pin",
     "festive_delight:cinnamon_sticks",
@@ -120,7 +119,6 @@ const obliterateItems = [
     /^bettercampfirepot:(iron|gold|diamond|emerald|netherite)_.*_campfire_pot$/,
     /^bettercampfirepot:vanilla_to_(iron|gold|diamond|emerald|netherite)_tier_upgrade$/,
     /^bettercampfirepot:(copper|iron|gold|diamond|emerald|netherite)_to_(iron|gold|diamond|emerald|netherite)_tier_upgrade$/,
-    "create_wrapped:barley_sugar",
     "adorablehamsterpets:green_beans",
     "adorablehamsterpets:green_bean_seeds",
     "adorablehamsterpets:wild_green_bean_bush",
@@ -136,7 +134,6 @@ const obliterateItems = [
     "culturaldelights:cooking_oil",
     "culturaldelights:fried_potato",
     "createaddition:zinc_sheet",
-    "createdeco:netherite_nugget",
     "envelope:soulbound_seal_stamp"
 ]
 

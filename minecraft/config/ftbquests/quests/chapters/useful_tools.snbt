@@ -210,7 +210,7 @@
 			}]
 			tasks: [{
 				id: "66E8680185A7B055"
-				item: { count: 1, id: "mechtrowel:mech_trowel" }
+				item: { components: { "ftbquests:missing_item": "mechtrowel:mech_trowel" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -773,7 +773,7 @@
 			}]
 			tasks: [{
 				id: "26C32A6EFBC37319"
-				item: { count: 1, id: "mechtrowel:wand_template" }
+				item: { components: { "ftbquests:missing_item": "mechtrowel:wand_template" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -792,7 +792,7 @@
 			}]
 			tasks: [{
 				id: "7F64FFCD7C398614"
-				item: { count: 1, id: "mechtrowel:wand_capacity_template" }
+				item: { components: { "ftbquests:missing_item": "mechtrowel:wand_capacity_template" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -924,7 +924,7 @@
 			}]
 			tasks: [{
 				id: "2EB096C2A33D6CB4"
-				item: { count: 1, id: "mechtrowel:reach_upgrade_template" }
+				item: { components: { "ftbquests:missing_item": "mechtrowel:reach_upgrade_template" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 4.5d
@@ -984,7 +984,7 @@
 			}]
 			tasks: [{
 				id: "7715370911CF8A3D"
-				item: { count: 1, id: "mechtrowel:ae2_template" }
+				item: { components: { "ftbquests:missing_item": "mechtrowel:ae2_template" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 5.5d

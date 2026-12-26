@@ -26,14 +26,12 @@ const replacementItems = [
     ["oceansdelight:tentacles", "minersdelight:tentacles"],
     ["oceansdelight:tentacle_on_a_stick", "minersdelight:tentacles"],
     ["oceansdelight:baked_tentacle_on_a_stick", "minersdelight:tentacles_on_a_stick"],
-    ["create_wrapped:gingerbread", "brewery:gingerbread"],
     ["mcwholidays:candy_cane", "festive_delight:sugar_cane"],
     ["festive_delight:cinnamon_sticks", "expandeddelight:cinnamon_stick"],
     ["festive_delight:cinnamon_powder", "expandeddelight:cinnamon"],
     ["large_meals:potato_soup", "farm_and_charm:potato_soup"],
     ["expandeddelight:salt", "culturaldelights:salt"],
     ["brewery:potato_salad", "rusticdelight:potato_salad"],
-    ["create_wrapped:barley_sugar", "festive_delight:sugar_cane"],
     ["farm_and_charm:corn", "culturaldelights:corn_cob"],
     ["farm_and_charm:dough", "create:dough"],
     ["farm_and_charm:raw_pasta", "farmersdelight:raw_pasta"],
@@ -60,9 +58,7 @@ const replacementItems = [
     ["expandeddelight:salt_rock", "culturaldelights:salt"],
     ["ratatouille:salt", "culturaldelights:salt"],
     ["culturaldelights:cooking_oil", "rusticdelight:cooking_oil"],
-    ["culturaldelights:fried_potato", "ratatouille_fried_delights:french_fries"],
-    ["createaddition:zinc_sheet", "createdeco:zinc_sheet"],
-    ["createdeco:netherite_nugget", "oreganized:netherite_nugget"]
+    ["culturaldelights:fried_potato", "ratatouille_fried_delights:french_fries"]
 ]
 
 ServerEvents.recipes(event => {

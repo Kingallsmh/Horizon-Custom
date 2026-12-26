@@ -947,7 +947,7 @@
 			]
 			tasks: [{
 				id: "492C6F39DCE92132"
-				item: { count: 1, id: "shulkerstuff:dye_station" }
+				item: { components: { "ftbquests:missing_item": "shulkerstuff:dye_station" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 9.5d
@@ -977,7 +977,7 @@
 			]
 			tasks: [{
 				id: "60651FAEB4C31635"
-				item: { count: 1, id: "shulkerstuff:plated_shulker_upgrade_smithing_template" }
+				item: { components: { "ftbquests:missing_item": "shulkerstuff:plated_shulker_upgrade_smithing_template" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 10.5d
@@ -1007,7 +1007,7 @@
 			]
 			tasks: [{
 				id: "06D903EB5227BCF2"
-				item: { count: 1, id: "shulkerstuff:hardened_shulker_upgrade_smithing_template" }
+				item: { components: { "ftbquests:missing_item": "shulkerstuff:hardened_shulker_upgrade_smithing_template" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 10.5d

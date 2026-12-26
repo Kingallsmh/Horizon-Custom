@@ -1,4 +1,4 @@
 [xaero]
 	#Minecraft account UUIDs with Ship Network Overlay switched off on this client.
 	#Each account keeps its own preference. Ships, docks, and destination lines are hidden together.
-	hiddenShipNetworkOverlays = []
+	hiddenShipNetworkOverlays = ["d6ca11a4-2cdc-4a2c-869d-10f6ba585efe"]

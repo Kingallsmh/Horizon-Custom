@@ -137,8 +137,7 @@ ServerEvents.recipes(event => {
         ["minecraft:chest", "minecraft:chest_minecart"],
         ["minecraft:furnace", "minecraft:furnace_minecart"],
         ["minecraft:tnt", "minecraft:tnt_minecart"],
-        ["oreganized:shrapnel_bomb", "oreganized:shrapnel_bomb_minecart"],
-        ["minecraft:jukebox", "etched:jukebox_minecart"]
+        ["oreganized:shrapnel_bomb", "oreganized:shrapnel_bomb_minecart"]
     ]
     minecarts.forEach(minecart => {
         event.shaped(
@@ -484,9 +483,9 @@ ServerEvents.recipes(event => {
     }
     const salvageMinecarts = [
         ["oreganized:shrapnel_bomb_minecart", "minecraft:minecart", "oreganized:shrapnel_bomb"],
-        ["etched:jukebox_minecart", "minecraft:minecart", "minecraft:jukebox"]
+        ["minecraft:minecart", "minecraft:jukebox"]
     ]
-    salvageMinecarts.forEach(minecart => salvage(minecart[0], minecart[1], minecart[2]))
+    
     const boats = [
         ["minecraft", "pale_oak"],
         ["atmospheric", "rosewood"],
@@ -673,12 +672,8 @@ ServerEvents.recipes(event => {
     })
     
     const containers = [
-        ["createdeco:$_shipping_container", "#createdeco:shipping_containers"],
         ["dndecor:$_container", "#dndecor:non_solid_containers_decor"],
-        ["dndecor:solid_$_container", "#dndecor:solid_containers_decor"],
-        ["create_vibrant_vaults:$_item_vault"],
-        ["create_vibrant_vaults:$_shipping_container"],
-        ["create_vibrant_vaults:$_basic_shipping_container"]
+        ["dndecor:solid_$_container", "#dndecor:solid_containers_decor"]
     ]
     containers.forEach(container => {
         Color.DYE.forEach(color => {
